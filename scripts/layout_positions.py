@@ -7,5 +7,5 @@ def c65_position(ref, x, y):
         return x, 32
     if ref.startswith('TP'):
         index = int(ref[2:]) - 1
-        return x, 36 + (index // 9) * 4
+        return 12 + (index % 9) * 3.5, 36 + (index // 9) * 4
     return x, y
