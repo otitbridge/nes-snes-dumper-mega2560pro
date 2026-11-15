@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import uuid
 from mega_pads import PADS, POWER
+from create_footprints import ASSIGNMENTS
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'hardware/schematic'
 NAME='sfc_dumper'
@@ -44,10 +45,10 @@ items=[]
 def text(s,x,y,size=1.5):items.append(f'(text {q(s)} (at {x} {y} 0) {effects(size,"(justify left)")} (uuid {uid("text"+s)}))')
 def symbol(lib,ref,value,x,y):
  ident=uid(ref)
- items.append(f'''(symbol (lib_id "Draft:{lib}") (at {x} {y} 0) (unit 1) (in_bom {'no' if lib=='TP' else 'yes'}) (on_board yes) (dnp no) (uuid {ident})
+ items.append(f'''(symbol (lib_id "Draft:{lib}") (at {x} {y} 0) (unit 1) (in_bom {'no' if lib in ('TP','OpenHeader2') else 'yes'}) (on_board yes) (dnp no) (uuid {ident})
  {prop('Reference',ref,x+7 if lib in ('R','C') else x,y-3 if lib in ('R','C') else y-10)}
  {prop('Value',value,x+12 if lib in ('R','C') else x,y+1 if lib in ('R','C') else y-6)}
- {prop('Footprint','',x,y,True)}
+ {prop('Footprint','Dumper:'+ASSIGNMENTS[ref] if ref in ASSIGNMENTS else '',x,y,True)}
  {prop('Status','LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED',x,y,True)}
  (instances (project "{NAME}" (path "/{uid('root')}" (reference {q(ref)}) (unit 1)))))''')
 def wire(x,y,xx,yy):items.append(f'(wire (pts (xy {x} {y}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid {uid(f"wire{x},{y},{xx},{yy}")}))')

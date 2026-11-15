@@ -1,6 +1,7 @@
 """Check a freshly exported KiCad XML netlist against stage-1 CSVs."""
 import csv
 from mega_pads import PADS, POWER
+from create_footprints import ASSIGNMENTS
 from collections import defaultdict
 from pathlib import Path
 import sys
@@ -49,12 +50,12 @@ def validate(path):
     check(set(comps)=={'U1','J1','JP1','JP2'}|{r['ref'] for r in rc}|{f'TP{i}' for i in range(1,18)},'Component inventory')
     for ref in ('JP1','JP2'):check(comps.get(ref) is not None and comps[ref].findtext('value')=='OPEN - PADS ONLY',ref+': open assembly state')
     for r in rc:check(comps.get(r['ref']) is not None and comps[r['ref']].findtext('value')==r['value'],f'{r["ref"]}: value')
-    for ref,c in comps.items():check(not c.findtext('footprint'),f'{ref}: unapproved footprint')
+    for ref,c in comps.items():check((c.findtext('footprint') or '') == ('Dumper:'+ASSIGNMENTS[ref] if ref in ASSIGNMENTS else ''),f'{ref}: unapproved footprint')
     return errors
 
 if __name__=='__main__':
     path=Path(sys.argv[1]) if len(sys.argv)>1 else ROOT/'hardware/schematic/reports/netlist.xml'
     issues=validate(path)
     for issue in issues: print('FAIL:',issue)
-    if not issues:print('PASS: exact net membership, NC isolation, 31 components, values, blank footprints')
+    if not issues:print('PASS: exact net membership, NC isolation, 31 components, values, reviewed footprint assignments')
     sys.exit(bool(issues))

@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/schematic/sfc_dumper.kicad_sch</source>
-    <date>2026-11-15T22:04:17</date>
+    <date>2026-11-15T22:13:15</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -26,9 +26,10 @@
   <components>
     <comp ref="C1">
       <value>100nF</value>
+      <footprint>Dumper:C_Murata_RDER71H104</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:C_Murata_RDER71H104</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -49,9 +50,10 @@
     </comp>
     <comp ref="C2">
       <value>100nF</value>
+      <footprint>Dumper:C_Murata_RDER71H104</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:C_Murata_RDER71H104</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -72,9 +74,10 @@
     </comp>
     <comp ref="C3">
       <value>4.7uF</value>
+      <footprint>Dumper:C_Murata_RDEC71H475</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:C_Murata_RDEC71H475</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -178,9 +181,10 @@
     </comp>
     <comp ref="JP1">
       <value>OPEN - PADS ONLY</value>
+      <footprint>Dumper:OpenPads_P2.54</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:OpenPads_P2.54</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -188,6 +192,7 @@
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>25ed6a8c-711c-56df-b1e3-d87769afd563</tstamps>
       <units>
@@ -201,9 +206,10 @@
     </comp>
     <comp ref="JP2">
       <value>OPEN - PADS ONLY</value>
+      <footprint>Dumper:OpenPads_P2.54</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:OpenPads_P2.54</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -211,6 +217,7 @@
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>79db344b-2eda-5c05-8d49-4fdb85aaf404</tstamps>
       <units>
@@ -776,9 +783,10 @@
     </comp>
     <comp ref="U1">
       <value>Mega2560 Pro TYPE-C (86-pad basis)</value>
+      <footprint>Dumper:MegaPro86_FHU</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:MegaPro86_FHU</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>

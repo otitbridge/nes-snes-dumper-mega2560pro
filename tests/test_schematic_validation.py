@@ -26,7 +26,7 @@ class SchematicTests(unittest.TestCase):
                     other=next(n for n in nets if n.get('name').endswith('CART_RD_N'))
                     node=other.find('node');other.remove(node);wr.append(node)
                 if case=='value':tree.find('./components/comp[@ref="R3"]/value').text='1k'
-                if case=='footprint':ET.SubElement(tree.find('./components/comp[@ref="U1"]'),'footprint').text='Unverified:Board'
+                if case=='footprint':tree.find('./components/comp[@ref="U1"]/footprint').text='Unverified:Board'
                 if case=='nc':
                     net=next(n for n in nets if any(x.get('ref')=='J1' and x.get('pin')=='1' for x in n.findall('node')))
                     ET.SubElement(net,'node',ref='U1',pin='D8')
