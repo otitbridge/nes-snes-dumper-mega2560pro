@@ -1,7 +1,8 @@
-"""Generate unrouted C65 PCB with KiCad's bundled Python/pcbnew. Overwrites PCB."""
+"""Generate unrouted C85 PCB with KiCad's bundled Python/pcbnew. Overwrites PCB."""
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import pcbnew as p
+import math
 from layout_positions import c65_position
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,6 +20,7 @@ for ref,x,y in [('R1',6,14),('R2',18,14),('R3',6,20),('R4',18,20),('R5',6,40),('
 for i in range(17):
     x,y=c65_position(f'TP{i+1}',18+i%9*2.54,44+i//9*4)
     locations[f'TP{i+1}']=(x+56,y+13)
+locations = {ref:(x,y+10) for ref,(x,y) in locations.items()}
 footprints={}
 for comp in tree.findall('./components/comp'):
     ref=comp.get('ref')
@@ -42,25 +44,47 @@ for net in tree.findall('./nets/net'):
         pads=[pad for pad in footprints[node.get('ref')].Pads() if pad.GetNumber()==node.get('pin')]
         assert len(pads)==1
         pads[0].SetNet(n)
-for start,end in [((0,0),(100,0)),((100,0),(100,65)),((100,65),(0,65)),((0,65),(0,0))]:
+for ref,xy in zip(('H1','H2','H3','H4'),((5,5),(95,5),(5,80),(95,80))):
+    fp=p.FootprintLoad(str(ROOT/'hardware/footprints/Dumper.pretty'),'MountingHole_M3_D3.2_Keepout8')
+    fp.SetReference(ref);fp.Value().SetVisible(False)
+    b.Add(fp);fp.SetPosition(pos(*xy))
+    fp.Reference().SetPosition(pos(xy[0]+(5 if xy[0]<50 else -5),xy[1]))
+    locations[ref]=xy
+    zone=p.ZONE(b)
+    zone.SetIsRuleArea(True)
+    layers=p.LSET()
+    for layer in (p.F_Cu,p.In1_Cu,p.In2_Cu,p.B_Cu): layers.AddLayer(layer)
+    zone.SetLayerSet(layers)
+    zone.SetDoNotAllowTracks(True);zone.SetDoNotAllowVias(True)
+    zone.SetDoNotAllowZoneFills(True)
+    zone.SetDoNotAllowPads(False);zone.SetDoNotAllowFootprints(False)
+    outline=zone.Outline();outline.NewOutline()
+    # Circumscribed polygon conservatively contains the 8 mm circle.
+    radius=4/math.cos(math.pi/32)
+    for i in range(32):
+        angle=2*math.pi*i/32
+        point=pos(xy[0]+radius*math.cos(angle),xy[1]+radius*math.sin(angle))
+        outline.Append(point.x,point.y)
+    b.Add(zone)
+for start,end in [((0,0),(100,0)),((100,0),(100,85)),((100,85),(0,85)),((0,85),(0,0))]:
     line=p.PCB_SHAPE()
     line.SetShape(p.SHAPE_T_SEGMENT)
     line.SetStart(pos(*start));line.SetEnd(pos(*end))
     line.SetLayer(p.Edge_Cuts);line.SetWidth(p.FromMM(.05))
     b.Add(line)
 # Mechanical review guides, not copper or fabrication outlines.
-for start,end in [((0,17),(100,17)),((-10,38),(2,38)),((-10,48),(2,48))]:
+for start,end in [((0,27),(100,27)),((-10,48),(2,48)),((-10,58),(2,58))]:
     line=p.PCB_SHAPE();line.SetShape(p.SHAPE_T_SEGMENT)
     line.SetStart(pos(*start));line.SetEnd(pos(*end))
     line.SetLayer(p.Dwgs_User);line.SetWidth(p.FromMM(.15));b.Add(line)
 p.SaveBoard(str(OUT),b)
 loaded=p.LoadBoard(str(OUT))
 assert loaded.GetCopperLayerCount()==4
-assert len(list(loaded.GetFootprints()))==31
+assert len(list(loaded.GetFootprints()))==35
 assert len(list(loaded.GetTracks()))==0
 actual={(fp.GetReference(),pad.GetNumber()):pad.GetNetname() for fp in loaded.GetFootprints() for pad in fp.Pads()}
 for net in tree.findall('./nets/net'):
     for node in net.findall('node'):
         assert actual[(node.get('ref'),node.get('pin'))]==net.get('name')
 assert all((fp.GetPosition().x,fp.GetPosition().y)==(pos(*locations[fp.GetReference()]).x,pos(*locations[fp.GetReference()]).y) for fp in loaded.GetFootprints())
-print('PASS: 31 footprints, 4 copper layers, C65 positions, all exported pad nets; unrouted')
+print('PASS: 31 electrical footprints + 4 mounting holes, 4 copper layers, C85 positions, all exported pad nets; unrouted')
