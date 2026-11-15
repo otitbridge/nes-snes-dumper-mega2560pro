@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/schematic/sfc_dumper.kicad_sch</source>
-    <date>2026-11-15T22:13:15</date>
+    <date>2026-11-15T22:28:06</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -231,9 +231,10 @@
     </comp>
     <comp ref="R1">
       <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -254,9 +255,10 @@
     </comp>
     <comp ref="R2">
       <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -277,9 +279,10 @@
     </comp>
     <comp ref="R3">
       <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -300,9 +303,10 @@
     </comp>
     <comp ref="R4">
       <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -323,9 +327,10 @@
     </comp>
     <comp ref="R5">
       <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -346,9 +351,10 @@
     </comp>
     <comp ref="R6">
       <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -369,9 +375,10 @@
     </comp>
     <comp ref="R7">
       <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -392,9 +399,10 @@
     </comp>
     <comp ref="TP1">
       <value>+5V</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -415,9 +423,10 @@
     </comp>
     <comp ref="TP2">
       <value>GND</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -438,9 +447,10 @@
     </comp>
     <comp ref="TP3">
       <value>CART_RD_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -461,9 +471,10 @@
     </comp>
     <comp ref="TP4">
       <value>CART_CS_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -484,9 +495,10 @@
     </comp>
     <comp ref="TP5">
       <value>CART_RESET_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -507,9 +519,10 @@
     </comp>
     <comp ref="TP6">
       <value>CART_WR_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -530,9 +543,10 @@
     </comp>
     <comp ref="TP7">
       <value>CART_A0</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -553,9 +567,10 @@
     </comp>
     <comp ref="TP8">
       <value>CART_A8</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -576,9 +591,10 @@
     </comp>
     <comp ref="TP9">
       <value>CART_A16</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -599,9 +615,10 @@
     </comp>
     <comp ref="TP10">
       <value>CART_D0</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -622,9 +639,10 @@
     </comp>
     <comp ref="TP11">
       <value>CART_D7</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -645,9 +663,10 @@
     </comp>
     <comp ref="TP12">
       <value>MASTER_CLK</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -668,9 +687,10 @@
     </comp>
     <comp ref="TP13">
       <value>CPU_CLK</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -691,9 +711,10 @@
     </comp>
     <comp ref="TP14">
       <value>CIC_CLK</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -714,9 +735,10 @@
     </comp>
     <comp ref="TP15">
       <value>CIC_DATA_1</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -737,9 +759,10 @@
     </comp>
     <comp ref="TP16">
       <value>CIC_RESET</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -760,9 +783,10 @@
     </comp>
     <comp ref="TP17">
       <value>CIC_DATA_0</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
