@@ -17,3 +17,11 @@ PCB1,pcb,2 layers 1.6mm proposal,1,piece,UNVERIFIED,,,,,,,,FAB,,UNVERIFIED,外�
 TP_GROUP,testpoint,11 minimum test nets,1,set,UNVERIFIED,,,,,,,,PCB_FEATURE,,UNVERIFIED,+5V;GND;CART_RD_N;CART_CS_N;CART_RESET_N;CART_WR_N;CART_A0;CART_A8;CART_A16;CART_D0;CART_D7。購入不要
 MECHANICAL,mechanical,spacers screws slot supports,1,set,UNVERIFIED,,,,,,,,HAND,,UNVERIFIED,挿抜力をヘッダー・USB端子に負担させない
 USB_CABLE,cable,USB data cable,1,piece,UNVERIFIED,,,,,,,,EXTERNAL,,UNVERIFIED,PC側端子未確認。A-to-CとC-to-Cを区別して試験
+JP1,connector,OPEN_2PIN,1,piece,THT,,,,,EXP_WR_MCU,CART_WR_N,J1-near,HAND,,OPEN_NO_SHUNT,2ピンヘッダー。初版ショートピン未装着。型番・穴径未確定
+JP2,connector,OPEN_2PIN,1,piece,THT,,,,,EXP_REFRESH_MCU,REFRESH,J1-near,HAND,,OPEN_NO_SHUNT,2ピンヘッダー。初版ショートピン未装着。型番・穴径未確定
+TP12,expansion_point,MASTER_CLK,1,piece,THT,,,,,MASTER_CLK,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
+TP13,expansion_point,CPU_CLK,1,piece,THT,,,,,CPU_CLK,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
+TP14,expansion_point,CIC_CLK,1,piece,THT,,,,,CIC_CLK,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
+TP15,expansion_point,CIC_DATA_1,1,piece,THT,,,,,CIC_DATA_1,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
+TP16,expansion_point,CIC_RESET,1,piece,THT,,,,,CIC_RESET,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
+TP17,expansion_point,CIC_DATA_0,1,piece,THT,,,,,CIC_DATA_0,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定

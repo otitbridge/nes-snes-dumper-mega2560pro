@@ -59,6 +59,7 @@ def validate(root=ROOT):
         check(p['signal'] == net, f'Pin {n}: signal mismatch')
         m = re.search(r'Mega ([AD]\d+)／(P[A-Z]\d)', dest)
         kind = 'gpio' if m else 'nc' if dest == 'NC' else 'power' if dest in ('GND', '+5V') else 'fixed'
+        if n in (1,24,33,55):kind='reserved'
         check(p['connection'] == kind, f'Pin {n}: connection mismatch')
         mega, port = m.groups() if m else ('', '')
         number = str(int(mega[1:]) + (54 if mega.startswith('A') else 0)) if mega else ''
@@ -97,7 +98,15 @@ def validate(root=ROOT):
             check(r['category'] == 'capacitor' and r['value'] == ('4.7uF' if ref == 'C3' else '100nF') and r['dielectric'] == ('X7R/X7S' if ref == 'C3' else 'X7R') and float(r['min_voltage_V']) >= 16, f'{ref}: capacitor specification')
             check({r['net_1'], r['net_2']} == {'+5V', 'GND'}, f'{ref}: connection')
             check(r['placement'] == {'C1': 'J1-27', 'C2': 'J1-58', 'C3': 'J1-near'}[ref], f'{ref}: placement')
-    check(set(parts) == {f'R{i}' for i in range(1, 8)} | {'C1', 'C2', 'C3', 'U1', 'J1', 'J2_GROUP', 'U1_HEADERS', 'PCB1', 'TP_GROUP', 'MECHANICAL', 'USB_CABLE'}, 'BOM inventory')
+    reservations={1:'TP12',57:'TP13',56:'TP14',24:'TP15',25:'TP16',55:'TP17',54:'JP1:2',33:'JP2:2'}
+    for p in pins:check(p.get('reservation')==reservations.get(int(p['slot_pin']),''),'Reservation mismatch '+p['slot_pin'])
+    for ref,left,right in [('JP1','EXP_WR_MCU','CART_WR_N'),('JP2','EXP_REFRESH_MCU','REFRESH')]:
+        r=parts.get(ref,{})
+        check((r.get('net_1'),r.get('net_2'),r.get('status'),r.get('value'))==(left,right,'OPEN_NO_SHUNT','OPEN_2PIN'),ref+': open header specification')
+    for n,net in enumerate(['MASTER_CLK','CPU_CLK','CIC_CLK','CIC_DATA_1','CIC_RESET','CIC_DATA_0'],12):
+        r=parts.get('TP'+str(n),{})
+        check(r.get('net_1')==net and r.get('net_2')=='' and r.get('status')=='PAD_ONLY','Expansion point '+str(n))
+    check(set(parts) == {f'R{i}' for i in range(1, 8)} | {'C1', 'C2', 'C3', 'U1', 'J1', 'J2_GROUP', 'U1_HEADERS', 'PCB1', 'TP_GROUP', 'MECHANICAL', 'USB_CABLE', 'JP1','JP2'} | {f'TP{i}' for i in range(12,18)}, 'BOM inventory')
     return errors
 
 

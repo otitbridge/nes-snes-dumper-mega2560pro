@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/schematic/sfc_dumper.kicad_sch</source>
-    <date>2026-11-15T21:44:48</date>
+    <date>2026-11-15T21:53:01</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -172,6 +172,52 @@
             <pin num="60"/>
             <pin num="61"/>
             <pin num="62"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>OPEN - NO SHUNT</value>
+      <fields>
+        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="OpenHeader2" description=""/>
+      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Sheetname" value="ルート"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25ed6a8c-711c-56df-b1e3-d87769afd563</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP2">
+      <value>OPEN - NO SHUNT</value>
+      <fields>
+        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="OpenHeader2" description=""/>
+      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Sheetname" value="ルート"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79db344b-2eda-5c05-8d49-4fdb85aaf404</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
           </pins>
         </unit>
       </units>
@@ -590,6 +636,144 @@
         </unit>
       </units>
     </comp>
+    <comp ref="TP12">
+      <value>MASTER_CLK</value>
+      <fields>
+        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Sheetname" value="ルート"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05d4c81e-1361-5908-88a3-8e06ff078873</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP13">
+      <value>CPU_CLK</value>
+      <fields>
+        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Sheetname" value="ルート"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcf2bde8-c4d2-5a7c-aee0-ed02cc674bb3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP14">
+      <value>CIC_CLK</value>
+      <fields>
+        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Sheetname" value="ルート"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f9c845a-3d81-5553-baf4-905b62739b7a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP15">
+      <value>CIC_DATA_1</value>
+      <fields>
+        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Sheetname" value="ルート"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0567bf50-1f81-5002-a4b5-56ffb275ff96</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP16">
+      <value>CIC_RESET</value>
+      <fields>
+        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Sheetname" value="ルート"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a72fd69-dcdf-5e59-96f5-33890a533082</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP17">
+      <value>CIC_DATA_0</value>
+      <fields>
+        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Sheetname" value="ルート"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a3d370a-8491-5023-a0e4-a426695a3634</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
     <comp ref="U1">
       <value>Mega2560 Pro TYPE-C (86-pad basis)</value>
       <fields>
@@ -807,6 +991,19 @@
         <pin num="SCK" name="SCK" type="passive"/>
         <pin num="VIN1" name="VIN1" type="passive"/>
         <pin num="VIN2" name="VIN2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Draft" part="OpenHeader2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OpenHeader2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MCU" type="passive"/>
+        <pin num="2" name="CART" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="Draft" part="R">
@@ -1081,22 +1278,42 @@
     </net>
     <net code="37" name="/CART_WR_N" class="Default">
       <node ref="J1" pin="54" pinfunction="CART_WR_N_54" pintype="input"/>
+      <node ref="JP1" pin="2" pinfunction="CART_2" pintype="passive"/>
       <node ref="R3" pin="2" pintype="passive"/>
       <node ref="TP6" pin="1" pintype="passive"/>
     </net>
     <net code="38" name="/CIC_CLK" class="Default">
       <node ref="J1" pin="56" pinfunction="CIC_CLK_56" pintype="input"/>
       <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="TP14" pin="1" pintype="passive"/>
     </net>
-    <net code="39" name="/CIC_RESET" class="Default">
+    <net code="39" name="/CIC_DATA_0" class="Default">
+      <node ref="J1" pin="55" pinfunction="CIC_DATA_0_55" pintype="passive"/>
+      <node ref="TP17" pin="1" pintype="passive"/>
+    </net>
+    <net code="40" name="/CIC_DATA_1" class="Default">
+      <node ref="J1" pin="24" pinfunction="CIC_DATA_1_24" pintype="passive"/>
+      <node ref="TP15" pin="1" pintype="passive"/>
+    </net>
+    <net code="41" name="/CIC_RESET" class="Default">
       <node ref="J1" pin="25" pinfunction="CIC_RESET_25" pintype="input"/>
       <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="TP16" pin="1" pintype="passive"/>
     </net>
-    <net code="40" name="/CPU_CLK" class="Default">
+    <net code="42" name="/CPU_CLK" class="Default">
       <node ref="J1" pin="57" pinfunction="CPU_CLK_57" pintype="input"/>
       <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="TP13" pin="1" pintype="passive"/>
     </net>
-    <net code="41" name="/GND" class="Default">
+    <net code="43" name="/EXP_REFRESH_MCU" class="Default">
+      <node ref="JP2" pin="1" pinfunction="MCU_1" pintype="passive"/>
+      <node ref="U1" pin="D3" pinfunction="D3_D3" pintype="passive"/>
+    </net>
+    <net code="44" name="/EXP_WR_MCU" class="Default">
+      <node ref="JP1" pin="1" pinfunction="MCU_1" pintype="passive"/>
+      <node ref="U1" pin="D8" pinfunction="D8_D8" pintype="passive"/>
+    </net>
+    <net code="45" name="/GND" class="Default">
       <node ref="C1" pin="2" pintype="passive"/>
       <node ref="C2" pin="2" pintype="passive"/>
       <node ref="C3" pin="2" pintype="passive"/>
@@ -1109,98 +1326,88 @@
       <node ref="U1" pin="GND1" pinfunction="GND1_GND1" pintype="power_out"/>
       <node ref="U1" pin="GND2" pinfunction="GND2_GND2" pintype="passive"/>
     </net>
-    <net code="42" name="unconnected-(J1-AUDIO_L-Pad31)" class="Default">
+    <net code="46" name="/MASTER_CLK" class="Default">
+      <node ref="J1" pin="1" pinfunction="MASTER_CLK_1" pintype="passive"/>
+      <node ref="TP12" pin="1" pintype="passive"/>
+    </net>
+    <net code="47" name="/REFRESH" class="Default">
+      <node ref="J1" pin="33" pinfunction="REFRESH_33" pintype="passive"/>
+      <node ref="JP2" pin="2" pinfunction="CART_2" pintype="passive"/>
+    </net>
+    <net code="48" name="unconnected-(J1-AUDIO_L-Pad31)" class="Default">
       <node ref="J1" pin="31" pinfunction="AUDIO_L_31" pintype="passive+no_connect"/>
     </net>
-    <net code="43" name="unconnected-(J1-AUDIO_R-Pad62)" class="Default">
+    <net code="49" name="unconnected-(J1-AUDIO_R-Pad62)" class="Default">
       <node ref="J1" pin="62" pinfunction="AUDIO_R_62" pintype="passive+no_connect"/>
     </net>
-    <net code="44" name="unconnected-(J1-CIC_DATA_0-Pad55)" class="Default">
-      <node ref="J1" pin="55" pinfunction="CIC_DATA_0_55" pintype="passive+no_connect"/>
-    </net>
-    <net code="45" name="unconnected-(J1-CIC_DATA_1-Pad24)" class="Default">
-      <node ref="J1" pin="24" pinfunction="CIC_DATA_1_24" pintype="passive+no_connect"/>
-    </net>
-    <net code="46" name="unconnected-(J1-EXPAND-Pad2)" class="Default">
+    <net code="50" name="unconnected-(J1-EXPAND-Pad2)" class="Default">
       <node ref="J1" pin="2" pinfunction="EXPAND_2" pintype="passive+no_connect"/>
     </net>
-    <net code="47" name="unconnected-(J1-IRQ_N-Pad18)" class="Default">
+    <net code="51" name="unconnected-(J1-IRQ_N-Pad18)" class="Default">
       <node ref="J1" pin="18" pinfunction="IRQ_N_18" pintype="passive+no_connect"/>
     </net>
-    <net code="48" name="unconnected-(J1-MASTER_CLK-Pad1)" class="Default">
-      <node ref="J1" pin="1" pinfunction="MASTER_CLK_1" pintype="passive+no_connect"/>
-    </net>
-    <net code="49" name="unconnected-(J1-PA0-Pad28)" class="Default">
+    <net code="52" name="unconnected-(J1-PA0-Pad28)" class="Default">
       <node ref="J1" pin="28" pinfunction="PA0_28" pintype="passive+no_connect"/>
     </net>
-    <net code="50" name="unconnected-(J1-PA1-Pad59)" class="Default">
+    <net code="53" name="unconnected-(J1-PA1-Pad59)" class="Default">
       <node ref="J1" pin="59" pinfunction="PA1_59" pintype="passive+no_connect"/>
     </net>
-    <net code="51" name="unconnected-(J1-PA2-Pad29)" class="Default">
+    <net code="54" name="unconnected-(J1-PA2-Pad29)" class="Default">
       <node ref="J1" pin="29" pinfunction="PA2_29" pintype="passive+no_connect"/>
     </net>
-    <net code="52" name="unconnected-(J1-PA3-Pad60)" class="Default">
+    <net code="55" name="unconnected-(J1-PA3-Pad60)" class="Default">
       <node ref="J1" pin="60" pinfunction="PA3_60" pintype="passive+no_connect"/>
     </net>
-    <net code="53" name="unconnected-(J1-PA4-Pad30)" class="Default">
+    <net code="56" name="unconnected-(J1-PA4-Pad30)" class="Default">
       <node ref="J1" pin="30" pinfunction="PA4_30" pintype="passive+no_connect"/>
     </net>
-    <net code="54" name="unconnected-(J1-PA5-Pad61)" class="Default">
+    <net code="57" name="unconnected-(J1-PA5-Pad61)" class="Default">
       <node ref="J1" pin="61" pinfunction="PA5_61" pintype="passive+no_connect"/>
     </net>
-    <net code="55" name="unconnected-(J1-PA6-Pad3)" class="Default">
+    <net code="58" name="unconnected-(J1-PA6-Pad3)" class="Default">
       <node ref="J1" pin="3" pinfunction="PA6_3" pintype="passive+no_connect"/>
     </net>
-    <net code="56" name="unconnected-(J1-PA7-Pad34)" class="Default">
+    <net code="59" name="unconnected-(J1-PA7-Pad34)" class="Default">
       <node ref="J1" pin="34" pinfunction="PA7_34" pintype="passive+no_connect"/>
     </net>
-    <net code="57" name="unconnected-(J1-PARD_N-Pad4)" class="Default">
+    <net code="60" name="unconnected-(J1-PARD_N-Pad4)" class="Default">
       <node ref="J1" pin="4" pinfunction="PARD_N_4" pintype="passive+no_connect"/>
     </net>
-    <net code="58" name="unconnected-(J1-PAWR_N-Pad35)" class="Default">
+    <net code="61" name="unconnected-(J1-PAWR_N-Pad35)" class="Default">
       <node ref="J1" pin="35" pinfunction="PAWR_N_35" pintype="passive+no_connect"/>
     </net>
-    <net code="59" name="unconnected-(J1-REFRESH-Pad33)" class="Default">
-      <node ref="J1" pin="33" pinfunction="REFRESH_33" pintype="passive+no_connect"/>
-    </net>
-    <net code="60" name="unconnected-(J1-WRAM_N-Pad32)" class="Default">
+    <net code="62" name="unconnected-(J1-WRAM_N-Pad32)" class="Default">
       <node ref="J1" pin="32" pinfunction="WRAM_N_32" pintype="passive+no_connect"/>
     </net>
-    <net code="61" name="unconnected-(U1-Pad3V31)" class="Default">
+    <net code="63" name="unconnected-(U1-Pad3V31)" class="Default">
       <node ref="U1" pin="3V31" pinfunction="3V31_3V31" pintype="passive+no_connect"/>
     </net>
-    <net code="62" name="unconnected-(U1-Pad3V32)" class="Default">
+    <net code="64" name="unconnected-(U1-Pad3V32)" class="Default">
       <node ref="U1" pin="3V32" pinfunction="3V32_3V32" pintype="passive+no_connect"/>
     </net>
-    <net code="63" name="unconnected-(U1-Pad5V2)" class="Default">
+    <net code="65" name="unconnected-(U1-Pad5V2)" class="Default">
       <node ref="U1" pin="5V2" pinfunction="5V2_5V2" pintype="passive+no_connect"/>
     </net>
-    <net code="64" name="unconnected-(U1-PadAREF)" class="Default">
+    <net code="66" name="unconnected-(U1-PadAREF)" class="Default">
       <node ref="U1" pin="AREF" pinfunction="AREF_AREF" pintype="passive+no_connect"/>
     </net>
-    <net code="65" name="unconnected-(U1-PadD0)" class="Default">
+    <net code="67" name="unconnected-(U1-PadD0)" class="Default">
       <node ref="U1" pin="D0" pinfunction="D0_D0" pintype="passive+no_connect"/>
     </net>
-    <net code="66" name="unconnected-(U1-PadD1)" class="Default">
+    <net code="68" name="unconnected-(U1-PadD1)" class="Default">
       <node ref="U1" pin="D1" pinfunction="D1_D1" pintype="passive+no_connect"/>
     </net>
-    <net code="67" name="unconnected-(U1-PadD2)" class="Default">
+    <net code="69" name="unconnected-(U1-PadD2)" class="Default">
       <node ref="U1" pin="D2" pinfunction="D2_D2" pintype="passive+no_connect"/>
     </net>
-    <net code="68" name="unconnected-(U1-PadD3)" class="Default">
-      <node ref="U1" pin="D3" pinfunction="D3_D3" pintype="passive+no_connect"/>
-    </net>
-    <net code="69" name="unconnected-(U1-PadD4)" class="Default">
+    <net code="70" name="unconnected-(U1-PadD4)" class="Default">
       <node ref="U1" pin="D4" pinfunction="D4_D4" pintype="passive+no_connect"/>
     </net>
-    <net code="70" name="unconnected-(U1-PadD5)" class="Default">
+    <net code="71" name="unconnected-(U1-PadD5)" class="Default">
       <node ref="U1" pin="D5" pinfunction="D5_D5" pintype="passive+no_connect"/>
     </net>
-    <net code="71" name="unconnected-(U1-PadD7)" class="Default">
+    <net code="72" name="unconnected-(U1-PadD7)" class="Default">
       <node ref="U1" pin="D7" pinfunction="D7_D7" pintype="passive+no_connect"/>
-    </net>
-    <net code="72" name="unconnected-(U1-PadD8)" class="Default">
-      <node ref="U1" pin="D8" pinfunction="D8_D8" pintype="passive+no_connect"/>
     </net>
     <net code="73" name="unconnected-(U1-PadD10)" class="Default">
       <node ref="U1" pin="D10" pinfunction="D10_D10" pintype="passive+no_connect"/>

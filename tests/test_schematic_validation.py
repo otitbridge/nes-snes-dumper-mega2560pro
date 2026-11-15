@@ -32,3 +32,21 @@ class SchematicTests(unittest.TestCase):
                     ET.SubElement(net,'node',ref='U1',pin='D8')
                 path=Path(tmp)/'net.xml';tree.write(path)
                 self.assertTrue(validate(path))
+
+    def test_expansion_faults(self):
+        for case in ('jp1_short','jp2_short','clock_swap','missing_point','shunt_fitted'):
+            with self.subTest(case=case),tempfile.TemporaryDirectory() as tmp:
+                tree=ET.parse(ROOT/'hardware/schematic/reports/netlist.xml')
+                nets=tree.findall('./nets/net')
+                def net(name): return next(n for n in nets if n.get('name').removeprefix('/')==name)
+                if case in ('jp1_short','jp2_short'):
+                    a,b=('EXP_WR_MCU','CART_WR_N') if case=='jp1_short' else ('EXP_REFRESH_MCU','REFRESH')
+                    for node in list(net(a).findall('node')):net(a).remove(node);net(b).append(node)
+                if case=='clock_swap':
+                    a=next(n for n in net('MASTER_CLK').findall('node') if n.get('ref')=='TP12')
+                    net('MASTER_CLK').remove(a);net('CPU_CLK').append(a)
+                if case=='missing_point':
+                    n=net('CIC_DATA_0');n.remove(next(x for x in n.findall('node') if x.get('ref')=='TP17'))
+                if case=='shunt_fitted':tree.find('./components/comp[@ref="JP1"]/value').text='CLOSED'
+                path=Path(tmp)/'net.xml';tree.write(path)
+                self.assertTrue(validate(path))
