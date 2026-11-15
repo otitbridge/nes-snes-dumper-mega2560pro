@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 340 198" font-family="Arial,sans-serif">
+<rect width="340" height="198" fill="#f8fafc"/>
+<text x="10" y="12" font-size="6">C layout / depth alternatives / TOP VIEW</text>
+<text x="10" y="26" font-size="5" fill="#172b4d">100 x 60 mm</text>
+<rect x="10" y="32" width="100" height="60" fill="#e4f3eb" stroke="#334155" stroke-width="0.3"/>
+<rect x="12" y="32.5" width="96" height="9" fill="#334155" stroke="#334155" stroke-width="0.3"/>
+<text x="40" y="38" font-size="3" fill="white">J1 / LABEL DOWN</text>
+<rect x="11" y="41.5" width="98" height="8.5" fill="#fff1cf" stroke="#c18c25" stroke-width="0.3"/>
+<text x="13" y="45.5" font-size="2.8" fill="#172b4d">Free strip 8.5 mm</text>
+<rect x="11" y="50" width="55.5" height="40" fill="#dce8fa" stroke="#40689a" stroke-width="0.3"/>
+<text x="18" y="69" font-size="3.5" fill="#172b4d">Mega + sockets</text>
+<rect x="70" y="51" width="36" height="38" fill="#f0d3ad" stroke="#334155" stroke-width="0.3"/>
+<text x="73" y="65" font-size="3" fill="#172b4d">R / C / TP / JP</text>
+<text x="10" y="99" font-size="3" fill="#172b4d">Assembly shift: +8 mm</text>
+<text x="10" y="105" font-size="3" fill="#172b4d">Slot-to-socket gap: 9.44 mm</text>
+<text x="10" y="111" font-size="3" fill="#172b4d">Bottom courtyard margin: 2 mm</text>
+<text x="120" y="26" font-size="5" fill="#172b4d">100 x 65 mm</text>
+<rect x="120" y="32" width="100" height="65" fill="#e4f3eb" stroke="#334155" stroke-width="0.3"/>
+<rect x="122" y="32.5" width="96" height="9" fill="#334155" stroke="#334155" stroke-width="0.3"/>
+<text x="150" y="38" font-size="3" fill="white">J1 / LABEL DOWN</text>
+<rect x="121" y="41.5" width="98" height="13.5" fill="#fff1cf" stroke="#c18c25" stroke-width="0.3"/>
+<text x="123" y="48.0" font-size="2.8" fill="#172b4d">Free strip 13.5 mm</text>
+<rect x="121" y="55" width="55.5" height="40" fill="#dce8fa" stroke="#40689a" stroke-width="0.3"/>
+<text x="128" y="74" font-size="3.5" fill="#172b4d">Mega + sockets</text>
+<rect x="180" y="56" width="36" height="38" fill="#f0d3ad" stroke="#334155" stroke-width="0.3"/>
+<text x="183" y="70" font-size="3" fill="#172b4d">R / C / TP / JP</text>
+<text x="120" y="104" font-size="3" fill="#172b4d">Assembly shift: +13 mm</text>
+<text x="120" y="110" font-size="3" fill="#172b4d">Slot-to-socket gap: 14.44 mm</text>
+<text x="120" y="116" font-size="3" fill="#172b4d">Bottom courtyard margin: 2 mm</text>
+<text x="230" y="26" font-size="5" fill="#172b4d">100 x 70 mm</text>
+<rect x="230" y="32" width="100" height="70" fill="#e4f3eb" stroke="#334155" stroke-width="0.3"/>
+<rect x="232" y="32.5" width="96" height="9" fill="#334155" stroke="#334155" stroke-width="0.3"/>
+<text x="260" y="38" font-size="3" fill="white">J1 / LABEL DOWN</text>
+<rect x="231" y="41.5" width="98" height="18.5" fill="#fff1cf" stroke="#c18c25" stroke-width="0.3"/>
+<text x="233" y="50.5" font-size="2.8" fill="#172b4d">Free strip 18.5 mm</text>
+<rect x="231" y="60" width="55.5" height="40" fill="#dce8fa" stroke="#40689a" stroke-width="0.3"/>
+<text x="238" y="79" font-size="3.5" fill="#172b4d">Mega + sockets</text>
+<rect x="290" y="61" width="36" height="38" fill="#f0d3ad" stroke="#334155" stroke-width="0.3"/>
+<text x="293" y="75" font-size="3" fill="#172b4d">R / C / TP / JP</text>
+<text x="230" y="109" font-size="3" fill="#172b4d">Assembly shift: +18 mm</text>
+<text x="230" y="115" font-size="3" fill="#172b4d">Slot-to-socket gap: 19.44 mm</text>
+<text x="230" y="121" font-size="3" fill="#172b4d">Bottom courtyard margin: 2 mm</text>
+<text x="10" y="145" font-size="4">Yellow: reserved strip, NOT the measured cartridge outline.</text>
+<text x="10" y="154" font-size="4">Whole lower assembly moves away from slot; USB remains on left.</text>
+<text x="10" y="163" font-size="4">Cartridge overhang and handling margin remain unknown. No collision-free claim.</text>
+<text x="10" y="177" font-size="4" fill="#ad3030">PROPOSALS ONLY / 4 LAYERS / NO ROUTING OR MOUNTING DESIGN</text>
+</svg>

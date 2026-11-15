@@ -1,0 +1,4 @@
+A: 47 connected nets, 82 straight segments; sum of 35 direct GPIO distances = 1289.4 mm
+B: 47 connected nets, 82 straight segments; sum of 35 direct GPIO distances = 1055.1 mm
+C: 47 connected nets, 82 straight segments; sum of 35 direct GPIO distances = 795.2 mm
+C65: 47 connected nets, 82 straight segments; sum of 35 direct GPIO distances = 1133.9 mm
