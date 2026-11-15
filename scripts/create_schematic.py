@@ -19,7 +19,7 @@ def boxlib(name,pins,width,height):
 with (ROOT/'hardware/pinmap.csv').open() as f: rows=list(csv.DictReader(f))
 with (ROOT/'hardware/bom.csv').open() as f: bom=list(csv.DictReader(f))
 gpio=[r for r in rows if r['connection']=='gpio']
-module=[(r['mega_pin'],'MEGA_'+r['mega_pin'],r['signal'],r['mcu_direction']) for r in gpio]+[('5V','5V_LOGICAL','+5V','power_out'),('GND','GND_LOGICAL','GND','passive')]
+module=[(r['mega_pin'],'MEGA_'+r['mega_pin'],r['signal'],r['mcu_direction']) for r in gpio]+[('5V','5V_LOGICAL','+5V','power_out'),('GND','GND_LOGICAL','GND','power_out')]
 libs=[boxlib('MegaProLogical',[pin(n,label,25.08,-i*3.81,180,kind) for i,(n,label,net,kind) in enumerate(module)],40,(len(module)-1)*3.81+3)]
 jpins=[]
 for i,r in enumerate(rows):
@@ -70,10 +70,17 @@ text('Data bus INPUT ONLY. /WR has no MCU path. No write-enable jumper.',25,226)
 text('Remove USB and verify external 5V is off before cartridge exchange.',25,234)
 text('R1-R7 / C1-C3: Akizuki THT parts, exact part numbers and lead spacing TBD.',25,377)
 text('C1 near J1-27; C2 near J1-58; C3 near slot. USB 5V path requires physical verification.',25,385)
-text('No ERC or netlist comparison completed at checkpoint 2.',25,393)
+text('Logical connectivity reviewed; physical verification and footprints still pending.',25,393)
 s=f'''(kicad_sch (version 20250114) (generator "eeschema") (uuid {uid('root')}) (paper "A2")
 (title_block (title "SFC ROM dumper - logical draft") (date "2026-11-15") (rev "0.1-draft") (comment 1 "NOT FOR MANUFACTURE"))
 (lib_symbols {''.join(libs)})
 {chr(10).join(items)}
 )'''
-OUT.mkdir(exist_ok=True);(OUT/(NAME+'.kicad_sch')).write_text(s)
+# Use the default 50 mil connection grid, including embedded library pins.
+import re
+def snap_coords(text):
+ return re.sub(r'\((at|xy) (-?[0-9.]+) (-?[0-9.]+)', lambda m: '('+m[1]+' '+str(round(round(float(m[2])/1.27)*1.27,4))+' '+str(round(round(float(m[3])/1.27)*1.27,4)),text)
+OUT.mkdir(exist_ok=True)
+(OUT/(NAME+'.kicad_sch')).write_text(snap_coords(s))
+(OUT/'Draft.kicad_sym').write_text('(kicad_symbol_lib (version 20250114) (generator "kicad_symbol_editor") '+snap_coords(''.join(libs).replace('"Draft:', '"'))+')')
+(OUT/'sym-lib-table').write_text('(sym_lib_table (version 7) (lib (name "Draft") (type "KiCad") (uri "${KIPRJMOD}/Draft.kicad_sym") (options "") (descr "Project logical symbols; no physical footprint mapping")))')
