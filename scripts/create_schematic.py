@@ -1,0 +1,79 @@
+"""Generate the logical-only draft from the reviewed CSVs; no footprints."""
+import csv
+import json
+from pathlib import Path
+import uuid
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'hardware/schematic'
+NAME='sfc_dumper'
+def uid(s): return str(uuid.uuid5(uuid.NAMESPACE_URL, 'sfc-dumper/draft/'+s))
+def q(s): return json.dumps(str(s),ensure_ascii=False)
+def effects(size=1.27, extra=''):return f'(effects (font (size {size} {size})) {extra})'
+def prop(k,v,x,y,hide=False):return f'(property {q(k)} {q(v)} (at {x} {y} 0) {effects(extra="hide" if hide else "")})'
+def pin(num,name,x,y,angle,kind):return f'(pin {kind} line (at {x} {y} {angle}) (length 5.08) (name {q(name)} {effects(1)}) (number {q(num)} {effects(.9)}))'
+def boxlib(name,pins,width,height):
+ return f'''(symbol "Draft:{name}" (pin_names (offset 1)) (in_bom yes) (on_board yes)
+ {prop('Reference','U',0,5)} {prop('Value',name,0,2)}
+ (symbol "{name}_0_1" (rectangle (start {-width/2} 2.54) (end {width/2} {-height}) (stroke (width .254) (type default)) (fill (type background))))
+ (symbol "{name}_1_1" {''.join(pins)}))'''
+with (ROOT/'hardware/pinmap.csv').open() as f: rows=list(csv.DictReader(f))
+with (ROOT/'hardware/bom.csv').open() as f: bom=list(csv.DictReader(f))
+gpio=[r for r in rows if r['connection']=='gpio']
+module=[(r['mega_pin'],'MEGA_'+r['mega_pin'],r['signal'],r['mcu_direction']) for r in gpio]+[('5V','5V_LOGICAL','+5V','power_out'),('GND','GND_LOGICAL','GND','passive')]
+libs=[boxlib('MegaProLogical',[pin(n,label,25.08,-i*3.81,180,kind) for i,(n,label,net,kind) in enumerate(module)],40,(len(module)-1)*3.81+3)]
+jpins=[]
+for i,r in enumerate(rows):
+ kind='output' if r['mcu_direction']=='input' else 'input' if r['connection'] in ('gpio','fixed') else 'power_in' if r['connection']=='power' else 'passive'
+ jpins.append(pin(r['slot_pin'],r['signal'],-30.08,-i*3.81,0,kind))
+libs.append(boxlib('SFC62Logical',jpins,50,61*3.81+3))
+for name,shape in [('R','(rectangle (start -1.27 2.54) (end 1.27 -2.54) (stroke (width .254) (type default)) (fill (type none)))'),('C','(polyline (pts (xy -2.54 .76) (xy 2.54 .76)) (stroke (width .254) (type default)) (fill (type none))) (polyline (pts (xy -2.54 -.76) (xy 2.54 -.76)) (stroke (width .254) (type default)) (fill (type none)))')]:
+ length=2.54 if name=='R' else 4.32
+ pins=''.join(pin(str(i),'',0,y,a,'passive').replace('(length 5.08)',f'(length {length})') for i,y,a in [(1,5.08,270),(2,-5.08,90)])
+ libs.append(f'(symbol "Draft:{name}" (pin_names hide) (in_bom yes) (on_board yes) {prop("Reference",name,4,2)} {prop("Value",name,4,-2)} (symbol "{name}_0_1" {shape}) (symbol "{name}_1_1" {pins}))')
+libs.append(f'(symbol "Draft:TP" (pin_names hide) (in_bom no) (on_board yes) {prop("Reference","TP",0,4)} {prop("Value","TestPoint",0,2)} (symbol "TP_0_1" (circle (center 0 0) (radius 1) (stroke (width .254) (type default)) (fill (type none)))) (symbol "TP_1_1" {pin("1","",0,-5.08,90,"passive").replace("(length 5.08)","(length 4.08)")}))')
+items=[]
+def text(s,x,y,size=1.5):items.append(f'(text {q(s)} (at {x} {y} 0) {effects(size,"(justify left)")} (uuid {uid("text"+s)}))')
+def symbol(lib,ref,value,x,y):
+ ident=uid(ref)
+ items.append(f'''(symbol (lib_id "Draft:{lib}") (at {x} {y} 0) (unit 1) (in_bom {'no' if lib=='TP' else 'yes'}) (on_board yes) (dnp no) (uuid {ident})
+ {prop('Reference',ref,x+7 if lib in ('R','C') else x,y-3 if lib in ('R','C') else y-10)}
+ {prop('Value',value,x+12 if lib in ('R','C') else x,y+1 if lib in ('R','C') else y-6)}
+ {prop('Footprint','',x,y,True)}
+ {prop('Status','LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED',x,y,True)}
+ (instances (project "{NAME}" (path "/{uid('root')}" (reference {q(ref)}) (unit 1)))))''')
+def wire(x,y,xx,yy):items.append(f'(wire (pts (xy {x} {y}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid {uid(f"wire{x},{y},{xx},{yy}")}))')
+def label(net,x,y):items.append(f'(label {q(net)} (at {x} {y} 0) {effects(1,"(justify left bottom)")} (uuid {uid(f"label{net}{x},{y}")}))')
+symbol('MegaProLogical','U1','Mega2560 Pro TYPE-C (logical)',65,50)
+for i,(_,_,net,_) in enumerate(module):
+ y=round(50+i*3.81,4);wire(90.08,y,100,y);label(net,100,y)
+symbol('SFC62Logical','J1','SFC 62 contacts (OSCR numbering)',330,50)
+for i,r in enumerate(rows):
+ y=round(50+i*3.81,4)
+ if r['connection']=='nc': items.append(f'(no_connect (at 299.92 {y}) (uuid {uid("nc"+r["slot_pin"])}))')
+ else:wire(299.92,y,260,y);label(r['signal'],260,y)
+for i,r in enumerate(bom[:10]):
+ x=455;y=55+i*29
+ symbol(r['ref'][0],r['ref'],r['value'],x,y)
+ wire(x,y-5.08,x,y-10);label(r['net_1'],x,y-10)
+ wire(x,y+5.08,x,y+10);label(r['net_2'],x,y+10)
+ text('THT; '+('1%; >=0.125W' if i<7 else 'X7R; >=16V')+'; '+r['placement'],477,y+6,1.1)
+tps=['+5V','GND','CART_RD_N','CART_CS_N','CART_RESET_N','CART_WR_N','CART_A0','CART_A8','CART_A16','CART_D0','CART_D7']
+for i,net in enumerate(tps):
+ x=50+(i%3)*62;y=255+(i//3)*30
+ symbol('TP','TP'+str(i+1),net,x,y);wire(x,y+5.08,x,y+10);label(net,x,y+10)
+text('SFC ROM DUMPER - LOGICAL SCHEMATIC DRAFT',25,20,3)
+text('NOT FOR PCB TRANSFER / MANUFACTURE - footprints and module physical pads unverified',25,29,2)
+text('U1: used logical pins only; not a complete physical header inventory.',25,202)
+text('D0/D1: USART0 reserved. D8 and D16: no cartridge connection. Serial2 prohibited.',25,210)
+text('J2 sockets and U1 headers: count, physical pin mapping and dimensions TBD.',25,218)
+text('Data bus INPUT ONLY. /WR has no MCU path. No write-enable jumper.',25,226)
+text('Remove USB and verify external 5V is off before cartridge exchange.',25,234)
+text('R1-R7 / C1-C3: Akizuki THT parts, exact part numbers and lead spacing TBD.',25,377)
+text('C1 near J1-27; C2 near J1-58; C3 near slot. USB 5V path requires physical verification.',25,385)
+text('No ERC or netlist comparison completed at checkpoint 2.',25,393)
+s=f'''(kicad_sch (version 20250114) (generator "eeschema") (uuid {uid('root')}) (paper "A2")
+(title_block (title "SFC ROM dumper - logical draft") (date "2026-11-15") (rev "0.1-draft") (comment 1 "NOT FOR MANUFACTURE"))
+(lib_symbols {''.join(libs)})
+{chr(10).join(items)}
+)'''
+OUT.mkdir(exist_ok=True);(OUT/(NAME+'.kicad_sch')).write_text(s)
