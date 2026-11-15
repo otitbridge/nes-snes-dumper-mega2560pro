@@ -7,6 +7,8 @@ from layout_positions import c65_position
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/'hardware/schematic/sfc_dumper.kicad_pcb'
+if OUT.exists() and list(p.LoadBoard(str(OUT)).GetTracks()):
+    raise SystemExit('Refuse to overwrite routed PCB. Use the saved routing input or edit the current board explicitly.')
 tree = ET.parse(ROOT/'hardware/schematic/reports/netlist.xml')
 b = p.BOARD()
 b.SetCopperLayerCount(4)

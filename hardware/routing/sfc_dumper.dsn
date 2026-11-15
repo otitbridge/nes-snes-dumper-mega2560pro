@@ -1,0 +1,854 @@
+(pcb "hardware/routing/sfc_dumper.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.6")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer In1.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (layer In2.Cu
+      (type signal)
+      (property
+        (index 2)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 3)
+      )
+    )
+    (boundary
+      (path pcb 0  100000 -85000  0 -85000  0 0  100000 0  100000 -85000)
+    )
+    (plane /GND (polygon In1.Cu 0  500 -500  99500 -500  99500 -84500  500 -84500  500 -500))
+    (plane /GND (polygon In2.Cu 0  500 -500  99500 -500  99500 -84500  500 -84500  500 -500))
+    (keepout "" (polygon F.Cu 0  9019.35 -80000  8942.12 -80784.1  8713.4 -81538.1  8341.97 -82233
+            7842.11 -82842.1  7233.03 -83342  6538.14 -83713.4  5784.14 -83942.1
+            5000 -84019.4  4215.86 -83942.1  3461.86 -83713.4  2766.97 -83342
+            2157.89 -82842.1  1658.03 -82233  1286.6 -81538.1  1057.88 -80784.1
+            980.645 -80000  1057.88 -79215.9  1286.6 -78461.9  1658.03 -77767
+            2157.89 -77157.9  2766.97 -76658  3461.86 -76286.6  4215.86 -76057.9
+            5000 -75980.6  5784.14 -76057.9  6538.14 -76286.6  7233.03 -76658
+            7842.11 -77157.9  8341.97 -77767  8713.4 -78461.9  8942.12 -79215.9
+            9019.35 -80000))
+    (keepout "" (polygon B.Cu 0  9019.35 -80000  8942.12 -80784.1  8713.4 -81538.1  8341.97 -82233
+            7842.11 -82842.1  7233.03 -83342  6538.14 -83713.4  5784.14 -83942.1
+            5000 -84019.4  4215.86 -83942.1  3461.86 -83713.4  2766.97 -83342
+            2157.89 -82842.1  1658.03 -82233  1286.6 -81538.1  1057.88 -80784.1
+            980.645 -80000  1057.88 -79215.9  1286.6 -78461.9  1658.03 -77767
+            2157.89 -77157.9  2766.97 -76658  3461.86 -76286.6  4215.86 -76057.9
+            5000 -75980.6  5784.14 -76057.9  6538.14 -76286.6  7233.03 -76658
+            7842.11 -77157.9  8341.97 -77767  8713.4 -78461.9  8942.12 -79215.9
+            9019.35 -80000))
+    (keepout "" (polygon In1.Cu 0  9019.35 -80000  8942.12 -80784.1  8713.4 -81538.1  8341.97 -82233
+            7842.11 -82842.1  7233.03 -83342  6538.14 -83713.4  5784.14 -83942.1
+            5000 -84019.4  4215.86 -83942.1  3461.86 -83713.4  2766.97 -83342
+            2157.89 -82842.1  1658.03 -82233  1286.6 -81538.1  1057.88 -80784.1
+            980.645 -80000  1057.88 -79215.9  1286.6 -78461.9  1658.03 -77767
+            2157.89 -77157.9  2766.97 -76658  3461.86 -76286.6  4215.86 -76057.9
+            5000 -75980.6  5784.14 -76057.9  6538.14 -76286.6  7233.03 -76658
+            7842.11 -77157.9  8341.97 -77767  8713.4 -78461.9  8942.12 -79215.9
+            9019.35 -80000))
+    (keepout "" (polygon In2.Cu 0  9019.35 -80000  8942.12 -80784.1  8713.4 -81538.1  8341.97 -82233
+            7842.11 -82842.1  7233.03 -83342  6538.14 -83713.4  5784.14 -83942.1
+            5000 -84019.4  4215.86 -83942.1  3461.86 -83713.4  2766.97 -83342
+            2157.89 -82842.1  1658.03 -82233  1286.6 -81538.1  1057.88 -80784.1
+            980.645 -80000  1057.88 -79215.9  1286.6 -78461.9  1658.03 -77767
+            2157.89 -77157.9  2766.97 -76658  3461.86 -76286.6  4215.86 -76057.9
+            5000 -75980.6  5784.14 -76057.9  6538.14 -76286.6  7233.03 -76658
+            7842.11 -77157.9  8341.97 -77767  8713.4 -78461.9  8942.12 -79215.9
+            9019.35 -80000))
+    (keepout "" (polygon F.Cu 0  99019.4 -80000  98942.1 -80784.1  98713.4 -81538.1  98342 -82233
+            97842.1 -82842.1  97233 -83342  96538.1 -83713.4  95784.1 -83942.1
+            95000 -84019.4  94215.9 -83942.1  93461.9 -83713.4  92767 -83342
+            92157.9 -82842.1  91658 -82233  91286.6 -81538.1  91057.9 -80784.1
+            90980.6 -80000  91057.9 -79215.9  91286.6 -78461.9  91658 -77767
+            92157.9 -77157.9  92767 -76658  93461.9 -76286.6  94215.9 -76057.9
+            95000 -75980.6  95784.1 -76057.9  96538.1 -76286.6  97233 -76658
+            97842.1 -77157.9  98342 -77767  98713.4 -78461.9  98942.1 -79215.9
+            99019.4 -80000))
+    (keepout "" (polygon B.Cu 0  99019.4 -80000  98942.1 -80784.1  98713.4 -81538.1  98342 -82233
+            97842.1 -82842.1  97233 -83342  96538.1 -83713.4  95784.1 -83942.1
+            95000 -84019.4  94215.9 -83942.1  93461.9 -83713.4  92767 -83342
+            92157.9 -82842.1  91658 -82233  91286.6 -81538.1  91057.9 -80784.1
+            90980.6 -80000  91057.9 -79215.9  91286.6 -78461.9  91658 -77767
+            92157.9 -77157.9  92767 -76658  93461.9 -76286.6  94215.9 -76057.9
+            95000 -75980.6  95784.1 -76057.9  96538.1 -76286.6  97233 -76658
+            97842.1 -77157.9  98342 -77767  98713.4 -78461.9  98942.1 -79215.9
+            99019.4 -80000))
+    (keepout "" (polygon In1.Cu 0  99019.4 -80000  98942.1 -80784.1  98713.4 -81538.1  98342 -82233
+            97842.1 -82842.1  97233 -83342  96538.1 -83713.4  95784.1 -83942.1
+            95000 -84019.4  94215.9 -83942.1  93461.9 -83713.4  92767 -83342
+            92157.9 -82842.1  91658 -82233  91286.6 -81538.1  91057.9 -80784.1
+            90980.6 -80000  91057.9 -79215.9  91286.6 -78461.9  91658 -77767
+            92157.9 -77157.9  92767 -76658  93461.9 -76286.6  94215.9 -76057.9
+            95000 -75980.6  95784.1 -76057.9  96538.1 -76286.6  97233 -76658
+            97842.1 -77157.9  98342 -77767  98713.4 -78461.9  98942.1 -79215.9
+            99019.4 -80000))
+    (keepout "" (polygon In2.Cu 0  99019.4 -80000  98942.1 -80784.1  98713.4 -81538.1  98342 -82233
+            97842.1 -82842.1  97233 -83342  96538.1 -83713.4  95784.1 -83942.1
+            95000 -84019.4  94215.9 -83942.1  93461.9 -83713.4  92767 -83342
+            92157.9 -82842.1  91658 -82233  91286.6 -81538.1  91057.9 -80784.1
+            90980.6 -80000  91057.9 -79215.9  91286.6 -78461.9  91658 -77767
+            92157.9 -77157.9  92767 -76658  93461.9 -76286.6  94215.9 -76057.9
+            95000 -75980.6  95784.1 -76057.9  96538.1 -76286.6  97233 -76658
+            97842.1 -77157.9  98342 -77767  98713.4 -78461.9  98942.1 -79215.9
+            99019.4 -80000))
+    (keepout "" (polygon F.Cu 0  9019.35 -5000  8942.12 -5784.14  8713.4 -6538.14  8341.97 -7233.03
+            7842.11 -7842.11  7233.03 -8341.97  6538.14 -8713.4  5784.14 -8942.12
+            5000 -9019.35  4215.86 -8942.12  3461.86 -8713.4  2766.97 -8341.97
+            2157.89 -7842.11  1658.03 -7233.03  1286.6 -6538.14  1057.88 -5784.14
+            980.645 -5000  1057.88 -4215.86  1286.6 -3461.86  1658.03 -2766.97
+            2157.89 -2157.89  2766.97 -1658.03  3461.86 -1286.6  4215.86 -1057.88
+            5000 -980.645  5784.14 -1057.88  6538.14 -1286.6  7233.03 -1658.03
+            7842.11 -2157.89  8341.97 -2766.97  8713.4 -3461.86  8942.12 -4215.86
+            9019.35 -5000))
+    (keepout "" (polygon B.Cu 0  9019.35 -5000  8942.12 -5784.14  8713.4 -6538.14  8341.97 -7233.03
+            7842.11 -7842.11  7233.03 -8341.97  6538.14 -8713.4  5784.14 -8942.12
+            5000 -9019.35  4215.86 -8942.12  3461.86 -8713.4  2766.97 -8341.97
+            2157.89 -7842.11  1658.03 -7233.03  1286.6 -6538.14  1057.88 -5784.14
+            980.645 -5000  1057.88 -4215.86  1286.6 -3461.86  1658.03 -2766.97
+            2157.89 -2157.89  2766.97 -1658.03  3461.86 -1286.6  4215.86 -1057.88
+            5000 -980.645  5784.14 -1057.88  6538.14 -1286.6  7233.03 -1658.03
+            7842.11 -2157.89  8341.97 -2766.97  8713.4 -3461.86  8942.12 -4215.86
+            9019.35 -5000))
+    (keepout "" (polygon In1.Cu 0  9019.35 -5000  8942.12 -5784.14  8713.4 -6538.14  8341.97 -7233.03
+            7842.11 -7842.11  7233.03 -8341.97  6538.14 -8713.4  5784.14 -8942.12
+            5000 -9019.35  4215.86 -8942.12  3461.86 -8713.4  2766.97 -8341.97
+            2157.89 -7842.11  1658.03 -7233.03  1286.6 -6538.14  1057.88 -5784.14
+            980.645 -5000  1057.88 -4215.86  1286.6 -3461.86  1658.03 -2766.97
+            2157.89 -2157.89  2766.97 -1658.03  3461.86 -1286.6  4215.86 -1057.88
+            5000 -980.645  5784.14 -1057.88  6538.14 -1286.6  7233.03 -1658.03
+            7842.11 -2157.89  8341.97 -2766.97  8713.4 -3461.86  8942.12 -4215.86
+            9019.35 -5000))
+    (keepout "" (polygon In2.Cu 0  9019.35 -5000  8942.12 -5784.14  8713.4 -6538.14  8341.97 -7233.03
+            7842.11 -7842.11  7233.03 -8341.97  6538.14 -8713.4  5784.14 -8942.12
+            5000 -9019.35  4215.86 -8942.12  3461.86 -8713.4  2766.97 -8341.97
+            2157.89 -7842.11  1658.03 -7233.03  1286.6 -6538.14  1057.88 -5784.14
+            980.645 -5000  1057.88 -4215.86  1286.6 -3461.86  1658.03 -2766.97
+            2157.89 -2157.89  2766.97 -1658.03  3461.86 -1286.6  4215.86 -1057.88
+            5000 -980.645  5784.14 -1057.88  6538.14 -1286.6  7233.03 -1658.03
+            7842.11 -2157.89  8341.97 -2766.97  8713.4 -3461.86  8942.12 -4215.86
+            9019.35 -5000))
+    (keepout "" (polygon F.Cu 0  99019.4 -5000  98942.1 -5784.14  98713.4 -6538.14  98342 -7233.03
+            97842.1 -7842.11  97233 -8341.97  96538.1 -8713.4  95784.1 -8942.12
+            95000 -9019.35  94215.9 -8942.12  93461.9 -8713.4  92767 -8341.97
+            92157.9 -7842.11  91658 -7233.03  91286.6 -6538.14  91057.9 -5784.14
+            90980.6 -5000  91057.9 -4215.86  91286.6 -3461.86  91658 -2766.97
+            92157.9 -2157.89  92767 -1658.03  93461.9 -1286.6  94215.9 -1057.88
+            95000 -980.645  95784.1 -1057.88  96538.1 -1286.6  97233 -1658.03
+            97842.1 -2157.89  98342 -2766.97  98713.4 -3461.86  98942.1 -4215.86
+            99019.4 -5000))
+    (keepout "" (polygon B.Cu 0  99019.4 -5000  98942.1 -5784.14  98713.4 -6538.14  98342 -7233.03
+            97842.1 -7842.11  97233 -8341.97  96538.1 -8713.4  95784.1 -8942.12
+            95000 -9019.35  94215.9 -8942.12  93461.9 -8713.4  92767 -8341.97
+            92157.9 -7842.11  91658 -7233.03  91286.6 -6538.14  91057.9 -5784.14
+            90980.6 -5000  91057.9 -4215.86  91286.6 -3461.86  91658 -2766.97
+            92157.9 -2157.89  92767 -1658.03  93461.9 -1286.6  94215.9 -1057.88
+            95000 -980.645  95784.1 -1057.88  96538.1 -1286.6  97233 -1658.03
+            97842.1 -2157.89  98342 -2766.97  98713.4 -3461.86  98942.1 -4215.86
+            99019.4 -5000))
+    (keepout "" (polygon In1.Cu 0  99019.4 -5000  98942.1 -5784.14  98713.4 -6538.14  98342 -7233.03
+            97842.1 -7842.11  97233 -8341.97  96538.1 -8713.4  95784.1 -8942.12
+            95000 -9019.35  94215.9 -8942.12  93461.9 -8713.4  92767 -8341.97
+            92157.9 -7842.11  91658 -7233.03  91286.6 -6538.14  91057.9 -5784.14
+            90980.6 -5000  91057.9 -4215.86  91286.6 -3461.86  91658 -2766.97
+            92157.9 -2157.89  92767 -1658.03  93461.9 -1286.6  94215.9 -1057.88
+            95000 -980.645  95784.1 -1057.88  96538.1 -1286.6  97233 -1658.03
+            97842.1 -2157.89  98342 -2766.97  98713.4 -3461.86  98942.1 -4215.86
+            99019.4 -5000))
+    (keepout "" (polygon In2.Cu 0  99019.4 -5000  98942.1 -5784.14  98713.4 -6538.14  98342 -7233.03
+            97842.1 -7842.11  97233 -8341.97  96538.1 -8713.4  95784.1 -8942.12
+            95000 -9019.35  94215.9 -8942.12  93461.9 -8713.4  92767 -8341.97
+            92157.9 -7842.11  91658 -7233.03  91286.6 -6538.14  91057.9 -5784.14
+            90980.6 -5000  91057.9 -4215.86  91286.6 -3461.86  91658 -2766.97
+            92157.9 -2157.89  92767 -1658.03  93461.9 -1286.6  94215.9 -1057.88
+            95000 -980.645  95784.1 -1057.88  96538.1 -1286.6  97233 -1658.03
+            97842.1 -2157.89  98342 -2766.97  98713.4 -3461.86  98942.1 -4215.86
+            99019.4 -5000))
+    (via "Via[0-3]_600:300_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component R_MFS25_P7.62
+      (place R2 74000 -37000 front 0 (PN 10k))
+      (place R1 62000 -37000 front 0 (PN 10k))
+      (place R3 62000 -43000 front 0 (PN 10k))
+      (place R5 62000 -49000 front 0 (PN 10k))
+      (place R4 74000 -43000 front 0 (PN 10k))
+      (place R7 62000 -55000 front 0 (PN 10k))
+      (place R6 74000 -49000 front 0 (PN 10k))
+    )
+    (component TP_Plated_D0.8
+      (place TP5 82000 -59000 front 0 (PN CART_RESET_N))
+      (place TP13 78500 -63000 front 0 (PN CPU_CLK))
+      (place TP17 92500 -63000 front 0 (PN CIC_DATA_0))
+      (place TP9 96000 -59000 front 0 (PN CART_A16))
+      (place TP10 68000 -63000 front 0 (PN CART_D0))
+      (place TP6 85500 -59000 front 0 (PN CART_WR_N))
+      (place TP11 71500 -63000 front 0 (PN CART_D7))
+      (place TP16 89000 -63000 front 0 (PN CIC_RESET))
+      (place TP14 82000 -63000 front 0 (PN CIC_CLK))
+      (place TP2 71500 -59000 front 0 (PN GND))
+      (place TP8 92500 -59000 front 0 (PN CART_A8))
+      (place TP15 85500 -63000 front 0 (PN CIC_DATA_1))
+      (place TP4 78500 -59000 front 0 (PN CART_CS_N))
+      (place TP12 75000 -63000 front 0 (PN MASTER_CLK))
+      (place TP7 89000 -59000 front 0 (PN CART_A0))
+      (place TP3 75000 -59000 front 0 (PN CART_RD_N))
+      (place TP1 68000 -59000 front 0 (PN +5V))
+    )
+    (component C_Murata_RDER71H104
+      (place C2 84000 -29000 front 0 (PN 100nF))
+      (place C1 77500 -29000 front 0 (PN 100nF))
+    )
+    (component MountingHole_M3_D3.2_Keepout8
+      (place H1 5000 -5000 front 0 (PN M3))
+      (place H3 5000 -80000 front 0 (PN M3))
+      (place H2 95000 -5000 front 0 (PN M3))
+      (place H4 95000 -80000 front 0 (PN M3))
+    )
+    (component OpenPads_P2.54
+      (place JP2 92000 -49000 front 0 (PN "OPEN - PADS ONLY"))
+      (place JP1 85000 -49000 front 0 (PN "OPEN - PADS ONLY"))
+    )
+    (component SFC62_Label_PosY
+      (place J1 50000 -15000 front 0 (PN "SFC 62 contacts (OSCR numbering)"))
+    )
+    (component C_Murata_RDEC71H475
+      (place C3 91000 -43000 front 0 (PN 4.7uF))
+    )
+    (component MegaPro86_FHU
+      (place U1 1500 -34000 front 0 (PN "Mega2560 Pro TYPE-C (86-pad basis)"))
+    )
+  )
+  (library
+    (image R_MFS25_P7.62
+      (outline (polygon signal 0  9015 -1545  -1395 -1545  -1395 1545  9015 1545))
+      (outline (path signal 100  1810 1050  5810 1050  5810 -1050  1810 -1050  1810 1050))
+      (pin Round[A]Pad_1800.000000_um 1 0 0)
+      (pin Round[A]Pad_1800.000000_um 2 7620 0)
+    )
+    (image TP_Plated_D0.8
+      (outline (polygon signal 0  246.49 1477.13  486.254 1416.41  712.755 1317.06  919.817 1181.78
+            1101.78 1014.27  1253.7 819.082  1371.42 601.561  1451.73 367.63
+            1492.45 123.615  1495 0  1492.45 -123.614  1451.73 -367.629
+            1371.42 -601.56  1253.7 -819.081  1101.78 -1014.26  919.817 -1181.78
+            712.755 -1317.06  486.254 -1416.41  246.49 -1477.13  0 -1497.55
+            -246.491 -1477.13  -486.255 -1416.41  -712.756 -1317.06  -919.818 -1181.78
+            -1101.79 -1014.26  -1253.7 -819.081  -1371.42 -601.56  -1451.73 -367.629
+            -1492.44 -123.665  -1492.44 123.666  -1451.73 367.63  -1371.42 601.561
+            -1253.7 819.082  -1101.79 1014.27  -919.818 1181.78  -712.756 1317.06
+            -486.255 1416.41  -246.491 1477.13  0 1497.55))
+      (pin Round[A]Pad_1800.000000_um 1 0 0)
+    )
+    (image C_Murata_RDER71H104
+      (outline (polygon signal 0  4245 -1745  -1745 -1745  -1745 1745  4245 1745))
+      (outline (path signal 100  -1250 1250  3750 1250  3750 -1250  -1250 -1250  -1250 1250))
+      (pin Round[A]Pad_1800.000000_um 1 0 0)
+      (pin Round[A]Pad_1800.000000_um 2 2500 0)
+    )
+    (image MountingHole_M3_D3.2_Keepout8
+      (outline (polygon signal 0  99.655 3996.24  497.062 3966.46  889.524 3897.26  1273.14 3789.32
+            1644.11 3643.73  1998.74 3461.93  2333.51 3245.71  2645.08 2997.24
+            2930.36 2718.98  3186.52 2413.7  3411.02 2084.43  3601.61 1734.44
+            3756.4 1367.23  3873.87 986.409  3952.84 595.791  3992.52 199.234
+            3995 0  3992.52 -199.233  3952.84 -595.79  3873.87 -986.408
+            3756.4 -1367.22  3601.61 -1734.44  3411.02 -2084.43  3186.52 -2413.7
+            2930.36 -2718.98  2645.08 -2997.24  2333.51 -3245.7  1998.74 -3461.92
+            1644.11 -3643.73  1273.14 -3789.32  889.524 -3897.26  497.062 -3966.46
+            99.655 -3996.24  -298.73 -3986.31  -694.15 -3936.75  -1082.68 -3848.07
+            -1460.44 -3721.15  -1823.7 -3557.25  -2168.82 -3357.99  -2492.39 -3125.35
+            -2791.19 -2861.67  -3062.25 -2569.53  -3302.88 -2251.86  -3510.68 -1911.82
+            -3683.59 -1552.76  -3819.89 -1178.28  -3918.22 -792.087  -3977.62 -398.024
+            -3997.48 0  -3977.62 398.025  -3918.22 792.088  -3819.89 1178.28
+            -3683.59 1552.76  -3510.68 1911.82  -3302.88 2251.86  -3062.25 2569.54
+            -2791.19 2861.67  -2492.39 3125.35  -2168.82 3357.99  -1823.7 3557.25
+            -1460.44 3721.15  -1082.68 3848.07  -694.15 3936.75  -298.73 3986.31))
+      (keepout "" (circle F.Cu 3700))
+      (keepout "" (circle In1.Cu 3700))
+      (keepout "" (circle In2.Cu 3700))
+      (keepout "" (circle B.Cu 3700))
+    )
+    (image OpenPads_P2.54
+      (outline (polygon signal 0  4305 -1765  -1765 -1765  -1765 1765  4305 1765))
+      (outline (path signal 100  -1270 1270  3810 1270  3810 -1270  -1270 -1270  -1270 1270))
+      (pin Round[A]Pad_1800.000000_um 1 0 0)
+      (pin Round[A]Pad_1800.000000_um 2 2540 0)
+    )
+    (image SFC62_Label_PosY
+      (outline (polygon signal 0  48495 -4995  -48495 -4995  -48495 4995  48495 4995))
+      (outline (path signal 100  -48000 4500  48000 4500  48000 -4500  -48000 -4500  -48000 4500))
+      (pin Round[A]Pad_1524.000000_um 1 -42500 -2500)
+      (pin Round[A]Pad_1524.000000_um 2 -40000 -2500)
+      (pin Round[A]Pad_1524.000000_um 3 -37500 -2500)
+      (pin Round[A]Pad_1524.000000_um 4 -35000 -2500)
+      (pin Round[A]Pad_1524.000000_um 5 -27500 -2500)
+      (pin Round[A]Pad_1524.000000_um 6 -25000 -2500)
+      (pin Round[A]Pad_1524.000000_um 7 -22500 -2500)
+      (pin Round[A]Pad_1524.000000_um 8 -20000 -2500)
+      (pin Round[A]Pad_1524.000000_um 9 -17500 -2500)
+      (pin Round[A]Pad_1524.000000_um 10 -15000 -2500)
+      (pin Round[A]Pad_1524.000000_um 11 -12500 -2500)
+      (pin Round[A]Pad_1524.000000_um 12 -10000 -2500)
+      (pin Round[A]Pad_1524.000000_um 13 -7500 -2500)
+      (pin Round[A]Pad_1524.000000_um 14 -5000 -2500)
+      (pin Round[A]Pad_1524.000000_um 15 -2500 -2500)
+      (pin Round[A]Pad_1524.000000_um 16 0 -2500)
+      (pin Round[A]Pad_1524.000000_um 17 2500 -2500)
+      (pin Round[A]Pad_1524.000000_um 18 5000 -2500)
+      (pin Round[A]Pad_1524.000000_um 19 7500 -2500)
+      (pin Round[A]Pad_1524.000000_um 20 10000 -2500)
+      (pin Round[A]Pad_1524.000000_um 21 12500 -2500)
+      (pin Round[A]Pad_1524.000000_um 22 15000 -2500)
+      (pin Round[A]Pad_1524.000000_um 23 17500 -2500)
+      (pin Round[A]Pad_1524.000000_um 24 20000 -2500)
+      (pin Round[A]Pad_1524.000000_um 25 22500 -2500)
+      (pin Round[A]Pad_1524.000000_um 26 25000 -2500)
+      (pin Round[A]Pad_1524.000000_um 27 27500 -2500)
+      (pin Round[A]Pad_1524.000000_um 28 35000 -2500)
+      (pin Round[A]Pad_1524.000000_um 29 37500 -2500)
+      (pin Round[A]Pad_1524.000000_um 30 40000 -2500)
+      (pin Round[A]Pad_1524.000000_um 31 42500 -2500)
+      (pin Round[A]Pad_1524.000000_um 32 -42500 2500)
+      (pin Round[A]Pad_1524.000000_um 33 -40000 2500)
+      (pin Round[A]Pad_1524.000000_um 34 -37500 2500)
+      (pin Round[A]Pad_1524.000000_um 35 -35000 2500)
+      (pin Round[A]Pad_1524.000000_um 36 -27500 2500)
+      (pin Round[A]Pad_1524.000000_um 37 -25000 2500)
+      (pin Round[A]Pad_1524.000000_um 38 -22500 2500)
+      (pin Round[A]Pad_1524.000000_um 39 -20000 2500)
+      (pin Round[A]Pad_1524.000000_um 40 -17500 2500)
+      (pin Round[A]Pad_1524.000000_um 41 -15000 2500)
+      (pin Round[A]Pad_1524.000000_um 42 -12500 2500)
+      (pin Round[A]Pad_1524.000000_um 43 -10000 2500)
+      (pin Round[A]Pad_1524.000000_um 44 -7500 2500)
+      (pin Round[A]Pad_1524.000000_um 45 -5000 2500)
+      (pin Round[A]Pad_1524.000000_um 46 -2500 2500)
+      (pin Round[A]Pad_1524.000000_um 47 0 2500)
+      (pin Round[A]Pad_1524.000000_um 48 2500 2500)
+      (pin Round[A]Pad_1524.000000_um 49 5000 2500)
+      (pin Round[A]Pad_1524.000000_um 50 7500 2500)
+      (pin Round[A]Pad_1524.000000_um 51 10000 2500)
+      (pin Round[A]Pad_1524.000000_um 52 12500 2500)
+      (pin Round[A]Pad_1524.000000_um 53 15000 2500)
+      (pin Round[A]Pad_1524.000000_um 54 17500 2500)
+      (pin Round[A]Pad_1524.000000_um 55 20000 2500)
+      (pin Round[A]Pad_1524.000000_um 56 22500 2500)
+      (pin Round[A]Pad_1524.000000_um 57 25000 2500)
+      (pin Round[A]Pad_1524.000000_um 58 27500 2500)
+      (pin Round[A]Pad_1524.000000_um 59 35000 2500)
+      (pin Round[A]Pad_1524.000000_um 60 37500 2500)
+      (pin Round[A]Pad_1524.000000_um 61 40000 2500)
+      (pin Round[A]Pad_1524.000000_um 62 42500 2500)
+    )
+    (image C_Murata_RDEC71H475
+      (outline (polygon signal 0  6395 -2070  -1395 -2070  -1395 2070  6395 2070))
+      (outline (path signal 100  -250 1575  5250 1575  5250 -1575  -250 -1575  -250 1575))
+      (pin Round[A]Pad_1800.000000_um 1 0 0)
+      (pin Round[A]Pad_1800.000000_um 2 5000 0)
+    )
+    (image MegaPro86_FHU
+      (outline (polygon signal 0  54995 -38995  -495 -38995  -495 995  54995 995))
+      (outline (path signal 50  385 -32960  54225 -32960  54225 -38160  385 -38160  385 -32960))
+      (outline (path signal 50  805 -550  53805 -550  53805 -37550  805 -37550  805 -550))
+      (outline (path signal 50  13085 60  54225 60  54225 -5140  13085 -5140  13085 60))
+      (outline (path signal 50  48835 -4830  54035 -4830  54035 -12950  48835 -12950  48835 -4830))
+      (pin Round[A]Pad_1800.000000_um 3V31 9525 -34290)
+      (pin Round[A]Pad_1800.000000_um 3V32 9525 -36830)
+      (pin Round[A]Pad_1800.000000_um 5V1 6985 -34290)
+      (pin Round[A]Pad_1800.000000_um 5V2 52705 -19050)
+      (pin Round[A]Pad_1800.000000_um 5V3 6985 -36830)
+      (pin Round[A]Pad_1800.000000_um A0 14605 -1270)
+      (pin Round[A]Pad_1800.000000_um A1 14605 -3810)
+      (pin Round[A]Pad_1800.000000_um A2 17145 -1270)
+      (pin Round[A]Pad_1800.000000_um A3 17145 -3810)
+      (pin Round[A]Pad_1800.000000_um A4 19685 -1270)
+      (pin Round[A]Pad_1800.000000_um A5 19685 -3810)
+      (pin Round[A]Pad_1800.000000_um A6 22225 -1270)
+      (pin Round[A]Pad_1800.000000_um A7 22225 -3810)
+      (pin Round[A]Pad_1800.000000_um A8 24765 -1270)
+      (pin Round[A]Pad_1800.000000_um A9 24765 -3810)
+      (pin Round[A]Pad_1800.000000_um A10 27305 -1270)
+      (pin Round[A]Pad_1800.000000_um A11 27305 -3810)
+      (pin Round[A]Pad_1800.000000_um A12 29845 -1270)
+      (pin Round[A]Pad_1800.000000_um A13 29845 -3810)
+      (pin Round[A]Pad_1800.000000_um A14 32385 -1270)
+      (pin Round[A]Pad_1800.000000_um A15 32385 -3810)
+      (pin Round[A]Pad_1800.000000_um AREF 12065 -34290)
+      (pin Round[A]Pad_1800.000000_um D0 14605 -34290)
+      (pin Round[A]Pad_1800.000000_um D1 14605 -36830)
+      (pin Round[A]Pad_1800.000000_um D2 17145 -34290)
+      (pin Round[A]Pad_1800.000000_um D3 17145 -36830)
+      (pin Round[A]Pad_1800.000000_um D4 19685 -34290)
+      (pin Round[A]Pad_1800.000000_um D5 19685 -36830)
+      (pin Round[A]Pad_1800.000000_um D6 22225 -34290)
+      (pin Round[A]Pad_1800.000000_um D7 22225 -36830)
+      (pin Round[A]Pad_1800.000000_um D8 24765 -34290)
+      (pin Round[A]Pad_1800.000000_um D9 24765 -36830)
+      (pin Round[A]Pad_1800.000000_um D10 27305 -34290)
+      (pin Round[A]Pad_1800.000000_um D11 27305 -36830)
+      (pin Round[A]Pad_1800.000000_um D12 29845 -34290)
+      (pin Round[A]Pad_1800.000000_um D13 29845 -36830)
+      (pin Round[A]Pad_1800.000000_um D14 32385 -34290)
+      (pin Round[A]Pad_1800.000000_um D15 32385 -36830)
+      (pin Round[A]Pad_1800.000000_um D16 34925 -34290)
+      (pin Round[A]Pad_1800.000000_um D17 34925 -36830)
+      (pin Round[A]Pad_1800.000000_um D18 37465 -34290)
+      (pin Round[A]Pad_1800.000000_um D19 37465 -36830)
+      (pin Round[A]Pad_1800.000000_um D20 40005 -34290)
+      (pin Round[A]Pad_1800.000000_um D21 40005 -36830)
+      (pin Round[A]Pad_1800.000000_um D22 42545 -34290)
+      (pin Round[A]Pad_1800.000000_um D23 42545 -36830)
+      (pin Round[A]Pad_1800.000000_um D24 45085 -34290)
+      (pin Round[A]Pad_1800.000000_um D25 45085 -36830)
+      (pin Round[A]Pad_1800.000000_um D26 47625 -34290)
+      (pin Round[A]Pad_1800.000000_um D27 47625 -36830)
+      (pin Round[A]Pad_1800.000000_um D28 50165 -34290)
+      (pin Round[A]Pad_1800.000000_um D29 50165 -36830)
+      (pin Round[A]Pad_1800.000000_um D30 52705 -34290)
+      (pin Round[A]Pad_1800.000000_um D31 52705 -36830)
+      (pin Round[A]Pad_1800.000000_um D32 34925 -1270)
+      (pin Round[A]Pad_1800.000000_um D33 34925 -3810)
+      (pin Round[A]Pad_1800.000000_um D34 37465 -1270)
+      (pin Round[A]Pad_1800.000000_um D35 37465 -3810)
+      (pin Round[A]Pad_1800.000000_um D36 40005 -1270)
+      (pin Round[A]Pad_1800.000000_um D37 40005 -3810)
+      (pin Round[A]Pad_1800.000000_um D38 42545 -1270)
+      (pin Round[A]Pad_1800.000000_um D39 42545 -3810)
+      (pin Round[A]Pad_1800.000000_um D40 45085 -1270)
+      (pin Round[A]Pad_1800.000000_um D41 45085 -3810)
+      (pin Round[A]Pad_1800.000000_um D42 47625 -1270)
+      (pin Round[A]Pad_1800.000000_um D43 47625 -3810)
+      (pin Round[A]Pad_1800.000000_um D44 50165 -1270)
+      (pin Round[A]Pad_1800.000000_um D45 50165 -3810)
+      (pin Round[A]Pad_1800.000000_um D46 52705 -1270)
+      (pin Round[A]Pad_1800.000000_um D47 52705 -3810)
+      (pin Round[A]Pad_1800.000000_um D48 52705 -6350)
+      (pin Round[A]Pad_1800.000000_um D49 50165 -6350)
+      (pin Round[A]Pad_1800.000000_um D50 52705 -8890)
+      (pin Round[A]Pad_1800.000000_um D51 50165 -8890)
+      (pin Round[A]Pad_1800.000000_um D52 52705 -11430)
+      (pin Round[A]Pad_1800.000000_um D53 50165 -11430)
+      (pin Round[A]Pad_1800.000000_um GND1 4445 -34290)
+      (pin Round[A]Pad_1800.000000_um GND2 4445 -36830)
+      (pin Round[A]Pad_1800.000000_um GND4 52705 -24130)
+      (pin Round[A]Pad_1800.000000_um MISO 50165 -19050)
+      (pin Round[A]Pad_1800.000000_um MOSI 52705 -21590)
+      (pin Round[A]Pad_1800.000000_um RST1 12065 -36830)
+      (pin Round[A]Pad_1800.000000_um RST2 50165 -24130)
+      (pin Round[A]Pad_1800.000000_um SCK 50165 -21590)
+      (pin Round[A]Pad_1800.000000_um VIN1 1905 -34290)
+      (pin Round[A]Pad_1800.000000_um VIN2 1905 -36830)
+    )
+    (padstack Round[A]Pad_1524.000000_um
+      (shape (circle F.Cu 1524))
+      (shape (circle In1.Cu 1524))
+      (shape (circle In2.Cu 1524))
+      (shape (circle B.Cu 1524))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1800.000000_um
+      (shape (circle F.Cu 1800))
+      (shape (circle In1.Cu 1800))
+      (shape (circle In2.Cu 1800))
+      (shape (circle B.Cu 1800))
+      (attach off)
+    )
+    (padstack "Via[0-3]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle In1.Cu 600))
+      (shape (circle In2.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net /+5V
+      (pins R2-1 C2-1 R1-1 R3-1 R5-1 J1-27 J1-58 C3-1 TP1-1 U1-5V1 U1-5V3 C1-1)
+    )
+    (net /CART_CS_N
+      (pins R2-2 J1-49 TP4-1 U1-D6)
+    )
+    (net /CART_RESET_N
+      (pins TP5-1 R4-1 J1-26 U1-D17)
+    )
+    (net /CPU_CLK
+      (pins TP13-1 J1-57 R7-1)
+    )
+    (net /GND
+      (pins C2-2 R4-2 TP2-1 J1-5 J1-36 C3-2 R7-2 R6-2 U1-GND1 U1-GND2 C1-2)
+    )
+    (net /CART_RD_N
+      (pins R1-2 J1-23 TP3-1 U1-D9)
+    )
+    (net /CIC_DATA_0
+      (pins TP17-1 J1-55)
+    )
+    (net /EXP_REFRESH_MCU
+      (pins JP2-1 U1-D3)
+    )
+    (net /REFRESH
+      (pins JP2-2 J1-33)
+    )
+    (net /CART_A16
+      (pins TP9-1 J1-41 U1-D49)
+    )
+    (net /CART_D0
+      (pins TP10-1 J1-19 U1-D37)
+    )
+    (net /CART_WR_N
+      (pins TP6-1 R3-2 JP1-2 J1-54)
+    )
+    (net /EXP_WR_MCU
+      (pins JP1-1 U1-D8)
+    )
+    (net /CIC_RESET
+      (pins R5-2 TP16-1 J1-25)
+    )
+    (net /CART_D7
+      (pins TP11-1 J1-53 U1-D30)
+    )
+    (net /CIC_CLK
+      (pins TP14-1 J1-56 R6-1)
+    )
+    (net /MASTER_CLK
+      (pins J1-1 TP12-1)
+    )
+    (net "unconnected-(J1-EXPAND-Pad2)"
+      (pins J1-2)
+    )
+    (net "unconnected-(J1-PA6-Pad3)"
+      (pins J1-3)
+    )
+    (net "unconnected-(J1-PARD_N-Pad4)"
+      (pins J1-4)
+    )
+    (net /CART_A11
+      (pins J1-6 U1-A11)
+    )
+    (net /CART_A10
+      (pins J1-7 U1-A10)
+    )
+    (net /CART_A9
+      (pins J1-8 U1-A9)
+    )
+    (net /CART_A8
+      (pins J1-9 TP8-1 U1-A8)
+    )
+    (net /CART_A7
+      (pins J1-10 U1-A7)
+    )
+    (net /CART_A6
+      (pins J1-11 U1-A6)
+    )
+    (net /CART_A5
+      (pins J1-12 U1-A5)
+    )
+    (net /CART_A4
+      (pins J1-13 U1-A4)
+    )
+    (net /CART_A3
+      (pins J1-14 U1-A3)
+    )
+    (net /CART_A2
+      (pins J1-15 U1-A2)
+    )
+    (net /CART_A1
+      (pins J1-16 U1-A1)
+    )
+    (net /CART_A0
+      (pins J1-17 TP7-1 U1-A0)
+    )
+    (net "unconnected-(J1-IRQ_N-Pad18)"
+      (pins J1-18)
+    )
+    (net /CART_D1
+      (pins J1-20 U1-D36)
+    )
+    (net /CART_D2
+      (pins J1-21 U1-D35)
+    )
+    (net /CART_D3
+      (pins J1-22 U1-D34)
+    )
+    (net /CIC_DATA_1
+      (pins J1-24 TP15-1)
+    )
+    (net "unconnected-(J1-PA0-Pad28)"
+      (pins J1-28)
+    )
+    (net "unconnected-(J1-PA2-Pad29)"
+      (pins J1-29)
+    )
+    (net "unconnected-(J1-PA4-Pad30)"
+      (pins J1-30)
+    )
+    (net "unconnected-(J1-AUDIO_L-Pad31)"
+      (pins J1-31)
+    )
+    (net "unconnected-(J1-WRAM_N-Pad32)"
+      (pins J1-32)
+    )
+    (net "unconnected-(J1-PA7-Pad34)"
+      (pins J1-34)
+    )
+    (net "unconnected-(J1-PAWR_N-Pad35)"
+      (pins J1-35)
+    )
+    (net /CART_A12
+      (pins J1-37 U1-A12)
+    )
+    (net /CART_A13
+      (pins J1-38 U1-A13)
+    )
+    (net /CART_A14
+      (pins J1-39 U1-A14)
+    )
+    (net /CART_A15
+      (pins J1-40 U1-A15)
+    )
+    (net /CART_A17
+      (pins J1-42 U1-D48)
+    )
+    (net /CART_A18
+      (pins J1-43 U1-D47)
+    )
+    (net /CART_A19
+      (pins J1-44 U1-D46)
+    )
+    (net /CART_A20
+      (pins J1-45 U1-D45)
+    )
+    (net /CART_A21
+      (pins J1-46 U1-D44)
+    )
+    (net /CART_A22
+      (pins J1-47 U1-D43)
+    )
+    (net /CART_A23
+      (pins J1-48 U1-D42)
+    )
+    (net /CART_D4
+      (pins J1-50 U1-D33)
+    )
+    (net /CART_D5
+      (pins J1-51 U1-D32)
+    )
+    (net /CART_D6
+      (pins J1-52 U1-D31)
+    )
+    (net "unconnected-(J1-PA1-Pad59)"
+      (pins J1-59)
+    )
+    (net "unconnected-(J1-PA3-Pad60)"
+      (pins J1-60)
+    )
+    (net "unconnected-(J1-PA5-Pad61)"
+      (pins J1-61)
+    )
+    (net "unconnected-(J1-AUDIO_R-Pad62)"
+      (pins J1-62)
+    )
+    (net "unconnected-(U1-Pad3V31)"
+      (pins U1-3V31)
+    )
+    (net "unconnected-(U1-Pad3V32)"
+      (pins U1-3V32)
+    )
+    (net "unconnected-(U1-Pad5V2)"
+      (pins U1-5V2)
+    )
+    (net "unconnected-(U1-PadAREF)"
+      (pins U1-AREF)
+    )
+    (net "unconnected-(U1-PadD0)"
+      (pins U1-D0)
+    )
+    (net "unconnected-(U1-PadD1)"
+      (pins U1-D1)
+    )
+    (net "unconnected-(U1-PadD2)"
+      (pins U1-D2)
+    )
+    (net "unconnected-(U1-PadD4)"
+      (pins U1-D4)
+    )
+    (net "unconnected-(U1-PadD5)"
+      (pins U1-D5)
+    )
+    (net "unconnected-(U1-PadD7)"
+      (pins U1-D7)
+    )
+    (net "unconnected-(U1-PadD10)"
+      (pins U1-D10)
+    )
+    (net "unconnected-(U1-PadD11)"
+      (pins U1-D11)
+    )
+    (net "unconnected-(U1-PadD12)"
+      (pins U1-D12)
+    )
+    (net "unconnected-(U1-PadD13)"
+      (pins U1-D13)
+    )
+    (net "unconnected-(U1-PadD14)"
+      (pins U1-D14)
+    )
+    (net "unconnected-(U1-PadD15)"
+      (pins U1-D15)
+    )
+    (net "unconnected-(U1-PadD16)"
+      (pins U1-D16)
+    )
+    (net "unconnected-(U1-PadD18)"
+      (pins U1-D18)
+    )
+    (net "unconnected-(U1-PadD19)"
+      (pins U1-D19)
+    )
+    (net "unconnected-(U1-PadD20)"
+      (pins U1-D20)
+    )
+    (net "unconnected-(U1-PadD21)"
+      (pins U1-D21)
+    )
+    (net "unconnected-(U1-PadD22)"
+      (pins U1-D22)
+    )
+    (net "unconnected-(U1-PadD23)"
+      (pins U1-D23)
+    )
+    (net "unconnected-(U1-PadD24)"
+      (pins U1-D24)
+    )
+    (net "unconnected-(U1-PadD25)"
+      (pins U1-D25)
+    )
+    (net "unconnected-(U1-PadD26)"
+      (pins U1-D26)
+    )
+    (net "unconnected-(U1-PadD27)"
+      (pins U1-D27)
+    )
+    (net "unconnected-(U1-PadD28)"
+      (pins U1-D28)
+    )
+    (net "unconnected-(U1-PadD29)"
+      (pins U1-D29)
+    )
+    (net "unconnected-(U1-PadD38)"
+      (pins U1-D38)
+    )
+    (net "unconnected-(U1-PadD39)"
+      (pins U1-D39)
+    )
+    (net "unconnected-(U1-PadD40)"
+      (pins U1-D40)
+    )
+    (net "unconnected-(U1-PadD41)"
+      (pins U1-D41)
+    )
+    (net "unconnected-(U1-PadD50)"
+      (pins U1-D50)
+    )
+    (net "unconnected-(U1-PadD51)"
+      (pins U1-D51)
+    )
+    (net "unconnected-(U1-PadD52)"
+      (pins U1-D52)
+    )
+    (net "unconnected-(U1-PadD53)"
+      (pins U1-D53)
+    )
+    (net "unconnected-(U1-PadGND4)"
+      (pins U1-GND4)
+    )
+    (net "unconnected-(U1-PadMISO)"
+      (pins U1-MISO)
+    )
+    (net "unconnected-(U1-PadMOSI)"
+      (pins U1-MOSI)
+    )
+    (net "unconnected-(U1-PadRST1)"
+      (pins U1-RST1)
+    )
+    (net "unconnected-(U1-PadRST2)"
+      (pins U1-RST2)
+    )
+    (net "unconnected-(U1-PadSCK)"
+      (pins U1-SCK)
+    )
+    (net "unconnected-(U1-PadVIN1)"
+      (pins U1-VIN1)
+    )
+    (net "unconnected-(U1-PadVIN2)"
+      (pins U1-VIN2)
+    )
+    (class kicad_default /CART_A0 /CART_A1 /CART_A10 /CART_A11 /CART_A12 /CART_A13
+      /CART_A14 /CART_A15 /CART_A16 /CART_A17 /CART_A18 /CART_A19 /CART_A2
+      /CART_A20 /CART_A21 /CART_A22 /CART_A23 /CART_A3 /CART_A4 /CART_A5 /CART_A6
+      /CART_A7 /CART_A8 /CART_A9 /CART_CS_N /CART_D0 /CART_D1 /CART_D2 /CART_D3
+      /CART_D4 /CART_D5 /CART_D6 /CART_D7 /CART_RD_N /CART_RESET_N /CART_WR_N
+      /CIC_CLK /CIC_DATA_0 /CIC_DATA_1 /CIC_RESET /CPU_CLK /EXP_REFRESH_MCU
+      /EXP_WR_MCU /MASTER_CLK /REFRESH "unconnected-(J1-AUDIO_L-Pad31)" "unconnected-(J1-AUDIO_R-Pad62)"
+      "unconnected-(J1-EXPAND-Pad2)" "unconnected-(J1-IRQ_N-Pad18)" "unconnected-(J1-PA0-Pad28)"
+      "unconnected-(J1-PA1-Pad59)" "unconnected-(J1-PA2-Pad29)" "unconnected-(J1-PA3-Pad60)"
+      "unconnected-(J1-PA4-Pad30)" "unconnected-(J1-PA5-Pad61)" "unconnected-(J1-PA6-Pad3)"
+      "unconnected-(J1-PA7-Pad34)" "unconnected-(J1-PARD_N-Pad4)" "unconnected-(J1-PAWR_N-Pad35)"
+      "unconnected-(J1-WRAM_N-Pad32)" "unconnected-(U1-Pad3V31)" "unconnected-(U1-Pad3V32)"
+      "unconnected-(U1-Pad5V2)" "unconnected-(U1-PadAREF)" "unconnected-(U1-PadD0)"
+      "unconnected-(U1-PadD1)" "unconnected-(U1-PadD10)" "unconnected-(U1-PadD11)"
+      "unconnected-(U1-PadD12)" "unconnected-(U1-PadD13)" "unconnected-(U1-PadD14)"
+      "unconnected-(U1-PadD15)" "unconnected-(U1-PadD16)" "unconnected-(U1-PadD18)"
+      "unconnected-(U1-PadD19)" "unconnected-(U1-PadD2)" "unconnected-(U1-PadD20)"
+      "unconnected-(U1-PadD21)" "unconnected-(U1-PadD22)" "unconnected-(U1-PadD23)"
+      "unconnected-(U1-PadD24)" "unconnected-(U1-PadD25)" "unconnected-(U1-PadD26)"
+      "unconnected-(U1-PadD27)" "unconnected-(U1-PadD28)" "unconnected-(U1-PadD29)"
+      "unconnected-(U1-PadD38)" "unconnected-(U1-PadD39)" "unconnected-(U1-PadD4)"
+      "unconnected-(U1-PadD40)" "unconnected-(U1-PadD41)" "unconnected-(U1-PadD5)"
+      "unconnected-(U1-PadD50)" "unconnected-(U1-PadD51)" "unconnected-(U1-PadD52)"
+      "unconnected-(U1-PadD53)" "unconnected-(U1-PadD7)" "unconnected-(U1-PadGND4)"
+      "unconnected-(U1-PadMISO)" "unconnected-(U1-PadMOSI)" "unconnected-(U1-PadRST1)"
+      "unconnected-(U1-PadRST2)" "unconnected-(U1-PadSCK)" "unconnected-(U1-PadVIN1)"
+      "unconnected-(U1-PadVIN2)"
+      (circuit
+        (use_via "Via[0-3]_600:300_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+    (class Power /+5V /GND
+      (circuit
+        (use_via "Via[0-3]_600:300_um")
+      )
+      (rule
+        (width 500)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
