@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/schematic/sfc_dumper.kicad_sch</source>
-    <date>2026-11-15T20:47:18</date>
+    <date>2026-11-15T21:44:48</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -591,14 +591,14 @@
       </units>
     </comp>
     <comp ref="U1">
-      <value>Mega2560 Pro TYPE-C (logical)</value>
+      <value>Mega2560 Pro TYPE-C (86-pad basis)</value>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
-      <libsource lib="Draft" part="MegaProLogical" description=""/>
+      <libsource lib="Draft" part="MegaPro86" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
@@ -607,43 +607,92 @@
       <units>
         <unit name="A">
           <pins>
-            <pin num="A11"/>
-            <pin num="A10"/>
-            <pin num="A9"/>
-            <pin num="A8"/>
-            <pin num="A7"/>
-            <pin num="A6"/>
-            <pin num="A5"/>
-            <pin num="A4"/>
-            <pin num="A3"/>
-            <pin num="A2"/>
-            <pin num="A1"/>
-            <pin num="A0"/>
-            <pin num="D37"/>
-            <pin num="D36"/>
-            <pin num="D35"/>
-            <pin num="D34"/>
+            <pin num="D0"/>
+            <pin num="D1"/>
+            <pin num="D2"/>
+            <pin num="D3"/>
+            <pin num="D4"/>
+            <pin num="D5"/>
+            <pin num="D6"/>
+            <pin num="D7"/>
+            <pin num="D8"/>
             <pin num="D9"/>
+            <pin num="D10"/>
+            <pin num="D11"/>
+            <pin num="D12"/>
+            <pin num="D13"/>
+            <pin num="D14"/>
+            <pin num="D15"/>
+            <pin num="D16"/>
             <pin num="D17"/>
+            <pin num="D18"/>
+            <pin num="D19"/>
+            <pin num="D20"/>
+            <pin num="D21"/>
+            <pin num="D22"/>
+            <pin num="D23"/>
+            <pin num="D24"/>
+            <pin num="D25"/>
+            <pin num="D26"/>
+            <pin num="D27"/>
+            <pin num="D28"/>
+            <pin num="D29"/>
+            <pin num="D30"/>
+            <pin num="D31"/>
+            <pin num="D32"/>
+            <pin num="D33"/>
+            <pin num="D34"/>
+            <pin num="D35"/>
+            <pin num="D36"/>
+            <pin num="D37"/>
+            <pin num="D38"/>
+            <pin num="D39"/>
+            <pin num="D40"/>
+            <pin num="D41"/>
+            <pin num="D42"/>
+            <pin num="D43"/>
+            <pin num="D44"/>
+            <pin num="D45"/>
+            <pin num="D46"/>
+            <pin num="D47"/>
+            <pin num="D48"/>
+            <pin num="D49"/>
+            <pin num="D50"/>
+            <pin num="D51"/>
+            <pin num="D52"/>
+            <pin num="D53"/>
+            <pin num="A0"/>
+            <pin num="A1"/>
+            <pin num="A2"/>
+            <pin num="A3"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A10"/>
+            <pin num="A11"/>
             <pin num="A12"/>
             <pin num="A13"/>
             <pin num="A14"/>
             <pin num="A15"/>
-            <pin num="D49"/>
-            <pin num="D48"/>
-            <pin num="D47"/>
-            <pin num="D46"/>
-            <pin num="D45"/>
-            <pin num="D44"/>
-            <pin num="D43"/>
-            <pin num="D42"/>
-            <pin num="D6"/>
-            <pin num="D33"/>
-            <pin num="D32"/>
-            <pin num="D31"/>
-            <pin num="D30"/>
-            <pin num="5V"/>
-            <pin num="GND"/>
+            <pin num="AREF"/>
+            <pin num="3V31"/>
+            <pin num="3V32"/>
+            <pin num="5V1"/>
+            <pin num="5V2"/>
+            <pin num="5V3"/>
+            <pin num="GND1"/>
+            <pin num="GND2"/>
+            <pin num="GND4"/>
+            <pin num="RST1"/>
+            <pin num="RST2"/>
+            <pin num="VIN1"/>
+            <pin num="VIN2"/>
+            <pin num="MISO"/>
+            <pin num="MOSI"/>
+            <pin num="SCK"/>
           </pins>
         </unit>
       </units>
@@ -663,52 +712,101 @@
         <pin num="2" name="" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="Draft" part="MegaProLogical">
+    <libpart lib="Draft" part="MegaPro86">
       <fields>
         <field name="Reference">U</field>
-        <field name="Value">MegaProLogical</field>
+        <field name="Value">MegaPro86</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="5V" name="5V_LOGICAL" type="power_out"/>
-        <pin num="A0" name="MEGA_A0" type="output"/>
-        <pin num="A1" name="MEGA_A1" type="output"/>
-        <pin num="A2" name="MEGA_A2" type="output"/>
-        <pin num="A3" name="MEGA_A3" type="output"/>
-        <pin num="A4" name="MEGA_A4" type="output"/>
-        <pin num="A5" name="MEGA_A5" type="output"/>
-        <pin num="A6" name="MEGA_A6" type="output"/>
-        <pin num="A7" name="MEGA_A7" type="output"/>
-        <pin num="A8" name="MEGA_A8" type="output"/>
-        <pin num="A9" name="MEGA_A9" type="output"/>
-        <pin num="A10" name="MEGA_A10" type="output"/>
-        <pin num="A11" name="MEGA_A11" type="output"/>
-        <pin num="A12" name="MEGA_A12" type="output"/>
-        <pin num="A13" name="MEGA_A13" type="output"/>
-        <pin num="A14" name="MEGA_A14" type="output"/>
-        <pin num="A15" name="MEGA_A15" type="output"/>
-        <pin num="D6" name="MEGA_D6" type="output"/>
-        <pin num="D9" name="MEGA_D9" type="output"/>
-        <pin num="D17" name="MEGA_D17" type="output"/>
-        <pin num="D30" name="MEGA_D30" type="input"/>
-        <pin num="D31" name="MEGA_D31" type="input"/>
-        <pin num="D32" name="MEGA_D32" type="input"/>
-        <pin num="D33" name="MEGA_D33" type="input"/>
-        <pin num="D34" name="MEGA_D34" type="input"/>
-        <pin num="D35" name="MEGA_D35" type="input"/>
-        <pin num="D36" name="MEGA_D36" type="input"/>
-        <pin num="D37" name="MEGA_D37" type="input"/>
-        <pin num="D42" name="MEGA_D42" type="output"/>
-        <pin num="D43" name="MEGA_D43" type="output"/>
-        <pin num="D44" name="MEGA_D44" type="output"/>
-        <pin num="D45" name="MEGA_D45" type="output"/>
-        <pin num="D46" name="MEGA_D46" type="output"/>
-        <pin num="D47" name="MEGA_D47" type="output"/>
-        <pin num="D48" name="MEGA_D48" type="output"/>
-        <pin num="D49" name="MEGA_D49" type="output"/>
-        <pin num="GND" name="GND_LOGICAL" type="power_out"/>
+        <pin num="3V31" name="3V31" type="passive"/>
+        <pin num="3V32" name="3V32" type="passive"/>
+        <pin num="5V1" name="5V1" type="power_out"/>
+        <pin num="5V2" name="5V2" type="passive"/>
+        <pin num="5V3" name="5V3" type="passive"/>
+        <pin num="A0" name="A0" type="output"/>
+        <pin num="A1" name="A1" type="output"/>
+        <pin num="A2" name="A2" type="output"/>
+        <pin num="A3" name="A3" type="output"/>
+        <pin num="A4" name="A4" type="output"/>
+        <pin num="A5" name="A5" type="output"/>
+        <pin num="A6" name="A6" type="output"/>
+        <pin num="A7" name="A7" type="output"/>
+        <pin num="A8" name="A8" type="output"/>
+        <pin num="A9" name="A9" type="output"/>
+        <pin num="A10" name="A10" type="output"/>
+        <pin num="A11" name="A11" type="output"/>
+        <pin num="A12" name="A12" type="output"/>
+        <pin num="A13" name="A13" type="output"/>
+        <pin num="A14" name="A14" type="output"/>
+        <pin num="A15" name="A15" type="output"/>
+        <pin num="AREF" name="AREF" type="passive"/>
+        <pin num="D0" name="D0" type="passive"/>
+        <pin num="D1" name="D1" type="passive"/>
+        <pin num="D2" name="D2" type="passive"/>
+        <pin num="D3" name="D3" type="passive"/>
+        <pin num="D4" name="D4" type="passive"/>
+        <pin num="D5" name="D5" type="passive"/>
+        <pin num="D6" name="D6" type="output"/>
+        <pin num="D7" name="D7" type="passive"/>
+        <pin num="D8" name="D8" type="passive"/>
+        <pin num="D9" name="D9" type="output"/>
+        <pin num="D10" name="D10" type="passive"/>
+        <pin num="D11" name="D11" type="passive"/>
+        <pin num="D12" name="D12" type="passive"/>
+        <pin num="D13" name="D13" type="passive"/>
+        <pin num="D14" name="D14" type="passive"/>
+        <pin num="D15" name="D15" type="passive"/>
+        <pin num="D16" name="D16" type="passive"/>
+        <pin num="D17" name="D17" type="output"/>
+        <pin num="D18" name="D18" type="passive"/>
+        <pin num="D19" name="D19" type="passive"/>
+        <pin num="D20" name="D20" type="passive"/>
+        <pin num="D21" name="D21" type="passive"/>
+        <pin num="D22" name="D22" type="passive"/>
+        <pin num="D23" name="D23" type="passive"/>
+        <pin num="D24" name="D24" type="passive"/>
+        <pin num="D25" name="D25" type="passive"/>
+        <pin num="D26" name="D26" type="passive"/>
+        <pin num="D27" name="D27" type="passive"/>
+        <pin num="D28" name="D28" type="passive"/>
+        <pin num="D29" name="D29" type="passive"/>
+        <pin num="D30" name="D30" type="input"/>
+        <pin num="D31" name="D31" type="input"/>
+        <pin num="D32" name="D32" type="input"/>
+        <pin num="D33" name="D33" type="input"/>
+        <pin num="D34" name="D34" type="input"/>
+        <pin num="D35" name="D35" type="input"/>
+        <pin num="D36" name="D36" type="input"/>
+        <pin num="D37" name="D37" type="input"/>
+        <pin num="D38" name="D38" type="passive"/>
+        <pin num="D39" name="D39" type="passive"/>
+        <pin num="D40" name="D40" type="passive"/>
+        <pin num="D41" name="D41" type="passive"/>
+        <pin num="D42" name="D42" type="output"/>
+        <pin num="D43" name="D43" type="output"/>
+        <pin num="D44" name="D44" type="output"/>
+        <pin num="D45" name="D45" type="output"/>
+        <pin num="D46" name="D46" type="output"/>
+        <pin num="D47" name="D47" type="output"/>
+        <pin num="D48" name="D48" type="output"/>
+        <pin num="D49" name="D49" type="output"/>
+        <pin num="D50" name="D50" type="passive"/>
+        <pin num="D51" name="D51" type="passive"/>
+        <pin num="D52" name="D52" type="passive"/>
+        <pin num="D53" name="D53" type="passive"/>
+        <pin num="GND1" name="GND1" type="power_out"/>
+        <pin num="GND2" name="GND2" type="passive"/>
+        <pin num="GND4" name="GND4" type="passive"/>
+        <pin num="MISO" name="MISO" type="passive"/>
+        <pin num="MOSI" name="MOSI" type="passive"/>
+        <pin num="RST1" name="RST1" type="passive"/>
+        <pin num="RST2" name="RST2" type="passive"/>
+        <pin num="SCK" name="SCK" type="passive"/>
+        <pin num="VIN1" name="VIN1" type="passive"/>
+        <pin num="VIN2" name="VIN2" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="Draft" part="R">
@@ -827,158 +925,159 @@
       <node ref="R3" pin="1" pintype="passive"/>
       <node ref="R5" pin="1" pintype="passive"/>
       <node ref="TP1" pin="1" pintype="passive"/>
-      <node ref="U1" pin="5V" pinfunction="5V_LOGICAL_5V" pintype="power_out"/>
+      <node ref="U1" pin="5V1" pinfunction="5V1_5V1" pintype="power_out"/>
+      <node ref="U1" pin="5V3" pinfunction="5V3_5V3" pintype="passive"/>
     </net>
     <net code="2" name="/CART_A0" class="Default">
       <node ref="J1" pin="17" pinfunction="CART_A0_17" pintype="input"/>
       <node ref="TP7" pin="1" pintype="passive"/>
-      <node ref="U1" pin="A0" pinfunction="MEGA_A0_A0" pintype="output"/>
+      <node ref="U1" pin="A0" pinfunction="A0_A0" pintype="output"/>
     </net>
     <net code="3" name="/CART_A1" class="Default">
       <node ref="J1" pin="16" pinfunction="CART_A1_16" pintype="input"/>
-      <node ref="U1" pin="A1" pinfunction="MEGA_A1_A1" pintype="output"/>
+      <node ref="U1" pin="A1" pinfunction="A1_A1" pintype="output"/>
     </net>
     <net code="4" name="/CART_A2" class="Default">
       <node ref="J1" pin="15" pinfunction="CART_A2_15" pintype="input"/>
-      <node ref="U1" pin="A2" pinfunction="MEGA_A2_A2" pintype="output"/>
+      <node ref="U1" pin="A2" pinfunction="A2_A2" pintype="output"/>
     </net>
     <net code="5" name="/CART_A3" class="Default">
       <node ref="J1" pin="14" pinfunction="CART_A3_14" pintype="input"/>
-      <node ref="U1" pin="A3" pinfunction="MEGA_A3_A3" pintype="output"/>
+      <node ref="U1" pin="A3" pinfunction="A3_A3" pintype="output"/>
     </net>
     <net code="6" name="/CART_A4" class="Default">
       <node ref="J1" pin="13" pinfunction="CART_A4_13" pintype="input"/>
-      <node ref="U1" pin="A4" pinfunction="MEGA_A4_A4" pintype="output"/>
+      <node ref="U1" pin="A4" pinfunction="A4_A4" pintype="output"/>
     </net>
     <net code="7" name="/CART_A5" class="Default">
       <node ref="J1" pin="12" pinfunction="CART_A5_12" pintype="input"/>
-      <node ref="U1" pin="A5" pinfunction="MEGA_A5_A5" pintype="output"/>
+      <node ref="U1" pin="A5" pinfunction="A5_A5" pintype="output"/>
     </net>
     <net code="8" name="/CART_A6" class="Default">
       <node ref="J1" pin="11" pinfunction="CART_A6_11" pintype="input"/>
-      <node ref="U1" pin="A6" pinfunction="MEGA_A6_A6" pintype="output"/>
+      <node ref="U1" pin="A6" pinfunction="A6_A6" pintype="output"/>
     </net>
     <net code="9" name="/CART_A7" class="Default">
       <node ref="J1" pin="10" pinfunction="CART_A7_10" pintype="input"/>
-      <node ref="U1" pin="A7" pinfunction="MEGA_A7_A7" pintype="output"/>
+      <node ref="U1" pin="A7" pinfunction="A7_A7" pintype="output"/>
     </net>
     <net code="10" name="/CART_A8" class="Default">
       <node ref="J1" pin="9" pinfunction="CART_A8_9" pintype="input"/>
       <node ref="TP8" pin="1" pintype="passive"/>
-      <node ref="U1" pin="A8" pinfunction="MEGA_A8_A8" pintype="output"/>
+      <node ref="U1" pin="A8" pinfunction="A8_A8" pintype="output"/>
     </net>
     <net code="11" name="/CART_A9" class="Default">
       <node ref="J1" pin="8" pinfunction="CART_A9_8" pintype="input"/>
-      <node ref="U1" pin="A9" pinfunction="MEGA_A9_A9" pintype="output"/>
+      <node ref="U1" pin="A9" pinfunction="A9_A9" pintype="output"/>
     </net>
     <net code="12" name="/CART_A10" class="Default">
       <node ref="J1" pin="7" pinfunction="CART_A10_7" pintype="input"/>
-      <node ref="U1" pin="A10" pinfunction="MEGA_A10_A10" pintype="output"/>
+      <node ref="U1" pin="A10" pinfunction="A10_A10" pintype="output"/>
     </net>
     <net code="13" name="/CART_A11" class="Default">
       <node ref="J1" pin="6" pinfunction="CART_A11_6" pintype="input"/>
-      <node ref="U1" pin="A11" pinfunction="MEGA_A11_A11" pintype="output"/>
+      <node ref="U1" pin="A11" pinfunction="A11_A11" pintype="output"/>
     </net>
     <net code="14" name="/CART_A12" class="Default">
       <node ref="J1" pin="37" pinfunction="CART_A12_37" pintype="input"/>
-      <node ref="U1" pin="A12" pinfunction="MEGA_A12_A12" pintype="output"/>
+      <node ref="U1" pin="A12" pinfunction="A12_A12" pintype="output"/>
     </net>
     <net code="15" name="/CART_A13" class="Default">
       <node ref="J1" pin="38" pinfunction="CART_A13_38" pintype="input"/>
-      <node ref="U1" pin="A13" pinfunction="MEGA_A13_A13" pintype="output"/>
+      <node ref="U1" pin="A13" pinfunction="A13_A13" pintype="output"/>
     </net>
     <net code="16" name="/CART_A14" class="Default">
       <node ref="J1" pin="39" pinfunction="CART_A14_39" pintype="input"/>
-      <node ref="U1" pin="A14" pinfunction="MEGA_A14_A14" pintype="output"/>
+      <node ref="U1" pin="A14" pinfunction="A14_A14" pintype="output"/>
     </net>
     <net code="17" name="/CART_A15" class="Default">
       <node ref="J1" pin="40" pinfunction="CART_A15_40" pintype="input"/>
-      <node ref="U1" pin="A15" pinfunction="MEGA_A15_A15" pintype="output"/>
+      <node ref="U1" pin="A15" pinfunction="A15_A15" pintype="output"/>
     </net>
     <net code="18" name="/CART_A16" class="Default">
       <node ref="J1" pin="41" pinfunction="CART_A16_41" pintype="input"/>
       <node ref="TP9" pin="1" pintype="passive"/>
-      <node ref="U1" pin="D49" pinfunction="MEGA_D49_D49" pintype="output"/>
+      <node ref="U1" pin="D49" pinfunction="D49_D49" pintype="output"/>
     </net>
     <net code="19" name="/CART_A17" class="Default">
       <node ref="J1" pin="42" pinfunction="CART_A17_42" pintype="input"/>
-      <node ref="U1" pin="D48" pinfunction="MEGA_D48_D48" pintype="output"/>
+      <node ref="U1" pin="D48" pinfunction="D48_D48" pintype="output"/>
     </net>
     <net code="20" name="/CART_A18" class="Default">
       <node ref="J1" pin="43" pinfunction="CART_A18_43" pintype="input"/>
-      <node ref="U1" pin="D47" pinfunction="MEGA_D47_D47" pintype="output"/>
+      <node ref="U1" pin="D47" pinfunction="D47_D47" pintype="output"/>
     </net>
     <net code="21" name="/CART_A19" class="Default">
       <node ref="J1" pin="44" pinfunction="CART_A19_44" pintype="input"/>
-      <node ref="U1" pin="D46" pinfunction="MEGA_D46_D46" pintype="output"/>
+      <node ref="U1" pin="D46" pinfunction="D46_D46" pintype="output"/>
     </net>
     <net code="22" name="/CART_A20" class="Default">
       <node ref="J1" pin="45" pinfunction="CART_A20_45" pintype="input"/>
-      <node ref="U1" pin="D45" pinfunction="MEGA_D45_D45" pintype="output"/>
+      <node ref="U1" pin="D45" pinfunction="D45_D45" pintype="output"/>
     </net>
     <net code="23" name="/CART_A21" class="Default">
       <node ref="J1" pin="46" pinfunction="CART_A21_46" pintype="input"/>
-      <node ref="U1" pin="D44" pinfunction="MEGA_D44_D44" pintype="output"/>
+      <node ref="U1" pin="D44" pinfunction="D44_D44" pintype="output"/>
     </net>
     <net code="24" name="/CART_A22" class="Default">
       <node ref="J1" pin="47" pinfunction="CART_A22_47" pintype="input"/>
-      <node ref="U1" pin="D43" pinfunction="MEGA_D43_D43" pintype="output"/>
+      <node ref="U1" pin="D43" pinfunction="D43_D43" pintype="output"/>
     </net>
     <net code="25" name="/CART_A23" class="Default">
       <node ref="J1" pin="48" pinfunction="CART_A23_48" pintype="input"/>
-      <node ref="U1" pin="D42" pinfunction="MEGA_D42_D42" pintype="output"/>
+      <node ref="U1" pin="D42" pinfunction="D42_D42" pintype="output"/>
     </net>
     <net code="26" name="/CART_CS_N" class="Default">
       <node ref="J1" pin="49" pinfunction="CART_CS_N_49" pintype="input"/>
       <node ref="R2" pin="2" pintype="passive"/>
       <node ref="TP4" pin="1" pintype="passive"/>
-      <node ref="U1" pin="D6" pinfunction="MEGA_D6_D6" pintype="output"/>
+      <node ref="U1" pin="D6" pinfunction="D6_D6" pintype="output"/>
     </net>
     <net code="27" name="/CART_D0" class="Default">
       <node ref="J1" pin="19" pinfunction="CART_D0_19" pintype="output"/>
       <node ref="TP10" pin="1" pintype="passive"/>
-      <node ref="U1" pin="D37" pinfunction="MEGA_D37_D37" pintype="input"/>
+      <node ref="U1" pin="D37" pinfunction="D37_D37" pintype="input"/>
     </net>
     <net code="28" name="/CART_D1" class="Default">
       <node ref="J1" pin="20" pinfunction="CART_D1_20" pintype="output"/>
-      <node ref="U1" pin="D36" pinfunction="MEGA_D36_D36" pintype="input"/>
+      <node ref="U1" pin="D36" pinfunction="D36_D36" pintype="input"/>
     </net>
     <net code="29" name="/CART_D2" class="Default">
       <node ref="J1" pin="21" pinfunction="CART_D2_21" pintype="output"/>
-      <node ref="U1" pin="D35" pinfunction="MEGA_D35_D35" pintype="input"/>
+      <node ref="U1" pin="D35" pinfunction="D35_D35" pintype="input"/>
     </net>
     <net code="30" name="/CART_D3" class="Default">
       <node ref="J1" pin="22" pinfunction="CART_D3_22" pintype="output"/>
-      <node ref="U1" pin="D34" pinfunction="MEGA_D34_D34" pintype="input"/>
+      <node ref="U1" pin="D34" pinfunction="D34_D34" pintype="input"/>
     </net>
     <net code="31" name="/CART_D4" class="Default">
       <node ref="J1" pin="50" pinfunction="CART_D4_50" pintype="output"/>
-      <node ref="U1" pin="D33" pinfunction="MEGA_D33_D33" pintype="input"/>
+      <node ref="U1" pin="D33" pinfunction="D33_D33" pintype="input"/>
     </net>
     <net code="32" name="/CART_D5" class="Default">
       <node ref="J1" pin="51" pinfunction="CART_D5_51" pintype="output"/>
-      <node ref="U1" pin="D32" pinfunction="MEGA_D32_D32" pintype="input"/>
+      <node ref="U1" pin="D32" pinfunction="D32_D32" pintype="input"/>
     </net>
     <net code="33" name="/CART_D6" class="Default">
       <node ref="J1" pin="52" pinfunction="CART_D6_52" pintype="output"/>
-      <node ref="U1" pin="D31" pinfunction="MEGA_D31_D31" pintype="input"/>
+      <node ref="U1" pin="D31" pinfunction="D31_D31" pintype="input"/>
     </net>
     <net code="34" name="/CART_D7" class="Default">
       <node ref="J1" pin="53" pinfunction="CART_D7_53" pintype="output"/>
       <node ref="TP11" pin="1" pintype="passive"/>
-      <node ref="U1" pin="D30" pinfunction="MEGA_D30_D30" pintype="input"/>
+      <node ref="U1" pin="D30" pinfunction="D30_D30" pintype="input"/>
     </net>
     <net code="35" name="/CART_RD_N" class="Default">
       <node ref="J1" pin="23" pinfunction="CART_RD_N_23" pintype="input"/>
       <node ref="R1" pin="2" pintype="passive"/>
       <node ref="TP3" pin="1" pintype="passive"/>
-      <node ref="U1" pin="D9" pinfunction="MEGA_D9_D9" pintype="output"/>
+      <node ref="U1" pin="D9" pinfunction="D9_D9" pintype="output"/>
     </net>
     <net code="36" name="/CART_RESET_N" class="Default">
       <node ref="J1" pin="26" pinfunction="CART_RESET_N_26" pintype="input"/>
       <node ref="R4" pin="1" pintype="passive"/>
       <node ref="TP5" pin="1" pintype="passive"/>
-      <node ref="U1" pin="D17" pinfunction="MEGA_D17_D17" pintype="output"/>
+      <node ref="U1" pin="D17" pinfunction="D17_D17" pintype="output"/>
     </net>
     <net code="37" name="/CART_WR_N" class="Default">
       <node ref="J1" pin="54" pinfunction="CART_WR_N_54" pintype="input"/>
@@ -1007,7 +1106,8 @@
       <node ref="R6" pin="2" pintype="passive"/>
       <node ref="R7" pin="2" pintype="passive"/>
       <node ref="TP2" pin="1" pintype="passive"/>
-      <node ref="U1" pin="GND" pinfunction="GND_LOGICAL_GND" pintype="power_out"/>
+      <node ref="U1" pin="GND1" pinfunction="GND1_GND1" pintype="power_out"/>
+      <node ref="U1" pin="GND2" pinfunction="GND2_GND2" pintype="passive"/>
     </net>
     <net code="42" name="unconnected-(J1-AUDIO_L-Pad31)" class="Default">
       <node ref="J1" pin="31" pinfunction="AUDIO_L_31" pintype="passive+no_connect"/>
@@ -1065,6 +1165,147 @@
     </net>
     <net code="60" name="unconnected-(J1-WRAM_N-Pad32)" class="Default">
       <node ref="J1" pin="32" pinfunction="WRAM_N_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1-Pad3V31)" class="Default">
+      <node ref="U1" pin="3V31" pinfunction="3V31_3V31" pintype="passive+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1-Pad3V32)" class="Default">
+      <node ref="U1" pin="3V32" pinfunction="3V32_3V32" pintype="passive+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1-Pad5V2)" class="Default">
+      <node ref="U1" pin="5V2" pinfunction="5V2_5V2" pintype="passive+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U1-PadAREF)" class="Default">
+      <node ref="U1" pin="AREF" pinfunction="AREF_AREF" pintype="passive+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U1-PadD0)" class="Default">
+      <node ref="U1" pin="D0" pinfunction="D0_D0" pintype="passive+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U1-PadD1)" class="Default">
+      <node ref="U1" pin="D1" pinfunction="D1_D1" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U1-PadD2)" class="Default">
+      <node ref="U1" pin="D2" pinfunction="D2_D2" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U1-PadD3)" class="Default">
+      <node ref="U1" pin="D3" pinfunction="D3_D3" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U1-PadD4)" class="Default">
+      <node ref="U1" pin="D4" pinfunction="D4_D4" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1-PadD5)" class="Default">
+      <node ref="U1" pin="D5" pinfunction="D5_D5" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1-PadD7)" class="Default">
+      <node ref="U1" pin="D7" pinfunction="D7_D7" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1-PadD8)" class="Default">
+      <node ref="U1" pin="D8" pinfunction="D8_D8" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1-PadD10)" class="Default">
+      <node ref="U1" pin="D10" pinfunction="D10_D10" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1-PadD11)" class="Default">
+      <node ref="U1" pin="D11" pinfunction="D11_D11" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1-PadD12)" class="Default">
+      <node ref="U1" pin="D12" pinfunction="D12_D12" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1-PadD13)" class="Default">
+      <node ref="U1" pin="D13" pinfunction="D13_D13" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1-PadD14)" class="Default">
+      <node ref="U1" pin="D14" pinfunction="D14_D14" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U1-PadD15)" class="Default">
+      <node ref="U1" pin="D15" pinfunction="D15_D15" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1-PadD16)" class="Default">
+      <node ref="U1" pin="D16" pinfunction="D16_D16" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U1-PadD18)" class="Default">
+      <node ref="U1" pin="D18" pinfunction="D18_D18" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U1-PadD19)" class="Default">
+      <node ref="U1" pin="D19" pinfunction="D19_D19" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U1-PadD20)" class="Default">
+      <node ref="U1" pin="D20" pinfunction="D20_D20" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U1-PadD21)" class="Default">
+      <node ref="U1" pin="D21" pinfunction="D21_D21" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U1-PadD22)" class="Default">
+      <node ref="U1" pin="D22" pinfunction="D22_D22" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U1-PadD23)" class="Default">
+      <node ref="U1" pin="D23" pinfunction="D23_D23" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U1-PadD24)" class="Default">
+      <node ref="U1" pin="D24" pinfunction="D24_D24" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U1-PadD25)" class="Default">
+      <node ref="U1" pin="D25" pinfunction="D25_D25" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U1-PadD26)" class="Default">
+      <node ref="U1" pin="D26" pinfunction="D26_D26" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U1-PadD27)" class="Default">
+      <node ref="U1" pin="D27" pinfunction="D27_D27" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U1-PadD28)" class="Default">
+      <node ref="U1" pin="D28" pinfunction="D28_D28" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U1-PadD29)" class="Default">
+      <node ref="U1" pin="D29" pinfunction="D29_D29" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U1-PadD38)" class="Default">
+      <node ref="U1" pin="D38" pinfunction="D38_D38" pintype="passive+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U1-PadD39)" class="Default">
+      <node ref="U1" pin="D39" pinfunction="D39_D39" pintype="passive+no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U1-PadD40)" class="Default">
+      <node ref="U1" pin="D40" pinfunction="D40_D40" pintype="passive+no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U1-PadD41)" class="Default">
+      <node ref="U1" pin="D41" pinfunction="D41_D41" pintype="passive+no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(U1-PadD50)" class="Default">
+      <node ref="U1" pin="D50" pinfunction="D50_D50" pintype="passive+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(U1-PadD51)" class="Default">
+      <node ref="U1" pin="D51" pinfunction="D51_D51" pintype="passive+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(U1-PadD52)" class="Default">
+      <node ref="U1" pin="D52" pinfunction="D52_D52" pintype="passive+no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(U1-PadD53)" class="Default">
+      <node ref="U1" pin="D53" pinfunction="D53_D53" pintype="passive+no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(U1-PadGND4)" class="Default">
+      <node ref="U1" pin="GND4" pinfunction="GND4_GND4" pintype="passive+no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(U1-PadMISO)" class="Default">
+      <node ref="U1" pin="MISO" pinfunction="MISO_MISO" pintype="passive+no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U1-PadMOSI)" class="Default">
+      <node ref="U1" pin="MOSI" pinfunction="MOSI_MOSI" pintype="passive+no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U1-PadRST1)" class="Default">
+      <node ref="U1" pin="RST1" pinfunction="RST1_RST1" pintype="passive+no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U1-PadRST2)" class="Default">
+      <node ref="U1" pin="RST2" pinfunction="RST2_RST2" pintype="passive+no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U1-PadSCK)" class="Default">
+      <node ref="U1" pin="SCK" pinfunction="SCK_SCK" pintype="passive+no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U1-PadVIN1)" class="Default">
+      <node ref="U1" pin="VIN1" pinfunction="VIN1_VIN1" pintype="passive+no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(U1-PadVIN2)" class="Default">
+      <node ref="U1" pin="VIN2" pinfunction="VIN2_VIN2" pintype="passive+no_connect"/>
     </net>
   </nets>
 </export>

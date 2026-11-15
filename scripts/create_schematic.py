@@ -3,6 +3,7 @@ import csv
 import json
 from pathlib import Path
 import uuid
+from mega_pads import PADS, POWER
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'hardware/schematic'
 NAME='sfc_dumper'
@@ -19,8 +20,14 @@ def boxlib(name,pins,width,height):
 with (ROOT/'hardware/pinmap.csv').open() as f: rows=list(csv.DictReader(f))
 with (ROOT/'hardware/bom.csv').open() as f: bom=list(csv.DictReader(f))
 gpio=[r for r in rows if r['connection']=='gpio']
-module=[(r['mega_pin'],'MEGA_'+r['mega_pin'],r['signal'],r['mcu_direction']) for r in gpio]+[('5V','5V_LOGICAL','+5V','power_out'),('GND','GND_LOGICAL','GND','power_out')]
-libs=[boxlib('MegaProLogical',[pin(n,label,25.08,-i*3.81,180,kind) for i,(n,label,net,kind) in enumerate(module)],40,(len(module)-1)*3.81+3)]
+used={r['mega_pin']:r for r in gpio}
+module=[(n,n,used[n]['signal'] if n in used else POWER.get(n),
+         used[n]['mcu_direction'] if n in used else 'power_out' if n in ('5V1','GND1') else 'passive') for n in PADS]
+mpins=[]
+for i,(n,name,net,kind) in enumerate(module):
+ side=i//43; row=i%43
+ mpins.append(pin(n,name,-55.88 if side==0 else 55.88,-row*3.81,0 if side==0 else 180,kind))
+libs=[boxlib('MegaPro86',mpins,101.6,42*3.81+3)]
 jpins=[]
 for i,r in enumerate(rows):
  kind='output' if r['mcu_direction']=='input' else 'input' if r['connection'] in ('gpio','fixed') else 'power_in' if r['connection']=='power' else 'passive'
@@ -43,9 +50,13 @@ def symbol(lib,ref,value,x,y):
  (instances (project "{NAME}" (path "/{uid('root')}" (reference {q(ref)}) (unit 1)))))''')
 def wire(x,y,xx,yy):items.append(f'(wire (pts (xy {x} {y}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid {uid(f"wire{x},{y},{xx},{yy}")}))')
 def label(net,x,y):items.append(f'(label {q(net)} (at {x} {y} 0) {effects(1,"(justify left bottom)")} (uuid {uid(f"label{net}{x},{y}")}))')
-symbol('MegaProLogical','U1','Mega2560 Pro TYPE-C (logical)',65,50)
+symbol('MegaPro86','U1','Mega2560 Pro TYPE-C (86-pad basis)',125.73,45.72)
 for i,(_,_,net,_) in enumerate(module):
- y=round(50+i*3.81,4);wire(90.08,y,100,y);label(net,100,y)
+ side=i//43; y=round(45.72+(i%43)*3.81,4); x=69.85 if side==0 else 181.61
+ if net:
+  end=30.48 if side==0 else 191.77
+  wire(x,y,end,y);label(net,end,y)
+ else: items.append(f'(no_connect (at {x} {y}) (uuid {uid("u1nc"+module[i][0])}))')
 symbol('SFC62Logical','J1','SFC 62 contacts (OSCR numbering)',330,50)
 for i,r in enumerate(rows):
  y=round(50+i*3.81,4)
@@ -63,11 +74,11 @@ for i,net in enumerate(tps):
  symbol('TP','TP'+str(i+1),net,x,y);wire(x,y+5.08,x,y+10);label(net,x,y+10)
 text('SFC ROM DUMPER - LOGICAL SCHEMATIC DRAFT',25,20,3)
 text('NOT FOR PCB TRANSFER / MANUFACTURE - footprints and module physical pads unverified',25,29,2)
-text('U1: used logical pins only; not a complete physical header inventory.',25,202)
-text('D0/D1: USART0 reserved. D8 and D16: no cartridge connection. Serial2 prohibited.',25,210)
-text('J2 sockets and U1 headers: count, physical pin mapping and dimensions TBD.',25,218)
-text('Data bus INPUT ONLY. /WR has no MCU path. No write-enable jumper.',25,226)
-text('Remove USB and verify external 5V is off before cartridge exchange.',25,234)
+text('U1: 86 reference pads; ICSP pads isolated, ICSP socket DNP.',25,218)
+text('D0/D1: USART0 reserved. D8 and D16: no cartridge connection. Serial2 prohibited.',25,226)
+text('J2 sockets: part selection pending; TYPE-C module fit unverified.',25,234)
+text('Data bus INPUT ONLY. /WR has no MCU path. No write-enable jumper.',25,242)
+text('Disconnect all power before cartridge exchange.',250,377)
 text('R1-R7 / C1-C3: Akizuki THT parts, exact part numbers and lead spacing TBD.',25,377)
 text('C1 near J1-27; C2 near J1-58; C3 near slot. USB 5V path requires physical verification.',25,385)
 text('Logical connectivity reviewed; physical verification and footprints still pending.',25,393)

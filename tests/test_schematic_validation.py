@@ -11,13 +11,17 @@ class SchematicTests(unittest.TestCase):
         self.assertEqual(validate(ROOT/'hardware/schematic/reports/netlist.xml'),[])
 
     def test_wiring_faults(self):
-        for case in ('write_pin','missing_node','short','value','footprint','nc'):
+        for case in ('write_pin','missing_node','short','value','footprint','nc','icsp','power_duplicate'):
             with self.subTest(case=case),tempfile.TemporaryDirectory() as tmp:
                 tree=ET.parse(ROOT/'hardware/schematic/reports/netlist.xml')
                 nets=tree.findall('./nets/net')
                 wr=next(n for n in nets if n.get('name').endswith('CART_WR_N'))
                 if case=='write_pin': ET.SubElement(wr,'node',ref='U1',pin='D8')
                 if case=='missing_node':wr.remove(wr.find('node'))
+                if case=='icsp': ET.SubElement(wr,'node',ref='U1',pin='MISO')
+                if case=='power_duplicate':
+                    power=next(n for n in nets if n.get('name').endswith('+5V'))
+                    power.remove(next(n for n in power.findall('node') if n.get('ref')=='U1' and n.get('pin')=='5V3'))
                 if case=='short':
                     other=next(n for n in nets if n.get('name').endswith('CART_RD_N'))
                     node=other.find('node');other.remove(node);wr.append(node)

@@ -1,5 +1,6 @@
 """Check a freshly exported KiCad XML netlist against stage-1 CSVs."""
 import csv
+from mega_pads import PADS, POWER
 from collections import defaultdict
 from pathlib import Path
 import sys
@@ -20,7 +21,9 @@ def validate(path):
         if p['connection']=='nc': nc.add(node);continue
         expected[p['signal']].add(node)
         if p['connection']=='gpio': expected[p['signal']].add(('U1',p['mega_pin']))
-    expected['+5V'].add(('U1','5V'));expected['GND'].add(('U1','GND'))
+    for pad,net in POWER.items():expected[net].add(('U1',pad))
+    used={p['mega_pin'] for p in pins if p['connection']=='gpio'}
+    nc.update(('U1',p) for p in PADS if p not in used and p not in POWER)
     rc=[r for r in bom if r['category'] in ('resistor','capacitor')]
     for r in rc:
         for i in (1,2):expected[r[f'net_{i}']].add((r['ref'],str(i)))
