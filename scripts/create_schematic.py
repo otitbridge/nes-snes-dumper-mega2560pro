@@ -80,7 +80,7 @@ for i,net in enumerate(['MASTER_CLK','CPU_CLK','CIC_CLK','CIC_DATA_1','CIC_RESET
  symbol('TP','TP'+str(i+12),net,x,y);wire(x,y+5.08,x,y+10.16);label(net,x,y+10.16)
 for i,(ref,left,right) in enumerate([('JP1','EXP_WR_MCU','CART_WR_N'),('JP2','EXP_REFRESH_MCU','REFRESH')]):
  x=398.78;y=309.88+i*25.4
- symbol('OpenHeader2',ref,'OPEN - NO SHUNT',x,y)
+ symbol('OpenHeader2',ref,'OPEN - PADS ONLY',x,y)
  wire(x-10.16,y,x-30.48,y);label(left,x-30.48,y)
  wire(x+10.16,y,x+15.24,y);label(right,x+15.24,y)
 text('NOT FOR PCB TRANSFER / MANUFACTURE - footprints and module physical pads unverified',25,29,2)

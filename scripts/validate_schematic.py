@@ -47,7 +47,7 @@ def validate(path):
     for name,nodes in expected.items():check(actual.get(name)==nodes,f'{name}: expected {sorted(nodes)}, got {sorted(actual.get(name,set()))}')
     comps={c.get('ref'):c for c in tree.findall('./components/comp')}
     check(set(comps)=={'U1','J1','JP1','JP2'}|{r['ref'] for r in rc}|{f'TP{i}' for i in range(1,18)},'Component inventory')
-    for ref in ('JP1','JP2'):check(comps.get(ref) is not None and comps[ref].findtext('value')=='OPEN - NO SHUNT',ref+': open assembly state')
+    for ref in ('JP1','JP2'):check(comps.get(ref) is not None and comps[ref].findtext('value')=='OPEN - PADS ONLY',ref+': open assembly state')
     for r in rc:check(comps.get(r['ref']) is not None and comps[r['ref']].findtext('value')==r['value'],f'{r["ref"]}: value')
     for ref,c in comps.items():check(not c.findtext('footprint'),f'{ref}: unapproved footprint')
     return errors

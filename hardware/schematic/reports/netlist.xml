@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/schematic/sfc_dumper.kicad_sch</source>
-    <date>2026-11-15T21:53:01</date>
+    <date>2026-11-15T22:04:17</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -177,7 +177,7 @@
       </units>
     </comp>
     <comp ref="JP1">
-      <value>OPEN - NO SHUNT</value>
+      <value>OPEN - PADS ONLY</value>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
         <field name="Footprint"/>
@@ -200,7 +200,7 @@
       </units>
     </comp>
     <comp ref="JP2">
-      <value>OPEN - NO SHUNT</value>
+      <value>OPEN - PADS ONLY</value>
       <fields>
         <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
         <field name="Footprint"/>

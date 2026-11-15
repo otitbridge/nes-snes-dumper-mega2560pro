@@ -31,7 +31,7 @@ slot_pin,signal,connection,mega_pin,arduino_number,avr_port,mcu_direction,intern
 30,PA4,nc,,,,none,N/A,,,N/A,第1版では使わない拡張接点,
 31,AUDIO_L,nc,,,,none,N/A,,,N/A,第1版では使わない拡張接点,
 32,WRAM_N,nc,,,,none,N/A,,,N/A,第1版では使わない拡張接点,
-33,REFRESH,reserved,,,,none,N/A,,,N/A,拡張予約接続のみ。初版は外部回路・ショートピンなし,JP2:2
+33,REFRESH,reserved,,,,none,N/A,,,N/A,JP2: 2.54mmピッチのメッキ穴2個。ヘッダーなし・穴間開放,JP2:2
 34,PA7,nc,,,,none,N/A,,,N/A,第1版では使わない拡張接点,
 35,PAWR_N,nc,,,,none,N/A,,,N/A,第1版では使わない拡張接点,
 36,GND,power,,,,none,N/A,,,N/A,両方接続,
@@ -52,7 +52,7 @@ slot_pin,signal,connection,mega_pin,arduino_number,avr_port,mcu_direction,intern
 51,CART_D5,gpio,D32,32,PC5,input,disabled,,,UNSPECIFIED,入力固定、内部プルアップなし,
 52,CART_D6,gpio,D31,31,PC6,input,disabled,,,UNSPECIFIED,入力固定、内部プルアップなし,
 53,CART_D7,gpio,D30,30,PC7,input,disabled,,,UNSPECIFIED,入力固定、内部プルアップなし,
-54,CART_WR_N,fixed,,,,none,N/A,R3,+5V,HIGH,Mega D8へ接続しない。予約接続先:JP1:2（外部回路なし・ジャンパー開放）,JP1:2
+54,CART_WR_N,fixed,,,,none,N/A,R3,+5V,HIGH,Mega D8へ接続しない。予約接続先:JP1:2（2.54mmピッチのメッキ穴2個・ヘッダーなし・穴間開放）,JP1:2
 55,CIC_DATA_0,reserved,,,,none,N/A,,,N/A,拡張予約接続のみ。初版は外部回路・ショートピンなし,TP17
 56,CIC_CLK,fixed,,,,none,N/A,R6,GND,LOW,CIC_CLKをLow固定。予約接続先:TP14（外部回路なし・ジャンパー開放）,TP14
 57,CPU_CLK,fixed,,,,none,N/A,R7,GND,LOW,CPU_CLKをLow固定。予約接続先:TP13（外部回路なし・ジャンパー開放）,TP13
