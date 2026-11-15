@@ -307,7 +307,7 @@
 (label "+5V" (at 454.66 306.07 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 3b5df9ea-c8d1-5fbe-84e8-fb736031b68a))
 (wire (pts (xy 454.66 321.31) (xy 454.66 326.39)) (stroke (width 0) (type default)) (uuid 35485329-2dbb-5f8b-b035-c37d0f2d1b19))
 (label "GND" (at 454.66 326.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 17d9de5b-01a6-59ec-ae00-a09573c4364b))
-(text "THT; X7R; >=16V; J1-near" (at 477.52 322.58 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid c2e6b374-bee5-5fcb-9de3-638dfa07126c))
+(text "THT; X7R/X7S; >=16V; J1-near" (at 477.52 322.58 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid 4ac80b0e-00fe-5984-931f-1f20cdd77620))
 (symbol (lib_id "Draft:TP") (at 49.53 255.27 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 48227587-d223-579d-b203-7771054b2450)
  (property "Reference" "TP1" (at 49.53 245.11 0) (effects (font (size 1.27 1.27)) ))
  (property "Value" "+5V" (at 49.53 248.92 0) (effects (font (size 1.27 1.27)) ))

@@ -94,7 +94,7 @@ def validate(root=ROOT):
             check(r['category'] == 'resistor' and r['value'] == '10k' and r['tolerance'] == '1%' and float(r['min_power_W']) >= .125, f'{ref}: resistor specification')
             check({r['net_1'], r['net_2']} == {net, rail} and r['placement'] == f'J1-{n}', f'{ref}: connection')
         else:
-            check(r['category'] == 'capacitor' and r['value'] == ('4.7uF' if ref == 'C3' else '100nF') and r['dielectric'] == 'X7R' and float(r['min_voltage_V']) >= 16, f'{ref}: capacitor specification')
+            check(r['category'] == 'capacitor' and r['value'] == ('4.7uF' if ref == 'C3' else '100nF') and r['dielectric'] == ('X7R/X7S' if ref == 'C3' else 'X7R') and float(r['min_voltage_V']) >= 16, f'{ref}: capacitor specification')
             check({r['net_1'], r['net_2']} == {'+5V', 'GND'}, f'{ref}: connection')
             check(r['placement'] == {'C1': 'J1-27', 'C2': 'J1-58', 'C3': 'J1-near'}[ref], f'{ref}: placement')
     check(set(parts) == {f'R{i}' for i in range(1, 8)} | {'C1', 'C2', 'C3', 'U1', 'J1', 'J2_GROUP', 'U1_HEADERS', 'PCB1', 'TP_GROUP', 'MECHANICAL', 'USB_CABLE'}, 'BOM inventory')

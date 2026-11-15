@@ -56,7 +56,7 @@ for i,r in enumerate(bom[:10]):
  symbol(r['ref'][0],r['ref'],r['value'],x,y)
  wire(x,y-5.08,x,y-10);label(r['net_1'],x,y-10)
  wire(x,y+5.08,x,y+10);label(r['net_2'],x,y+10)
- text('THT; '+('1%; >=0.125W' if i<7 else 'X7R; >=16V')+'; '+r['placement'],477,y+6,1.1)
+ text('THT; '+('1%; >=0.125W' if i<7 else r['dielectric']+'; >=16V')+'; '+r['placement'],477,y+6,1.1)
 tps=['+5V','GND','CART_RD_N','CART_CS_N','CART_RESET_N','CART_WR_N','CART_A0','CART_A8','CART_A16','CART_D0','CART_D7']
 for i,net in enumerate(tps):
  x=50+(i%3)*62;y=255+(i//3)*30

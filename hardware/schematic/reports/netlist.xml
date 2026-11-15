@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/schematic/sfc_dumper.kicad_sch</source>
-    <date>2026-11-15T20:41:26</date>
+    <date>2026-11-15T20:47:18</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -35,7 +35,7 @@
       <libsource lib="Draft" part="C" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>1a60520f-cd7d-5dec-9ea0-c9548e494a2e</tstamps>
       <units>
@@ -58,7 +58,7 @@
       <libsource lib="Draft" part="C" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>fcb3cfee-271b-5417-a070-16877354c2aa</tstamps>
       <units>
@@ -81,7 +81,7 @@
       <libsource lib="Draft" part="C" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>11331630-e619-5edc-86aa-344554fda47f</tstamps>
       <units>
@@ -104,7 +104,7 @@
       <libsource lib="Draft" part="SFC62Logical" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>02428dfe-8cb5-556e-89ce-45bb822569f9</tstamps>
       <units>
@@ -187,7 +187,7 @@
       <libsource lib="Draft" part="R" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>1eda7e70-8430-5ab0-bb95-6e167310e083</tstamps>
       <units>
@@ -210,7 +210,7 @@
       <libsource lib="Draft" part="R" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>9136b2cc-9a15-5fca-b245-af79ad18daf8</tstamps>
       <units>
@@ -233,7 +233,7 @@
       <libsource lib="Draft" part="R" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>7d2b1ea2-d8d6-56b0-a4ef-b75a61beb5d0</tstamps>
       <units>
@@ -256,7 +256,7 @@
       <libsource lib="Draft" part="R" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>ce907a3f-5774-5277-b199-4094548cfde6</tstamps>
       <units>
@@ -279,7 +279,7 @@
       <libsource lib="Draft" part="R" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>abf88893-ca18-58a9-903a-cc9951eed319</tstamps>
       <units>
@@ -302,7 +302,7 @@
       <libsource lib="Draft" part="R" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>d941f634-ba5d-58e1-b1e6-9f60009ae87a</tstamps>
       <units>
@@ -325,7 +325,7 @@
       <libsource lib="Draft" part="R" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>31b8e724-d6c8-5035-819c-9f3e30623dc3</tstamps>
       <units>
@@ -348,7 +348,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>48227587-d223-579d-b203-7771054b2450</tstamps>
@@ -371,7 +371,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>23d9db89-f6ac-5cd3-86c1-e953394ce7d7</tstamps>
@@ -394,7 +394,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>b10ac2fc-6f51-5e58-af3d-a1036c83005e</tstamps>
@@ -417,7 +417,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>294c74ff-0d2b-5ff7-8023-01ed5215ee6c</tstamps>
@@ -440,7 +440,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>1c15db84-5c0a-55cd-98fc-da5064646e1a</tstamps>
@@ -463,7 +463,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>65862321-6415-5909-972a-3ecff18a5acf</tstamps>
@@ -486,7 +486,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>0882fab5-8f5c-5ec4-8c9e-9698f310bd62</tstamps>
@@ -509,7 +509,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>da23cd35-0acf-5ce1-bed0-9fd48c2e65b3</tstamps>
@@ -532,7 +532,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>616fbc14-2892-5511-8e68-b8b2272a87f2</tstamps>
@@ -555,7 +555,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>4eb338e0-e766-5a54-ab2c-0469748080ce</tstamps>
@@ -578,7 +578,7 @@
       <libsource lib="Draft" part="TP" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>f5d9b65e-3d3c-55a7-b31d-a97901ec1dbd</tstamps>
@@ -601,7 +601,7 @@
       <libsource lib="Draft" part="MegaProLogical" description=""/>
       <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
-      <property name="Sheetfile" value="hardware/schematic/sfc_dumper.kicad_sch"/>
+      <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>f863c4c9-4005-517e-a7a7-f4d10b5ff5aa</tstamps>
       <units>
@@ -810,7 +810,11 @@
       </pins>
     </libpart>
   </libparts>
-  <libraries/>
+  <libraries>
+    <library logical="Draft">
+      <uri>${KIPRJMOD}/Draft.kicad_sym</uri>
+    </library>
+  </libraries>
   <nets>
     <net code="1" name="/+5V" class="Default">
       <node ref="C1" pin="1" pintype="passive"/>
