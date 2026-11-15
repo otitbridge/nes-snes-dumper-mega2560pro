@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/schematic/sfc_dumper.kicad_sch</source>
-    <date>2026-11-15T22:28:06</date>
+    <date>2026-11-16T00:21:43</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -28,13 +28,13 @@
       <value>100nF</value>
       <footprint>Dumper:C_Murata_RDER71H104</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:C_Murata_RDER71H104</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="C" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -52,13 +52,13 @@
       <value>100nF</value>
       <footprint>Dumper:C_Murata_RDER71H104</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:C_Murata_RDER71H104</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="C" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -76,13 +76,13 @@
       <value>4.7uF</value>
       <footprint>Dumper:C_Murata_RDEC71H475</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:C_Murata_RDEC71H475</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="C" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -98,14 +98,15 @@
     </comp>
     <comp ref="J1">
       <value>SFC 62 contacts (OSCR numbering)</value>
+      <footprint>Dumper:SFC62_Label_PosY</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
-        <field name="Footprint"/>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:SFC62_Label_PosY</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="SFC62Logical" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -183,13 +184,13 @@
       <value>OPEN - PADS ONLY</value>
       <footprint>Dumper:OpenPads_P2.54</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:OpenPads_P2.54</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="OpenHeader2" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -208,13 +209,13 @@
       <value>OPEN - PADS ONLY</value>
       <footprint>Dumper:OpenPads_P2.54</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:OpenPads_P2.54</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="OpenHeader2" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -233,13 +234,13 @@
       <value>10k</value>
       <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="R" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -257,13 +258,13 @@
       <value>10k</value>
       <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="R" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -281,13 +282,13 @@
       <value>10k</value>
       <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="R" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -305,13 +306,13 @@
       <value>10k</value>
       <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="R" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -329,13 +330,13 @@
       <value>10k</value>
       <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="R" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -353,13 +354,13 @@
       <value>10k</value>
       <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="R" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -377,13 +378,13 @@
       <value>10k</value>
       <footprint>Dumper:R_MFS25_P7.62</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:R_MFS25_P7.62</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="R" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
@@ -401,13 +402,13 @@
       <value>+5V</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -425,13 +426,13 @@
       <value>GND</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -449,13 +450,13 @@
       <value>CART_RD_N</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -473,13 +474,13 @@
       <value>CART_CS_N</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -497,13 +498,13 @@
       <value>CART_RESET_N</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -521,13 +522,13 @@
       <value>CART_WR_N</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -545,13 +546,13 @@
       <value>CART_A0</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -569,13 +570,13 @@
       <value>CART_A8</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -593,13 +594,13 @@
       <value>CART_A16</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -617,13 +618,13 @@
       <value>CART_D0</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -641,13 +642,13 @@
       <value>CART_D7</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -665,13 +666,13 @@
       <value>MASTER_CLK</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -689,13 +690,13 @@
       <value>CPU_CLK</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -713,13 +714,13 @@
       <value>CIC_CLK</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -737,13 +738,13 @@
       <value>CIC_DATA_1</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -761,13 +762,13 @@
       <value>CIC_RESET</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -785,13 +786,13 @@
       <value>CIC_DATA_0</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:TP_Plated_D0.8</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="TP" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <property name="exclude_from_bom"/>
@@ -809,13 +810,13 @@
       <value>Mega2560 Pro TYPE-C (86-pad basis)</value>
       <footprint>Dumper:MegaPro86_FHU</footprint>
       <fields>
-        <field name="Status">LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED</field>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
         <field name="Footprint">Dumper:MegaPro86_FHU</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="MegaPro86" description=""/>
-      <property name="Status" value="LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="ルート"/>
       <property name="Sheetfile" value="sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>

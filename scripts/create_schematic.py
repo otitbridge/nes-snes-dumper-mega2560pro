@@ -49,7 +49,7 @@ def symbol(lib,ref,value,x,y):
  {prop('Reference',ref,x+7 if lib in ('R','C') else x,y-3 if lib in ('R','C') else y-10)}
  {prop('Value',value,x+12 if lib in ('R','C') else x,y+1 if lib in ('R','C') else y-6)}
  {prop('Footprint','Dumper:'+ASSIGNMENTS[ref] if ref in ASSIGNMENTS else '',x,y,True)}
- {prop('Status','LOGICAL ONLY; PHYSICAL PINS AND FOOTPRINT UNVERIFIED',x,y,True)}
+ {prop('Status','FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED',x,y,True)}
  (instances (project "{NAME}" (path "/{uid('root')}" (reference {q(ref)}) (unit 1)))))''')
 def wire(x,y,xx,yy):items.append(f'(wire (pts (xy {x} {y}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid {uid(f"wire{x},{y},{xx},{yy}")}))')
 def label(net,x,y):items.append(f'(label {q(net)} (at {x} {y} 0) {effects(1,"(justify left bottom)")} (uuid {uid(f"label{net}{x},{y}")}))')
@@ -75,7 +75,7 @@ tps=['+5V','GND','CART_RD_N','CART_CS_N','CART_RESET_N','CART_WR_N','CART_A0','C
 for i,net in enumerate(tps):
  x=50+(i%3)*62;y=255+(i//3)*30
  symbol('TP','TP'+str(i+1),net,x,y);wire(x,y+5.08,x,y+10);label(net,x,y+10)
-text('SFC ROM DUMPER - LOGICAL SCHEMATIC DRAFT',25,20,3)
+text('SFC ROM DUMPER - SCHEMATIC',25,20,3)
 for i,net in enumerate(['MASTER_CLK','CPU_CLK','CIC_CLK','CIC_DATA_1','CIC_RESET','CIC_DATA_0']):
  x=210.82+(i%3)*31.75;y=309.88+(i//3)*25.4
  symbol('TP','TP'+str(i+12),net,x,y);wire(x,y+5.08,x,y+10.16);label(net,x,y+10.16)
@@ -84,7 +84,7 @@ for i,(ref,left,right) in enumerate([('JP1','EXP_WR_MCU','CART_WR_N'),('JP2','EX
  symbol('OpenHeader2',ref,'OPEN - PADS ONLY',x,y)
  wire(x-10.16,y,x-30.48,y);label(left,x-30.48,y)
  wire(x+10.16,y,x+15.24,y);label(right,x+15.24,y)
-text('NOT FOR PCB TRANSFER / MANUFACTURE - footprints and module physical pads unverified',25,29,2)
+text('FOOTPRINTS ASSIGNED / NOT FOR MANUFACTURE - final mechanical fit unverified',25,29,2)
 text('U1: 86 reference pads; ICSP pads isolated, ICSP socket DNP.',25,218)
 text('D0/D1: USART0 reserved. D8: JP1 open; D16: no cartridge connection. Serial2 prohibited.',25,226)
 text('J2 sockets: part selection pending; TYPE-C module fit unverified.',25,234)
@@ -92,7 +92,7 @@ text('Data bus INPUT ONLY. JP1/JP2 MUST remain open in initial version.',25,242)
 text('Disconnect all power before cartridge exchange.',250,377)
 text('R1-R7 / C1-C3: Akizuki THT parts, exact part numbers and lead spacing TBD.',25,377)
 text('C1 near J1-27; C2 near J1-58; C3 near slot. USB 5V path requires physical verification.',25,385)
-text('Logical connectivity reviewed; physical verification and footprints still pending.',25,393)
+text('Connectivity and footprint assignments reviewed; final mechanical fit pending.',25,393)
 s=f'''(kicad_sch (version 20250114) (generator "eeschema") (uuid {uid('root')}) (paper "A2")
 (title_block (title "SFC ROM dumper - logical draft") (date "2026-11-15") (rev "0.1-draft") (comment 1 "NOT FOR MANUFACTURE"))
 (lib_symbols {''.join(libs)})

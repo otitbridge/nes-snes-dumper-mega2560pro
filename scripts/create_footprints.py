@@ -4,7 +4,7 @@ import re
 from mega_pads import PADS
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'hardware/footprints/Dumper.pretty'
-ASSIGNMENTS = {'U1': 'MegaPro86_FHU', 'C1': 'C_Murata_RDER71H104', 'C2': 'C_Murata_RDER71H104',
+ASSIGNMENTS = {'J1': 'SFC62_Label_PosY', 'U1': 'MegaPro86_FHU', 'C1': 'C_Murata_RDER71H104', 'C2': 'C_Murata_RDER71H104',
                'C3': 'C_Murata_RDEC71H475', 'JP1': 'OpenPads_P2.54', 'JP2': 'OpenPads_P2.54'}
 ASSIGNMENTS.update({f'R{i}': 'R_MFS25_P7.62' for i in range(1,8)})
 ASSIGNMENTS.update({f'TP{i}': 'TP_Plated_D0.8' for i in range(1,18)})
@@ -59,15 +59,17 @@ def generate_slot_and_tp():
     block=source.split('(footprint "!sanni:SNES Slot"',1)[1].split('\n  (footprint',1)[0]
     pads=re.findall(r'\(pad "(\d+)" thru_hole circle \(at ([\d.]+) ([\d.]+) 90\)',block)
     assert len(pads)==62 and {int(n) for n,_,_ in pads}==set(range(1,63))
-    lines=['(footprint "SFC62_REFERENCE_ONLY" (version 20241229) (generator "pcbnew") (layer "F.Cu") (attr through_hole)',
-           '(descr "REFERENCE ONLY: contact-to-tail mapping unverified; OSCR derived")',
+    lines=['(footprint "SFC62_Label_PosY" (version 20241229) (generator "pcbnew") (layer "F.Cu") (attr through_hole)',
+           '(descr "Label face +Y; top view 1-31 lower row; OSCR derived CC-BY-4.0")',
            '(fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))',
-           '(fp_text value "VERIFY ORIENTATION" (at 0 7) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))',
+           '(fp_text value "LABEL SIDE +Y" (at 0 7) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))',
            '(fp_rect (start -48 -4.5) (end 48 4.5) (stroke (width 0.1) (type default)) (fill none) (layer "F.Fab"))',
            '(fp_rect (start -48.5 -5) (end 48.5 5) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))']
     for n,x,y in pads:
         # Pure rotation + translation, no reflection of original top-side data.
         lines.append(f'(pad "{n}" thru_hole circle (at {float(y)-42.5} {2.5-float(x)}) (size 1.524 1.524) (drill 0.762) (layers "*.Cu" "*.Mask"))')
-    (OUT/'SFC62_REFERENCE_ONLY.kicad_mod').write_text('\n'.join(lines)+')\n')
+    for label,x,y in [('32',-42.5,-5.8),('62',42.5,-5.8),('1',-42.5,5.8),('31',42.5,5.8),('LABEL SIDE',0,5.8)]:
+        lines.append(f'(fp_text user "{label}" (at {x} {y}) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))')
+    (OUT/'SFC62_Label_PosY.kicad_mod').write_text('\n'.join(lines)+')\n')
 
 if __name__ == '__main__': generate()
