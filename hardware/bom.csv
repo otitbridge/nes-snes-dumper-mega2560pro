@@ -1,25 +1,25 @@
 ref,category,value,quantity,unit,package,tolerance,min_voltage_V,min_power_W,dielectric,net_1,net_2,placement,assembly,supplier,status,notes
-R1,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,+5V,CART_RD_N,J1-23,HAND,秋月電子,VALUE_FIXED_PART_UNSELECTED,手はんだ実装。メーカー型番は未選定。リード間隔・本体寸法・フットプリント未確定
-R2,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,+5V,CART_CS_N,J1-49,HAND,秋月電子,VALUE_FIXED_PART_UNSELECTED,手はんだ実装。メーカー型番は未選定。リード間隔・本体寸法・フットプリント未確定
-R3,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,+5V,CART_WR_N,J1-54,HAND,秋月電子,VALUE_FIXED_PART_UNSELECTED,手はんだ実装。メーカー型番は未選定。リード間隔・本体寸法・フットプリント未確定
-R4,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,CART_RESET_N,GND,J1-26,HAND,秋月電子,VALUE_FIXED_PART_UNSELECTED,手はんだ実装。メーカー型番は未選定。リード間隔・本体寸法・フットプリント未確定
-R5,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,+5V,CIC_RESET,J1-25,HAND,秋月電子,VALUE_FIXED_PART_UNSELECTED,手はんだ実装。メーカー型番は未選定。リード間隔・本体寸法・フットプリント未確定
-R6,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,CIC_CLK,GND,J1-56,HAND,秋月電子,VALUE_FIXED_PART_UNSELECTED,手はんだ実装。メーカー型番は未選定。リード間隔・本体寸法・フットプリント未確定
-R7,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,CPU_CLK,GND,J1-57,HAND,秋月電子,VALUE_FIXED_PART_UNSELECTED,手はんだ実装。メーカー型番は未選定。リード間隔・本体寸法・フットプリント未確定
-C1,capacitor,100nF,1,piece,THT_LEADED,10%,16,,X7R,+5V,GND,J1-27,HAND,秋月電子,PART_SELECTED_FOOTPRINT_PENDING,Murata RDER71H104K0P1H03B; Akizuki 113582; 100nF 50V X7R; pitch 2.5+/-0.8mm; lead diameter 0.50+/-0.05mm; footprint pending
-C2,capacitor,100nF,1,piece,THT_LEADED,10%,16,,X7R,+5V,GND,J1-58,HAND,秋月電子,PART_SELECTED_FOOTPRINT_PENDING,Murata RDER71H104K0P1H03B; Akizuki 113582; 100nF 50V X7R; pitch 2.5+/-0.8mm; lead diameter 0.50+/-0.05mm; footprint pending
-C3,capacitor,4.7uF,1,piece,THT_LEADED,,16,,X7R/X7S,+5V,GND,J1-near,HAND,秋月電子,VALUE_FIXED_PART_UNSELECTED,DCバイアスによる実効容量を確認。C3は電源試験で評価。リード間隔・本体寸法・フットプリント未確定
-U1,module,Mega2560 Pro TYPE-C,1,piece,UNVERIFIED,,,,,,,,HAND,,UNVERIFIED,商品1005001780449595。回路・実装・寸法未確認
-J1,connector,SFC 62 contacts,1,piece,UNVERIFIED,,,,,,,,HAND,,UNVERIFIED,型番・脚形状・寸法・番号対応未確認
-J2_GROUP,connector,2.54mm module sockets,1,set,THT,,,,,,,,HAND,秋月電子,PART_SELECTED_FOOTPRINT_PENDING,FHU-2x42SG / 105780: 1 strip split into 2x21 + 2x16 + 2x3; 2 columns spare; ICSP socket not fitted; socket height 8.5mm; drill 1.02mm; assembled clearance unverified
-U1_HEADERS,connector,module pin headers,1,set,UNVERIFIED,,,,,,,,HAND,,UNVERIFIED,付属品利用可。必要数・配置未確認
-PCB1,pcb,4 layers 100x85mm; 1.6mm proposal,1,piece,UNVERIFIED,,,,,,,,FAB,,UNVERIFIED,外形・製造データ未作成
-TP_GROUP,testpoint,11 minimum test nets,1,set,UNVERIFIED,,,,,,,,PCB_FEATURE,,UNVERIFIED,+5V;GND;CART_RD_N;CART_CS_N;CART_RESET_N;CART_WR_N;CART_A0;CART_A8;CART_A16;CART_D0;CART_D7。購入不要
+R1,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,+5V,CART_RD_N,J1-23,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,MFS25F10KB; Akizuki 108550; 10k 1% 0.25W; R_MFS25_P7.62; drill 0.8mm; land 1.8mm; actual fit pending
+R2,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,+5V,CART_CS_N,J1-49,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,MFS25F10KB; Akizuki 108550; 10k 1% 0.25W; R_MFS25_P7.62; drill 0.8mm; land 1.8mm; actual fit pending
+R3,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,+5V,CART_WR_N,J1-54,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,MFS25F10KB; Akizuki 108550; 10k 1% 0.25W; R_MFS25_P7.62; drill 0.8mm; land 1.8mm; actual fit pending
+R4,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,CART_RESET_N,GND,J1-26,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,MFS25F10KB; Akizuki 108550; 10k 1% 0.25W; R_MFS25_P7.62; drill 0.8mm; land 1.8mm; actual fit pending
+R5,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,+5V,CIC_RESET,J1-25,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,MFS25F10KB; Akizuki 108550; 10k 1% 0.25W; R_MFS25_P7.62; drill 0.8mm; land 1.8mm; actual fit pending
+R6,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,CIC_CLK,GND,J1-56,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,MFS25F10KB; Akizuki 108550; 10k 1% 0.25W; R_MFS25_P7.62; drill 0.8mm; land 1.8mm; actual fit pending
+R7,resistor,10k,1,piece,THT_LEADED,1%,,0.125,,CPU_CLK,GND,J1-57,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,MFS25F10KB; Akizuki 108550; 10k 1% 0.25W; R_MFS25_P7.62; drill 0.8mm; land 1.8mm; actual fit pending
+C1,capacitor,100nF,1,piece,THT_LEADED,10%,16,,X7R,+5V,GND,J1-27,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,Murata RDER71H104K0P1H03B; Akizuki 113582; 100nF 50V X7R; pitch 2.5+/-0.8mm; lead diameter 0.50+/-0.05mm; C_Murata_RDER71H104 assigned; drill 0.8mm; land 1.8mm; actual fit pending
+C2,capacitor,100nF,1,piece,THT_LEADED,10%,16,,X7R,+5V,GND,J1-58,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,Murata RDER71H104K0P1H03B; Akizuki 113582; 100nF 50V X7R; pitch 2.5+/-0.8mm; lead diameter 0.50+/-0.05mm; C_Murata_RDER71H104 assigned; drill 0.8mm; land 1.8mm; actual fit pending
+C3,capacitor,4.7uF,1,piece,THT_LEADED,,16,,X7R/X7S,+5V,GND,J1-near,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,RDEC71H475K2K1H03B; Akizuki 108154; 4.7uF 50V X7S; C_Murata_RDEC71H475 assigned; pitch 5mm; drill 0.8mm; land 1.8mm; DC bias and actual fit pending
+U1,module,Mega2560 Pro TYPE-C,1,piece,UNVERIFIED,,,,,,,,HAND,,REFERENCE_FOOTPRINT_ASSIGNED_FIT_PENDING,TYPE-C item 1005001780449595; MegaPro86_FHU assigned; 41 connected / 45 NC; actual TYPE-C electrical and mechanical verification pending
+J1,connector,SFC 62 contacts,1,piece,THT,,,,,,,,HAND,,FOOTPRINT_ASSIGNED_FIT_PENDING,YuXi SNES62 no ears; item 1005007277905039; body 96x9x14mm; legs 6mm; SFC62_Label_PosY; drill 0.762mm by user decision; 8 continuity points verified; full continuity and hole fit pending
+J2_GROUP,connector,2.54mm module sockets,1,set,THT,,,,,,,,HAND,秋月電子,PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING,FHU-2x42SG / 105780: 1 strip split into 2x21 + 2x16 + 2x3; 2 columns spare; ICSP socket not fitted; socket height 8.5mm; drill 1.02mm; assembled clearance unverified
+U1_HEADERS,connector,module pin headers,1,set,UNVERIFIED,,,,,,,,HAND,,UNVERIFIED,Ordinary 80 contacts required; ICSP not fitted; supplied headers and mating fit unverified
+PCB1,pcb,4 layers 100x85mm; 1.6mm proposal,1,piece,UNVERIFIED,,,,,,,,FAB,,ROUTED_MANUFACTURING_PENDING,100x85mm outline and 4-layer routing complete; 1.6mm thickness provisional; manufacturing data not exported; no fabrication approval
+TP_GROUP,testpoint,11 minimum test nets,1,set,THT,,,,,,,,PCB_FEATURE,,PAD_ONLY,TP1-11; drill 0.8mm; land 1.8mm; no purchased part; nets in pinmap and schematic
 MECHANICAL,mechanical,M3 plastic spacer 10mm + nut set (Akizuki 101864),1,set,POM,,,,,,,H1-H4; PCB underside,MECHANICAL,Akizuki,PART_SELECTED_FIT_PENDING,"https://akizukidenshi.com/catalog/g/g101864/ ; 8 spacer/nut pairs per set; use 4 pairs, 4 spare; JPY100 incl tax checked 2026-11-16. Male thread through PCB from below, nut above. Replaces 101885; no separate screws required. Verify hardware envelope and engagement; no stacking."
 USB_CABLE,cable,USB data cable,1,piece,UNVERIFIED,,,,,,,,EXTERNAL,,UNVERIFIED,PC側端子未確認。A-to-CとC-to-Cを区別して試験
-TP12,expansion_point,MASTER_CLK,1,piece,THT,,,,,MASTER_CLK,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
-TP13,expansion_point,CPU_CLK,1,piece,THT,,,,,CPU_CLK,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
-TP14,expansion_point,CIC_CLK,1,piece,THT,,,,,CIC_CLK,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
-TP15,expansion_point,CIC_DATA_1,1,piece,THT,,,,,CIC_DATA_1,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
-TP16,expansion_point,CIC_RESET,1,piece,THT,,,,,CIC_RESET,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
-TP17,expansion_point,CIC_DATA_0,1,piece,THT,,,,,CIC_DATA_0,,J1-near,HAND,,PAD_ONLY,後付け配線用メッキ穴・ランド。初版部品未実装。寸法未確定
+TP12,expansion_point,MASTER_CLK,1,piece,THT,,,,,MASTER_CLK,,RIGHT_SIDE,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP13,expansion_point,CPU_CLK,1,piece,THT,,,,,CPU_CLK,,RIGHT_SIDE,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP14,expansion_point,CIC_CLK,1,piece,THT,,,,,CIC_CLK,,RIGHT_SIDE,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP15,expansion_point,CIC_DATA_1,1,piece,THT,,,,,CIC_DATA_1,,RIGHT_SIDE,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP16,expansion_point,CIC_RESET,1,piece,THT,,,,,CIC_RESET,,RIGHT_SIDE,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP17,expansion_point,CIC_DATA_0,1,piece,THT,,,,,CIC_DATA_0,,RIGHT_SIDE,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only

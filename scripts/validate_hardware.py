@@ -87,7 +87,7 @@ def validate(root=ROOT):
     for r in rc:
         ref = r['ref']
         for key, value in [('quantity', '1'), ('unit', 'piece'), ('package', 'THT_LEADED'),
-                           ('assembly', 'HAND'), ('supplier', '秋月電子'), ('status', 'PART_SELECTED_FOOTPRINT_PENDING' if ref in ('C1', 'C2') else 'VALUE_FIXED_PART_UNSELECTED')]:
+                           ('assembly', 'HAND'), ('supplier', '秋月電子'), ('status', 'PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING')]:
             check(r[key] == value, f'{ref}: {key} mismatch')
         if ref.startswith('R'):
             n, (_, rail, _) = next((n, b) for n, b in BIAS.items() if b[0] == ref)
