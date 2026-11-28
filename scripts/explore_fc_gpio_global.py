@@ -19,7 +19,8 @@ ROLES=['cpu_low','cpu_high','ppu_low','ppu_high','cpu_data','ppu_data']
 
 def explore():
     current=audit()['assignments']
-    sfc={r['signal']:r for r in csv.DictReader((ROOT/'hardware/pinmap.csv').open()) if r['connection']=='gpio'}
+    with (ROOT/'hardware/pinmap.csv').open() as f:
+        sfc={r['signal']:r for r in csv.DictReader(f) if r['connection']=='gpio'}
     candidates=[]
     for perm in itertools.permutations(PINS):
         ports=dict(zip(ROLES,perm))

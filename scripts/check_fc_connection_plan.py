@@ -50,7 +50,7 @@ if __name__=='__main__':
     review_result=review()
     adopted=next(c for c in review_result['candidates'] if c['name']==ADOPTED_CANDIDATE)
     rows=plan(adopted)
-    result=dict(status='ADOPTED_GPIO_CONNECTION_PLAN_NOT_IMPLEMENTED',
+    result=dict(status='ADOPTED_GPIO_CONNECTION_PLAN_SCHEMATIC_DONE_PCB_PENDING',
                 adopted_candidate=ADOPTED_CANDIDATE,adopted_on=ADOPTED_ON,
                 pin31_policy='5V like OSCR; not cartridge detection',
                 reference_commit='060d8ae0bf4be40bfc6a368bf6fbf7b594b3884d',
@@ -60,7 +60,7 @@ if __name__=='__main__':
     (ROOT/'docs/studies/fc_connection_plan.json').write_text(json.dumps(result,indent=2)+'\n')
     lines=['# FC60 logical connection table (adopted GPIO assignment)', '',
            'Not a physical footprint orientation. See [review](fc_stage1_connections.md).', '',
-           '> GPIO assignment adopted on '+ADOPTED_ON+': `'+ADOPTED_CANDIDATE+'`. See the [decision and timing review](fc_gpio_timing_review.md). Schematic/PCB implementation is pending; bias components remain the stage-1 proposal.', '',
+           '> GPIO assignment adopted on '+ADOPTED_ON+': `'+ADOPTED_CANDIDATE+'`. See the [decision and timing review](fc_gpio_timing_review.md). Schematic and bias components implemented in [hardware/fc_sfc](../hardware/fc_sfc/README.md); physical FC footprint and PCB remain pending.', '',
            '54 FC GPIO; 31 shared with the SFC core; 62 occupied including SFC reservations and USART0; 8 free.', '',
            '**SFC reservation change:** JP2-1 moves from Mega D3 to D7; JP2-2 remains REFRESH. JP1-1 remains D8. Both jumpers stay open. D3 is now FC CPU R/W.', '',
            '| FC pin | Signal | Mega | AVR | NROM direction | SFC shared signal | Bias proposal |',

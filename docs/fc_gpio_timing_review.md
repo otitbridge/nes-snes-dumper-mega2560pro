@@ -1,5 +1,7 @@
 # GPIO再検討：制御の同時更新を優先する割当
 
+> 実装進捗（2026-11-28）：本割当を[兼用回路](../hardware/fc_sfc/README.md)へ反映済み。以下は採用時の判断記録。回路未反映の状態は更新済みで、兼用PCBは未作成。
+
 2026-11-28。**ユーザー承認により採用済み。回路未反映。** CPU／PPU独立バスのC案に加え、本書の具体的な端子割当`cpu_trio_sfc_ph`を採用した。[前回の推奨](fc_gpio_global_review.md)は比較履歴。[工程1レビュー](fc_stage1_connections.md)・[FC60端子表](fc_connection_table.md)・検査器は採用割当へ統一済み。回路図・BOM・正式配線表・PCBへの反映は次工程。
 
 ## 結論

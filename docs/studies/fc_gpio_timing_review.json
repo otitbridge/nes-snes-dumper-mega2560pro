@@ -1,5 +1,5 @@
 {
-  "status": "ADOPTED_GPIO_NOT_IMPLEMENTED",
+  "status": "ADOPTED_GPIO_SCHEMATIC_DONE_PCB_PENDING",
   "adopted_candidate": "cpu_trio_sfc_ph",
   "adopted_on": "2026-11-28",
   "recommended": "cpu_trio_sfc_ph",
@@ -1829,7 +1829,7 @@
         "JP1": "D8",
         "JP2": "D7"
       },
-      "status": "ADOPTED_NOT_IMPLEMENTED",
+      "status": "ADOPTED_SCHEMATIC_DONE_PCB_PENDING",
       "metrics": {
         "fc_gpio": 54,
         "sfc_shared_core_gpio": 31,

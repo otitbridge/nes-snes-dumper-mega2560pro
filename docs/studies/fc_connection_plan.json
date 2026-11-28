@@ -1,5 +1,5 @@
 {
-  "status": "ADOPTED_GPIO_CONNECTION_PLAN_NOT_IMPLEMENTED",
+  "status": "ADOPTED_GPIO_CONNECTION_PLAN_SCHEMATIC_DONE_PCB_PENDING",
   "adopted_candidate": "cpu_trio_sfc_ph",
   "adopted_on": "2026-11-28",
   "pin31_policy": "5V like OSCR; not cartridge detection",

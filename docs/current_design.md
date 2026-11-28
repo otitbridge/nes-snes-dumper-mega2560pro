@@ -1,5 +1,7 @@
 # 現行設計と決定台帳
 
+> 2026-11-28 回路作成更新：採用GPIOを[FC／SFC兼用回路](../hardware/fc_sfc/README.md)へ反映。FC60・追加R/C/TP・JP2=D7、全51要素、ERC 0件・全接続検査合格。兼用BOM・配線表も同フォルダー。物理FCフットプリント・兼用PCBは未作成。以下の採用時記録およびSFC C85基準と区別する。
+
 > 2026-11-28：`study/fc-sfc-dual-dumper`ではC案（CPU／PPU独立バス）に加え、[制御の同時更新を優先するGPIO割当](fc_gpio_timing_review.md)をユーザー承認により採用しました。CPU制御=PE、PPU制御=PG、SFC制御・予約=PH、JP2=D7、空き8GPIOが兼用版の基準です。[FC60端子表](fc_connection_table.md)と検査器は更新済み。下記本文は変更前のSFC専用基準設計で、JP2=D3・各検査結果もSFC版についてのものです。兼用版の回路・PCB反映は未実施です。
 
 以下のSFC専用基準設計は2026-11-16の文書整理時点の記録です。配線成果の保存コミットは `cc5b919`。兼用版の追加決定は上記リンクと[成立性・進捗](fc_sfc_feasibility.md)を参照してください。

@@ -1,8 +1,10 @@
 # SFC ROMダンパー — 現行資料の入口
 
-兼用版の採用割当：[GPIOの制御タイミング検討・採用記録](docs/fc_gpio_timing_review.md)。CPU制御3本をPE、PPU制御2本をPG、SFC制御・予約をPHへ集約し、JP2の予約先をD3→D7へ変更する仕様を採用済みです。[工程1 接続・起動状態・追加部品案](docs/fc_stage1_connections.md)／[FC60端子表](docs/fc_connection_table.md)・検査器も採用割当へ統一しました。次は回路図等への反映です。
+**兼用版の回路図を作成済み（2026-11-28）**：[閲覧用SVG](hardware/fc_sfc/preview/fc_sfc_dumper.svg)／[KiCad回路図](hardware/fc_sfc/fc_sfc_dumper.kicad_sch)／[BOM・配線表・検査記録](hardware/fc_sfc/README.md)。ERC 0件、全接続検査合格。J3の物理フットプリントと兼用PCBは未作成。
 
-> 2026-11-28：このブランチでは[FC／SFC兼用化](docs/fc_sfc_feasibility.md)のC案（CPU／PPU独立バス）と上記の具体的GPIO割当を採用しました。[初回のGPIO成立性検討](docs/fc_c_gpio_review.md)は比較履歴です。回路反映は未実施です。以下は変更前のSFC専用基準設計であり、兼用版の完成状態ではありません。
+兼用版の採用割当：[GPIOの制御タイミング検討・採用記録](docs/fc_gpio_timing_review.md)。CPU制御3本をPE、PPU制御2本をPG、SFC制御・予約をPHへ集約し、JP2の予約先をD3→D7へ変更しました。[工程1 接続仕様](docs/fc_stage1_connections.md)／[FC60端子表](docs/fc_connection_table.md)・検査器も同じ割当です。現在は回路図確認の区切りです。
+
+> このブランチはC案（CPU／PPU独立バス）を採用し、兼用回路を作成済みです。[初回のGPIO成立性検討](docs/fc_c_gpio_review.md)は比較履歴です。以下は変更前のSFC専用C85基準設計であり、兼用版のPCB完成状態ではありません。
 
 2026-11-16更新。現在は **C85（100×85mm・4層）の配線済み設計**です。製造承認・発注・実機動作確認はまだ行っていません。
 

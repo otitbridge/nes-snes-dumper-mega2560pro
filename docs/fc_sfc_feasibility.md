@@ -1,5 +1,7 @@
 # FC／SFC兼用ダンパー：成立性の一次検討
 
+**工程2の回路作成完了（2026-11-28）**：[兼用回路図・BOM・配線表](../hardware/fc_sfc/README.md)。採用GPIO・JP2=D7・追加R/C/TPを反映し、ERC 0件・全接続検査合格。ここで回路図確認の区切り。FC物理形状の保留、物理フットプリント・兼用PCBの未作成は継続。以下の回路未反映・次工程の記述は採用時の記録。
+
 最新の採用決定：[制御タイミングを含むGPIO割当](fc_gpio_timing_review.md)。CPU制御3本をPE、PPU制御2本をPG、SFC制御・予約をPHへ集約する仕様を2026-11-28に採用。SFC通常35GPIOは維持し、JP2の予約先をD3→D7へ変更。空き8GPIO、Serial3・I²C端子を保持します。回路は未反映。[全体再評価](fc_gpio_global_review.md)と[4信号移動案](fc_gpio_refinement.md)は比較履歴です。
 
 最新進捗：[工程1の接続仕様レビュー](fc_stage1_connections.md)・[60端子表](fc_connection_table.md)・検査器を採用割当へ更新。次は回路図・BOM・正式配線表への反映。FCスロット寸法・ロジアナ型式は回答保留。

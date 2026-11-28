@@ -67,9 +67,9 @@ def import_reference(mega_path, avr_path):
 
 def variants(reference):
     baseline = explore()['assignments']
-    sfc = {r['signal']: r['mega_pin'] for r in
-           csv.DictReader((ROOT / 'hardware/pinmap.csv').open())
-           if r['connection'] == 'gpio'}
+    with (ROOT / 'hardware/pinmap.csv').open() as f:
+        sfc = {r['signal']: r['mega_pin'] for r in csv.DictReader(f)
+               if r['connection'] == 'gpio'}
     netlist = ET.parse(ROOT / 'hardware/schematic/reports/netlist.xml')
     reservations = {}
     for ref in ['JP1', 'JP2']:
@@ -118,7 +118,9 @@ def review():
                          (ROOT / 'hardware/footprints/Dumper.pretty/MegaPro86_FHU.kicad_mod').read_text()))
     assert all_pins <= pads
     official = ref['pins']
-    for row in csv.DictReader((ROOT / 'hardware/pinmap.csv').open()):
+    with (ROOT / 'hardware/pinmap.csv').open() as f:
+        baseline_rows = list(csv.DictReader(f))
+    for row in baseline_rows:
         if row['connection'] == 'gpio':
             assert official[row['mega_pin']]['avr_port'] == row['avr_port']
 
@@ -130,7 +132,7 @@ def review():
         return 1 if ref['registers']['PORT' + port(pin)[1]]['in_out_access'] else 2
 
     for candidate in candidates:
-        candidate['status'] = ('ADOPTED_NOT_IMPLEMENTED' if candidate['name'] == ADOPTED_CANDIDATE
+        candidate['status'] = ('ADOPTED_SCHEMATIC_DONE_PCB_PENDING' if candidate['name'] == ADOPTED_CANDIDATE
                                else 'NOT_ADOPTED_COMPARISON')
         rows = candidate['assignments']
         fc = {r['signal']: r['mega_pad'] for r in rows}
@@ -217,7 +219,7 @@ def review():
                       same_port_latch=[[0, 1], [1, 0]],
                       tuple_order=['M2', 'ROMSEL_N'],
                       physical_skew_modelled=False)
-    return dict(status='ADOPTED_GPIO_NOT_IMPLEMENTED', adopted_candidate=ADOPTED_CANDIDATE,
+    return dict(status='ADOPTED_GPIO_SCHEMATIC_DONE_PCB_PENDING', adopted_candidate=ADOPTED_CANDIDATE,
                 adopted_on=ADOPTED_ON, recommended=selected['name'],
                 reference_file=str(REFERENCE.relative_to(ROOT)), candidates=candidates,
                 transition_example=transition,

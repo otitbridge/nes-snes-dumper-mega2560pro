@@ -1,0 +1,20 @@
+{
+  "status": "SCHEMATIC_CHECKED_PCB_PENDING",
+  "date": "2026-11-28",
+  "components": 51,
+  "u1_connected": 64,
+  "u1_nc": 22,
+  "erc_violations": 0,
+  "unit_test_methods": 8,
+  "fault_cases": 7,
+  "visual_review": "Browser access host unavailable; SVG exported, screen review pending",
+  "fc_physical_footprint": "UNASSIGNED_PENDING_USER_MEASUREMENTS",
+  "files_sha256": {
+    "fc_sfc_dumper.kicad_sch": "87b8893698710f8847253aeb0cfad67c23127d67f45aa605b3e0dc9dc4cc1a49",
+    "bom.csv": "85f602884bbbf06c5ebe561b23b562a350a775118343cfed4dae1c52e7f3af24",
+    "pinmap.csv": "a74895b36a05feeb1a507fd56b4bc06efb2fe05e06a0a791c7b5354b4673146f",
+    "reports/netlist.xml": "073fd63bf51dd8d7f017fb1f10fd5fbce3958722f860f394bb99d9119a4f8cf5",
+    "reports/erc.json": "aeb09812702809cbb3a3a35c3a913e8f8d42582eaaa7e0c17493a8630125fea9",
+    "preview/fc_sfc_dumper.svg": "d3a81f17d1e537c386a4e853860b9efb9e7485f29014f11e940d9f11085b4913"
+  }
+}

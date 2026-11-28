@@ -1,5 +1,7 @@
 # 要件（工程1・確認ポイント②）
 
+> 回路反映更新（2026-11-28）：兼用版の追加決定を[hardware/fc_sfc](../hardware/fc_sfc/README.md)の回路・BOM・配線表へ反映済み。兼用JP2はD7。下記REQ表はSFC C85基準として保持し、兼用版の追加仕様は[FC接続仕様](fc_stage1_connections.md)を併読する。
+
 > 兼用版の追加決定（2026-11-28）：[C案のGPIO割当](fc_gpio_timing_review.md)を採用し、[FC60接続仕様](fc_stage1_connections.md)へ反映済み。通常SFC35GPIOは維持し、JP2の予約先をD3→D7へ変更する。以下は回路・PCBに反映済みのSFC専用基準要件であり、REQ-08のD3と実回路は次工程で更新する。手持ち機材は現在テスターと簡易ロジアナ（型式回答保留）。
 
 更新日：2026-11-16。状態：回路図・C85 PCB配線完了、製造・実機検証は未実施。採用判断は[現行決定台帳](current_design.md)を参照。

@@ -46,7 +46,8 @@ def audit():
     pins = {x['mega_pad'] for x in rows}
     assert len(rows) == len(pins) == len({x['avr_port'] for x in rows}) == 54
     assert pins <= pads, pins-pads
-    sfcpins = list(csv.DictReader((ROOT/'hardware/pinmap.csv').open()))
+    with (ROOT/'hardware/pinmap.csv').open() as f:
+        sfcpins = list(csv.DictReader(f))
     sfc = {x['mega_pin']:x for x in sfcpins if x['connection']=='gpio'}
     for r in rows:
         old = sfc.get(r['mega_pad'])

@@ -2,7 +2,7 @@
 
 Not a physical footprint orientation. See [review](fc_stage1_connections.md).
 
-> GPIO assignment adopted on 2026-11-28: `cpu_trio_sfc_ph`. See the [decision and timing review](fc_gpio_timing_review.md). Schematic/PCB implementation is pending; bias components remain the stage-1 proposal.
+> GPIO assignment adopted on 2026-11-28: `cpu_trio_sfc_ph`. See the [decision and timing review](fc_gpio_timing_review.md). Schematic and bias components implemented in [hardware/fc_sfc](../hardware/fc_sfc/README.md); physical FC footprint and PCB remain pending.
 
 54 FC GPIO; 31 shared with the SFC core; 62 occupied including SFC reservations and USART0; 8 free.
 
