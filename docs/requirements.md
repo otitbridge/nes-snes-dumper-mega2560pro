@@ -1,8 +1,6 @@
 # 要件（工程1・確認ポイント②）
 
-> 回路反映更新（2026-11-28）：兼用版の追加決定を[hardware/fc_sfc](../hardware/fc_sfc/README.md)の回路・BOM・配線表へ反映済み。兼用JP2はD7。下記REQ表はSFC C85基準として保持し、兼用版の追加仕様は[FC接続仕様](fc_stage1_connections.md)を併読する。
-
-> 兼用版の追加決定（2026-11-28）：[C案のGPIO割当](fc_gpio_timing_review.md)を採用し、[FC60接続仕様](fc_stage1_connections.md)へ反映済み。通常SFC35GPIOは維持し、JP2の予約先をD3→D7へ変更する。以下は回路・PCBに反映済みのSFC専用基準要件であり、REQ-08のD3と実回路は次工程で更新する。手持ち機材は現在テスターと簡易ロジアナ（型式回答保留）。
+> 兼用版の現状（2026-11-28）：工程2は完了。[採用GPIO](fc_gpio_timing_review.md)と[FC60接続仕様](fc_stage1_connections.md)を[兼用回路・BOM・配線表](../hardware/fc_sfc/README.md)へ反映し、ERC・接続検査・ユーザー目視レビューに合格。通常SFC35GPIOは維持し、兼用JP2はD7。以下のREQ表はSFC専用C85の基準記録であり、REQ-08のD3は兼用版には適用しない。手持ち機材はテスターと簡易ロジアナ（型式回答保留）。兼用PCB・実機試験は未実施。
 
 更新日：2026-11-16。状態：回路図・C85 PCB配線完了、製造・実機検証は未実施。採用判断は[現行決定台帳](current_design.md)を参照。
 基準は[引継ぎ書](../SFC_ROM_Dumper_Mega2560Pro_Codex_Handoff_v0.1_2026-11-15.md)第1～19章と最新のユーザー合意。出典は[sources.md](sources.md)。本書は製造承認ではない。

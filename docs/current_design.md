@@ -1,18 +1,18 @@
 # 現行設計と決定台帳
 
-> 2026-11-28 回路作成更新：採用GPIOを[FC／SFC兼用回路](../hardware/fc_sfc/README.md)へ反映。FC60・追加R/C/TP・JP2=D7、全51要素、ERC 0件・全接続検査合格。兼用BOM・配線表も同フォルダー。物理FCフットプリント・兼用PCBは未作成。以下の採用時記録およびSFC C85基準と区別する。
+2026-11-28、`study/fc-sfc-dual-dumper`の**工程2は完了**。[兼用回路・BOM・配線表](../hardware/fc_sfc/README.md)は全51要素、ERC 0件・全接続検査・ユーザー目視レビュー合格。採用仕様はC案（CPU／PPU独立バス）、CPU制御=PE、PPU制御=PG、SFC制御・予約=PH、JP2=D7、空き8GPIO。[採用割当](fc_gpio_timing_review.md)と[FC60端子表](fc_connection_table.md)に統一済み。
 
-> 2026-11-28：`study/fc-sfc-dual-dumper`ではC案（CPU／PPU独立バス）に加え、[制御の同時更新を優先するGPIO割当](fc_gpio_timing_review.md)をユーザー承認により採用しました。CPU制御=PE、PPU制御=PG、SFC制御・予約=PH、JP2=D7、空き8GPIOが兼用版の基準です。[FC60端子表](fc_connection_table.md)と検査器は更新済み。下記本文は変更前のSFC専用基準設計で、JP2=D3・各検査結果もSFC版についてのものです。兼用版の回路・PCB反映は未実施です。
+次は現物確認・FC物理フットプリント・配置の確定。寸法回答は保留中。兼用PCB、ファームウェア、PCツール、実機検証・製造承認は未完了。以下は**SFC専用C85の比較基準**であり、JP2=D3やDRC結果を兼用版の状態として扱わない。
 
 以下のSFC専用基準設計は2026-11-16の文書整理時点の記録です。配線成果の保存コミットは `cc5b919`。兼用版の追加決定は上記リンクと[成立性・進捗](fc_sfc_feasibility.md)を参照してください。
 
-## 現在の到達点
+## SFC専用C85の到達点（比較基準）
 
 **C85：100×85mm・4層、ラベル面がMega側、配線済み**を現行設計とします。回路31要素にフットプリント割当済み、固定穴4個を加えてPCBは35要素。DRC違反0・未配線0・回路図不一致0を保存済みです。詳細は[配線レビュー](routing_review.md)。
 
-最終製造決定は未実施です。製造データ未出力、実機動作未検証。SVGの目視レビュー、個体適合、製造条件を確認する段階です。「最終変更」は保存済み配線版の変更を意味し、量産・発注承認ではありません。
+最終製造決定は未実施です。製造データ未出力、実機動作未検証。SFC配線SVGの目視レビュー、個体適合、製造条件を確認する段階です。「最終変更」は保存済み配線版の変更を意味し、量産・発注承認ではありません。
 
-## 採用決定
+## SFC専用C85の採用決定（比較基準）
 
 | 項目 | 現在採用する内容 | 決定と確認の区別 |
 |---|---|---|
@@ -66,6 +66,8 @@
 
 ## 文書の優先関係
 
-採用判断は本書、機能要件は[requirements](requirements.md)、接続は[pinmap](../hardware/pinmap.csv)と回路図、部品は[BOM](../hardware/bom.csv)と[選定表](stage3_parts.md)、実配置・配線は[KiCad PCB](../hardware/schematic/sfc_dumper.kicad_pcb)を参照します。不一致を見つけた場合は製造を進めず整合させます。
+兼用版の採用判断は本書冒頭と[成立性・採用仕様](fc_sfc_feasibility.md)、接続仕様は[FC接続仕様](fc_stage1_connections.md)、実際の回路・配線表・BOMは[hardware/fc_sfc](../hardware/fc_sfc/README.md)を参照します。兼用PCBは未作成です。
+
+SFC専用C85の比較基準は[requirements](requirements.md)、[pinmap](../hardware/pinmap.csv)、[BOM](../hardware/bom.csv)、[選定表](stage3_parts.md)、[KiCad PCB](../hardware/schematic/sfc_dumper.kicad_pcb)です。兼用版の製作データと混用しないでください。不一致を見つけた場合は製造を進めず整合させます。
 
 旧版引継ぎ書と工程別の検討記録は経緯・根拠を残す資料です。そこにある「未選定」「次は」「現行」は当時の記述で、現在の未完了項目ではありません。[履歴の区分](history/README.md)を参照してください。

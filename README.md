@@ -1,8 +1,10 @@
 # SFC ROMダンパー — 現行資料の入口
 
-**兼用版の回路図を作成済み（2026-11-28）**：[閲覧用SVG](hardware/fc_sfc/preview/fc_sfc_dumper.svg)／[KiCad回路図](hardware/fc_sfc/fc_sfc_dumper.kicad_sch)／[BOM・配線表・検査記録](hardware/fc_sfc/README.md)。ERC 0件、全接続検査合格。J3の物理フットプリントと兼用PCBは未作成。
+**工程2「兼用回路図への反映」完了（2026-11-28）**：[閲覧用SVG](hardware/fc_sfc/preview/fc_sfc_dumper.svg)／[KiCad回路図](hardware/fc_sfc/fc_sfc_dumper.kicad_sch)／[BOM・配線表・検査記録](hardware/fc_sfc/README.md)。ERC 0件、全接続検査・ユーザー目視レビュー合格。次はFCスロットの現物確認・物理フットプリント・配置の確定。寸法回答保留は維持し、兼用PCBは未作成です。
 
-兼用版の採用割当：[GPIOの制御タイミング検討・採用記録](docs/fc_gpio_timing_review.md)。CPU制御3本をPE、PPU制御2本をPG、SFC制御・予約をPHへ集約し、JP2の予約先をD3→D7へ変更しました。[工程1 接続仕様](docs/fc_stage1_connections.md)／[FC60端子表](docs/fc_connection_table.md)・検査器も同じ割当です。現在は回路図確認の区切りです。
+**FC／SFC兼用版の部品表は [hardware/fc_sfc/bom.csv](hardware/fc_sfc/bom.csv) です。** `hardware/bom.csv`はSFC専用C85の比較基準です。兼用版の数量は抵抗13本、100nFコンデンサ4個、4.7µFコンデンサ2個、FCスロット1個を含みます。
+
+兼用版の採用割当：[GPIOの制御タイミング検討・採用記録](docs/fc_gpio_timing_review.md)。CPU制御3本をPE、PPU制御2本をPG、SFC制御・予約をPHへ集約し、JP2の予約先をD3→D7へ変更しました。[工程1 接続仕様](docs/fc_stage1_connections.md)／[FC60端子表](docs/fc_connection_table.md)・検査器も同じ割当です。
 
 > このブランチはC案（CPU／PPU独立バス）を採用し、兼用回路を作成済みです。[初回のGPIO成立性検討](docs/fc_c_gpio_review.md)は比較履歴です。以下は変更前のSFC専用C85基準設計であり、兼用版のPCB完成状態ではありません。
 

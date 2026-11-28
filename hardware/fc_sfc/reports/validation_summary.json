@@ -1,5 +1,5 @@
 {
-  "status": "SCHEMATIC_CHECKED_PCB_PENDING",
+  "status": "STAGE2_COMPLETE_PCB_PENDING",
   "date": "2026-11-28",
   "components": 51,
   "u1_connected": 64,
@@ -7,7 +7,13 @@
   "erc_violations": 0,
   "unit_test_methods": 8,
   "fault_cases": 7,
-  "visual_review": "Browser access host unavailable; SVG exported, screen review pending",
+  "visual_review": {
+    "status": "PASS",
+    "reviewer": "USER",
+    "date": "2026-11-28",
+    "source": "目視レビュー　問題ないです",
+    "scope": "FC/SFC schematic SVG visual review only; physical fit, PCB, manufacturing approval and hardware operation excluded"
+  },
   "fc_physical_footprint": "UNASSIGNED_PENDING_USER_MEASUREMENTS",
   "files_sha256": {
     "fc_sfc_dumper.kicad_sch": "87b8893698710f8847253aeb0cfad67c23127d67f45aa605b3e0dc9dc4cc1a49",
