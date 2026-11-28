@@ -1,6 +1,8 @@
 # SFC ROMダンパー — 現行資料の入口
 
-> 2026-11-28：このブランチでは[FC／SFC兼用化](docs/fc_sfc_feasibility.md)のC案（CPU／PPU独立バス）を採用しました。[GPIO割当検討](docs/fc_c_gpio_review.md)は完了し、回路反映は未実施です。以下は変更前のSFC専用基準設計であり、兼用版の完成状態ではありません。
+兼用版の採用割当：[GPIOの制御タイミング検討・採用記録](docs/fc_gpio_timing_review.md)。CPU制御3本をPE、PPU制御2本をPG、SFC制御・予約をPHへ集約し、JP2の予約先をD3→D7へ変更する仕様を採用済みです。[工程1 接続・起動状態・追加部品案](docs/fc_stage1_connections.md)／[FC60端子表](docs/fc_connection_table.md)・検査器も採用割当へ統一しました。次は回路図等への反映です。
+
+> 2026-11-28：このブランチでは[FC／SFC兼用化](docs/fc_sfc_feasibility.md)のC案（CPU／PPU独立バス）と上記の具体的GPIO割当を採用しました。[初回のGPIO成立性検討](docs/fc_c_gpio_review.md)は比較履歴です。回路反映は未実施です。以下は変更前のSFC専用基準設計であり、兼用版の完成状態ではありません。
 
 2026-11-16更新。現在は **C85（100×85mm・4層）の配線済み設計**です。製造承認・発注・実機動作確認はまだ行っていません。
 

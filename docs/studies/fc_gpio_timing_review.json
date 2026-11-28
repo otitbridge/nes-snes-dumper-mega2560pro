@@ -1,0 +1,2865 @@
+{
+  "status": "ADOPTED_GPIO_NOT_IMPLEMENTED",
+  "adopted_candidate": "cpu_trio_sfc_ph",
+  "adopted_on": "2026-11-28",
+  "recommended": "cpu_trio_sfc_ph",
+  "reference_file": "docs/studies/mega_gpio_reference.json",
+  "candidates": [
+    {
+      "name": "previous_global",
+      "assignments": [
+        {
+          "signal": "CPU_A0",
+          "mega_pad": "A0",
+          "avr_port": "PF0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A0"
+        },
+        {
+          "signal": "CPU_A1",
+          "mega_pad": "A1",
+          "avr_port": "PF1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A1"
+        },
+        {
+          "signal": "CPU_A2",
+          "mega_pad": "A2",
+          "avr_port": "PF2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A2"
+        },
+        {
+          "signal": "CPU_A3",
+          "mega_pad": "A3",
+          "avr_port": "PF3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A3"
+        },
+        {
+          "signal": "CPU_A4",
+          "mega_pad": "A4",
+          "avr_port": "PF4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A4"
+        },
+        {
+          "signal": "CPU_A5",
+          "mega_pad": "A5",
+          "avr_port": "PF5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A5"
+        },
+        {
+          "signal": "CPU_A6",
+          "mega_pad": "A6",
+          "avr_port": "PF6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A6"
+        },
+        {
+          "signal": "CPU_A7",
+          "mega_pad": "A7",
+          "avr_port": "PF7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A7"
+        },
+        {
+          "signal": "CPU_A8",
+          "mega_pad": "A8",
+          "avr_port": "PK0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A8"
+        },
+        {
+          "signal": "CPU_A9",
+          "mega_pad": "A9",
+          "avr_port": "PK1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A9"
+        },
+        {
+          "signal": "CPU_A10",
+          "mega_pad": "A10",
+          "avr_port": "PK2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A10"
+        },
+        {
+          "signal": "CPU_A11",
+          "mega_pad": "A11",
+          "avr_port": "PK3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A11"
+        },
+        {
+          "signal": "CPU_A12",
+          "mega_pad": "A12",
+          "avr_port": "PK4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A12"
+        },
+        {
+          "signal": "CPU_A13",
+          "mega_pad": "A13",
+          "avr_port": "PK5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A13"
+        },
+        {
+          "signal": "CPU_A14",
+          "mega_pad": "A14",
+          "avr_port": "PK6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A14"
+        },
+        {
+          "signal": "PPU_A0",
+          "mega_pad": "D49",
+          "avr_port": "PL0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A16"
+        },
+        {
+          "signal": "PPU_A1",
+          "mega_pad": "D48",
+          "avr_port": "PL1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A17"
+        },
+        {
+          "signal": "PPU_A2",
+          "mega_pad": "D47",
+          "avr_port": "PL2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A18"
+        },
+        {
+          "signal": "PPU_A3",
+          "mega_pad": "D46",
+          "avr_port": "PL3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A19"
+        },
+        {
+          "signal": "PPU_A4",
+          "mega_pad": "D45",
+          "avr_port": "PL4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A20"
+        },
+        {
+          "signal": "PPU_A5",
+          "mega_pad": "D44",
+          "avr_port": "PL5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A21"
+        },
+        {
+          "signal": "PPU_A6",
+          "mega_pad": "D43",
+          "avr_port": "PL6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A22"
+        },
+        {
+          "signal": "PPU_A7",
+          "mega_pad": "D42",
+          "avr_port": "PL7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A23"
+        },
+        {
+          "signal": "PPU_A8",
+          "mega_pad": "D53",
+          "avr_port": "PB0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A9",
+          "mega_pad": "D52",
+          "avr_port": "PB1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A10",
+          "mega_pad": "D51",
+          "avr_port": "PB2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A11",
+          "mega_pad": "D50",
+          "avr_port": "PB3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A12",
+          "mega_pad": "D10",
+          "avr_port": "PB4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13",
+          "mega_pad": "D11",
+          "avr_port": "PB5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D0",
+          "mega_pad": "D37",
+          "avr_port": "PC0",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D0"
+        },
+        {
+          "signal": "PPU_D0",
+          "mega_pad": "D22",
+          "avr_port": "PA0",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D1",
+          "mega_pad": "D36",
+          "avr_port": "PC1",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D1"
+        },
+        {
+          "signal": "PPU_D1",
+          "mega_pad": "D23",
+          "avr_port": "PA1",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D2",
+          "mega_pad": "D35",
+          "avr_port": "PC2",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D2"
+        },
+        {
+          "signal": "PPU_D2",
+          "mega_pad": "D24",
+          "avr_port": "PA2",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D3",
+          "mega_pad": "D34",
+          "avr_port": "PC3",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D3"
+        },
+        {
+          "signal": "PPU_D3",
+          "mega_pad": "D25",
+          "avr_port": "PA3",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D4",
+          "mega_pad": "D33",
+          "avr_port": "PC4",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D4"
+        },
+        {
+          "signal": "PPU_D4",
+          "mega_pad": "D26",
+          "avr_port": "PA4",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D5",
+          "mega_pad": "D32",
+          "avr_port": "PC5",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D5"
+        },
+        {
+          "signal": "PPU_D5",
+          "mega_pad": "D27",
+          "avr_port": "PA5",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D6",
+          "mega_pad": "D31",
+          "avr_port": "PC6",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D6"
+        },
+        {
+          "signal": "PPU_D6",
+          "mega_pad": "D28",
+          "avr_port": "PA6",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D7",
+          "mega_pad": "D30",
+          "avr_port": "PC7",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D7"
+        },
+        {
+          "signal": "PPU_D7",
+          "mega_pad": "D29",
+          "avr_port": "PA7",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13_N",
+          "mega_pad": "D12",
+          "avr_port": "PB6",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "M2",
+          "mega_pad": "D5",
+          "avr_port": "PE3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "ROMSEL_N",
+          "mega_pad": "D41",
+          "avr_port": "PG0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_RW",
+          "mega_pad": "D40",
+          "avr_port": "PG1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_RD_N",
+          "mega_pad": "D39",
+          "avr_port": "PG2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_WR_N",
+          "mega_pad": "D4",
+          "avr_port": "PG5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "IRQ_N",
+          "mega_pad": "D2",
+          "avr_port": "PE4",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_A10",
+          "mega_pad": "D18",
+          "avr_port": "PD3",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_CE_N",
+          "mega_pad": "D19",
+          "avr_port": "PD2",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        }
+      ],
+      "sfc": {
+        "CART_A11": "A11",
+        "CART_A10": "A10",
+        "CART_A9": "A9",
+        "CART_A8": "A8",
+        "CART_A7": "A7",
+        "CART_A6": "A6",
+        "CART_A5": "A5",
+        "CART_A4": "A4",
+        "CART_A3": "A3",
+        "CART_A2": "A2",
+        "CART_A1": "A1",
+        "CART_A0": "A0",
+        "CART_D0": "D37",
+        "CART_D1": "D36",
+        "CART_D2": "D35",
+        "CART_D3": "D34",
+        "CART_RD_N": "D9",
+        "CART_RESET_N": "D17",
+        "CART_A12": "A12",
+        "CART_A13": "A13",
+        "CART_A14": "A14",
+        "CART_A15": "A15",
+        "CART_A16": "D49",
+        "CART_A17": "D48",
+        "CART_A18": "D47",
+        "CART_A19": "D46",
+        "CART_A20": "D45",
+        "CART_A21": "D44",
+        "CART_A22": "D43",
+        "CART_A23": "D42",
+        "CART_CS_N": "D6",
+        "CART_D4": "D33",
+        "CART_D5": "D32",
+        "CART_D6": "D31",
+        "CART_D7": "D30"
+      },
+      "reservations": {
+        "JP1": "D8",
+        "JP2": "D3"
+      },
+      "status": "NOT_ADOPTED_COMPARISON",
+      "metrics": {
+        "fc_gpio": 54,
+        "sfc_shared_core_gpio": 31,
+        "fc_gpio_not_in_sfc_core": 23,
+        "occupied_gpio": 62,
+        "free_gpio": [
+          "D7",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "D20",
+          "D21",
+          "D38"
+        ],
+        "groups": {
+          "cpu_controls": [
+            "PE",
+            "PG"
+          ],
+          "ppu_controls": [
+            "PG"
+          ],
+          "inputs": [
+            "PD",
+            "PE"
+          ],
+          "m2_romsel": [
+            "PE",
+            "PG"
+          ],
+          "sfc_controls_and_reservations": [
+            "PE",
+            "PH"
+          ]
+        },
+        "m2_timer": "TIMER3A",
+        "simultaneous_m2_romsel_latch_write": false,
+        "m2_romsel_single_store_cycles": null,
+        "sfc_connection_changes": {},
+        "jp2_timer": "TIMER3C"
+      }
+    },
+    {
+      "name": "cpu_edge_pair",
+      "assignments": [
+        {
+          "signal": "CPU_A0",
+          "mega_pad": "A0",
+          "avr_port": "PF0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A0"
+        },
+        {
+          "signal": "CPU_A1",
+          "mega_pad": "A1",
+          "avr_port": "PF1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A1"
+        },
+        {
+          "signal": "CPU_A2",
+          "mega_pad": "A2",
+          "avr_port": "PF2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A2"
+        },
+        {
+          "signal": "CPU_A3",
+          "mega_pad": "A3",
+          "avr_port": "PF3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A3"
+        },
+        {
+          "signal": "CPU_A4",
+          "mega_pad": "A4",
+          "avr_port": "PF4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A4"
+        },
+        {
+          "signal": "CPU_A5",
+          "mega_pad": "A5",
+          "avr_port": "PF5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A5"
+        },
+        {
+          "signal": "CPU_A6",
+          "mega_pad": "A6",
+          "avr_port": "PF6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A6"
+        },
+        {
+          "signal": "CPU_A7",
+          "mega_pad": "A7",
+          "avr_port": "PF7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A7"
+        },
+        {
+          "signal": "CPU_A8",
+          "mega_pad": "A8",
+          "avr_port": "PK0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A8"
+        },
+        {
+          "signal": "CPU_A9",
+          "mega_pad": "A9",
+          "avr_port": "PK1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A9"
+        },
+        {
+          "signal": "CPU_A10",
+          "mega_pad": "A10",
+          "avr_port": "PK2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A10"
+        },
+        {
+          "signal": "CPU_A11",
+          "mega_pad": "A11",
+          "avr_port": "PK3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A11"
+        },
+        {
+          "signal": "CPU_A12",
+          "mega_pad": "A12",
+          "avr_port": "PK4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A12"
+        },
+        {
+          "signal": "CPU_A13",
+          "mega_pad": "A13",
+          "avr_port": "PK5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A13"
+        },
+        {
+          "signal": "CPU_A14",
+          "mega_pad": "A14",
+          "avr_port": "PK6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A14"
+        },
+        {
+          "signal": "PPU_A0",
+          "mega_pad": "D49",
+          "avr_port": "PL0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A16"
+        },
+        {
+          "signal": "PPU_A1",
+          "mega_pad": "D48",
+          "avr_port": "PL1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A17"
+        },
+        {
+          "signal": "PPU_A2",
+          "mega_pad": "D47",
+          "avr_port": "PL2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A18"
+        },
+        {
+          "signal": "PPU_A3",
+          "mega_pad": "D46",
+          "avr_port": "PL3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A19"
+        },
+        {
+          "signal": "PPU_A4",
+          "mega_pad": "D45",
+          "avr_port": "PL4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A20"
+        },
+        {
+          "signal": "PPU_A5",
+          "mega_pad": "D44",
+          "avr_port": "PL5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A21"
+        },
+        {
+          "signal": "PPU_A6",
+          "mega_pad": "D43",
+          "avr_port": "PL6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A22"
+        },
+        {
+          "signal": "PPU_A7",
+          "mega_pad": "D42",
+          "avr_port": "PL7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A23"
+        },
+        {
+          "signal": "PPU_A8",
+          "mega_pad": "D53",
+          "avr_port": "PB0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A9",
+          "mega_pad": "D52",
+          "avr_port": "PB1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A10",
+          "mega_pad": "D51",
+          "avr_port": "PB2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A11",
+          "mega_pad": "D50",
+          "avr_port": "PB3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A12",
+          "mega_pad": "D10",
+          "avr_port": "PB4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13",
+          "mega_pad": "D11",
+          "avr_port": "PB5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D0",
+          "mega_pad": "D37",
+          "avr_port": "PC0",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D0"
+        },
+        {
+          "signal": "PPU_D0",
+          "mega_pad": "D22",
+          "avr_port": "PA0",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D1",
+          "mega_pad": "D36",
+          "avr_port": "PC1",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D1"
+        },
+        {
+          "signal": "PPU_D1",
+          "mega_pad": "D23",
+          "avr_port": "PA1",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D2",
+          "mega_pad": "D35",
+          "avr_port": "PC2",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D2"
+        },
+        {
+          "signal": "PPU_D2",
+          "mega_pad": "D24",
+          "avr_port": "PA2",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D3",
+          "mega_pad": "D34",
+          "avr_port": "PC3",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D3"
+        },
+        {
+          "signal": "PPU_D3",
+          "mega_pad": "D25",
+          "avr_port": "PA3",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D4",
+          "mega_pad": "D33",
+          "avr_port": "PC4",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D4"
+        },
+        {
+          "signal": "PPU_D4",
+          "mega_pad": "D26",
+          "avr_port": "PA4",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D5",
+          "mega_pad": "D32",
+          "avr_port": "PC5",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D5"
+        },
+        {
+          "signal": "PPU_D5",
+          "mega_pad": "D27",
+          "avr_port": "PA5",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D6",
+          "mega_pad": "D31",
+          "avr_port": "PC6",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D6"
+        },
+        {
+          "signal": "PPU_D6",
+          "mega_pad": "D28",
+          "avr_port": "PA6",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D7",
+          "mega_pad": "D30",
+          "avr_port": "PC7",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D7"
+        },
+        {
+          "signal": "PPU_D7",
+          "mega_pad": "D29",
+          "avr_port": "PA7",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13_N",
+          "mega_pad": "D12",
+          "avr_port": "PB6",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "M2",
+          "mega_pad": "D5",
+          "avr_port": "PE3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "ROMSEL_N",
+          "mega_pad": "D2",
+          "avr_port": "PE4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_RW",
+          "mega_pad": "D39",
+          "avr_port": "PG2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_RD_N",
+          "mega_pad": "D41",
+          "avr_port": "PG0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_WR_N",
+          "mega_pad": "D40",
+          "avr_port": "PG1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "IRQ_N",
+          "mega_pad": "D18",
+          "avr_port": "PD3",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_A10",
+          "mega_pad": "D19",
+          "avr_port": "PD2",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_CE_N",
+          "mega_pad": "D38",
+          "avr_port": "PD7",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        }
+      ],
+      "sfc": {
+        "CART_A11": "A11",
+        "CART_A10": "A10",
+        "CART_A9": "A9",
+        "CART_A8": "A8",
+        "CART_A7": "A7",
+        "CART_A6": "A6",
+        "CART_A5": "A5",
+        "CART_A4": "A4",
+        "CART_A3": "A3",
+        "CART_A2": "A2",
+        "CART_A1": "A1",
+        "CART_A0": "A0",
+        "CART_D0": "D37",
+        "CART_D1": "D36",
+        "CART_D2": "D35",
+        "CART_D3": "D34",
+        "CART_RD_N": "D9",
+        "CART_RESET_N": "D17",
+        "CART_A12": "A12",
+        "CART_A13": "A13",
+        "CART_A14": "A14",
+        "CART_A15": "A15",
+        "CART_A16": "D49",
+        "CART_A17": "D48",
+        "CART_A18": "D47",
+        "CART_A19": "D46",
+        "CART_A20": "D45",
+        "CART_A21": "D44",
+        "CART_A22": "D43",
+        "CART_A23": "D42",
+        "CART_CS_N": "D6",
+        "CART_D4": "D33",
+        "CART_D5": "D32",
+        "CART_D6": "D31",
+        "CART_D7": "D30"
+      },
+      "reservations": {
+        "JP1": "D8",
+        "JP2": "D3"
+      },
+      "status": "NOT_ADOPTED_COMPARISON",
+      "metrics": {
+        "fc_gpio": 54,
+        "sfc_shared_core_gpio": 31,
+        "fc_gpio_not_in_sfc_core": 23,
+        "occupied_gpio": 62,
+        "free_gpio": [
+          "D4",
+          "D7",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "D20",
+          "D21"
+        ],
+        "groups": {
+          "cpu_controls": [
+            "PE",
+            "PG"
+          ],
+          "ppu_controls": [
+            "PG"
+          ],
+          "inputs": [
+            "PD"
+          ],
+          "m2_romsel": [
+            "PE"
+          ],
+          "sfc_controls_and_reservations": [
+            "PE",
+            "PH"
+          ]
+        },
+        "m2_timer": "TIMER3A",
+        "simultaneous_m2_romsel_latch_write": true,
+        "m2_romsel_single_store_cycles": 1,
+        "sfc_connection_changes": {},
+        "jp2_timer": "TIMER3C"
+      }
+    },
+    {
+      "name": "cpu_trio_jp2_pg",
+      "assignments": [
+        {
+          "signal": "CPU_A0",
+          "mega_pad": "A0",
+          "avr_port": "PF0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A0"
+        },
+        {
+          "signal": "CPU_A1",
+          "mega_pad": "A1",
+          "avr_port": "PF1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A1"
+        },
+        {
+          "signal": "CPU_A2",
+          "mega_pad": "A2",
+          "avr_port": "PF2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A2"
+        },
+        {
+          "signal": "CPU_A3",
+          "mega_pad": "A3",
+          "avr_port": "PF3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A3"
+        },
+        {
+          "signal": "CPU_A4",
+          "mega_pad": "A4",
+          "avr_port": "PF4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A4"
+        },
+        {
+          "signal": "CPU_A5",
+          "mega_pad": "A5",
+          "avr_port": "PF5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A5"
+        },
+        {
+          "signal": "CPU_A6",
+          "mega_pad": "A6",
+          "avr_port": "PF6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A6"
+        },
+        {
+          "signal": "CPU_A7",
+          "mega_pad": "A7",
+          "avr_port": "PF7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A7"
+        },
+        {
+          "signal": "CPU_A8",
+          "mega_pad": "A8",
+          "avr_port": "PK0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A8"
+        },
+        {
+          "signal": "CPU_A9",
+          "mega_pad": "A9",
+          "avr_port": "PK1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A9"
+        },
+        {
+          "signal": "CPU_A10",
+          "mega_pad": "A10",
+          "avr_port": "PK2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A10"
+        },
+        {
+          "signal": "CPU_A11",
+          "mega_pad": "A11",
+          "avr_port": "PK3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A11"
+        },
+        {
+          "signal": "CPU_A12",
+          "mega_pad": "A12",
+          "avr_port": "PK4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A12"
+        },
+        {
+          "signal": "CPU_A13",
+          "mega_pad": "A13",
+          "avr_port": "PK5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A13"
+        },
+        {
+          "signal": "CPU_A14",
+          "mega_pad": "A14",
+          "avr_port": "PK6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A14"
+        },
+        {
+          "signal": "PPU_A0",
+          "mega_pad": "D49",
+          "avr_port": "PL0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A16"
+        },
+        {
+          "signal": "PPU_A1",
+          "mega_pad": "D48",
+          "avr_port": "PL1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A17"
+        },
+        {
+          "signal": "PPU_A2",
+          "mega_pad": "D47",
+          "avr_port": "PL2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A18"
+        },
+        {
+          "signal": "PPU_A3",
+          "mega_pad": "D46",
+          "avr_port": "PL3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A19"
+        },
+        {
+          "signal": "PPU_A4",
+          "mega_pad": "D45",
+          "avr_port": "PL4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A20"
+        },
+        {
+          "signal": "PPU_A5",
+          "mega_pad": "D44",
+          "avr_port": "PL5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A21"
+        },
+        {
+          "signal": "PPU_A6",
+          "mega_pad": "D43",
+          "avr_port": "PL6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A22"
+        },
+        {
+          "signal": "PPU_A7",
+          "mega_pad": "D42",
+          "avr_port": "PL7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A23"
+        },
+        {
+          "signal": "PPU_A8",
+          "mega_pad": "D53",
+          "avr_port": "PB0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A9",
+          "mega_pad": "D52",
+          "avr_port": "PB1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A10",
+          "mega_pad": "D51",
+          "avr_port": "PB2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A11",
+          "mega_pad": "D50",
+          "avr_port": "PB3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A12",
+          "mega_pad": "D10",
+          "avr_port": "PB4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13",
+          "mega_pad": "D11",
+          "avr_port": "PB5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D0",
+          "mega_pad": "D37",
+          "avr_port": "PC0",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D0"
+        },
+        {
+          "signal": "PPU_D0",
+          "mega_pad": "D22",
+          "avr_port": "PA0",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D1",
+          "mega_pad": "D36",
+          "avr_port": "PC1",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D1"
+        },
+        {
+          "signal": "PPU_D1",
+          "mega_pad": "D23",
+          "avr_port": "PA1",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D2",
+          "mega_pad": "D35",
+          "avr_port": "PC2",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D2"
+        },
+        {
+          "signal": "PPU_D2",
+          "mega_pad": "D24",
+          "avr_port": "PA2",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D3",
+          "mega_pad": "D34",
+          "avr_port": "PC3",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D3"
+        },
+        {
+          "signal": "PPU_D3",
+          "mega_pad": "D25",
+          "avr_port": "PA3",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D4",
+          "mega_pad": "D33",
+          "avr_port": "PC4",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D4"
+        },
+        {
+          "signal": "PPU_D4",
+          "mega_pad": "D26",
+          "avr_port": "PA4",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D5",
+          "mega_pad": "D32",
+          "avr_port": "PC5",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D5"
+        },
+        {
+          "signal": "PPU_D5",
+          "mega_pad": "D27",
+          "avr_port": "PA5",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D6",
+          "mega_pad": "D31",
+          "avr_port": "PC6",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D6"
+        },
+        {
+          "signal": "PPU_D6",
+          "mega_pad": "D28",
+          "avr_port": "PA6",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D7",
+          "mega_pad": "D30",
+          "avr_port": "PC7",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D7"
+        },
+        {
+          "signal": "PPU_D7",
+          "mega_pad": "D29",
+          "avr_port": "PA7",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13_N",
+          "mega_pad": "D12",
+          "avr_port": "PB6",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "M2",
+          "mega_pad": "D5",
+          "avr_port": "PE3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "ROMSEL_N",
+          "mega_pad": "D2",
+          "avr_port": "PE4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_RW",
+          "mega_pad": "D3",
+          "avr_port": "PE5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_RD_N",
+          "mega_pad": "D41",
+          "avr_port": "PG0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_WR_N",
+          "mega_pad": "D40",
+          "avr_port": "PG1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "IRQ_N",
+          "mega_pad": "D18",
+          "avr_port": "PD3",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_A10",
+          "mega_pad": "D19",
+          "avr_port": "PD2",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_CE_N",
+          "mega_pad": "D38",
+          "avr_port": "PD7",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        }
+      ],
+      "sfc": {
+        "CART_A11": "A11",
+        "CART_A10": "A10",
+        "CART_A9": "A9",
+        "CART_A8": "A8",
+        "CART_A7": "A7",
+        "CART_A6": "A6",
+        "CART_A5": "A5",
+        "CART_A4": "A4",
+        "CART_A3": "A3",
+        "CART_A2": "A2",
+        "CART_A1": "A1",
+        "CART_A0": "A0",
+        "CART_D0": "D37",
+        "CART_D1": "D36",
+        "CART_D2": "D35",
+        "CART_D3": "D34",
+        "CART_RD_N": "D9",
+        "CART_RESET_N": "D17",
+        "CART_A12": "A12",
+        "CART_A13": "A13",
+        "CART_A14": "A14",
+        "CART_A15": "A15",
+        "CART_A16": "D49",
+        "CART_A17": "D48",
+        "CART_A18": "D47",
+        "CART_A19": "D46",
+        "CART_A20": "D45",
+        "CART_A21": "D44",
+        "CART_A22": "D43",
+        "CART_A23": "D42",
+        "CART_CS_N": "D6",
+        "CART_D4": "D33",
+        "CART_D5": "D32",
+        "CART_D6": "D31",
+        "CART_D7": "D30"
+      },
+      "reservations": {
+        "JP1": "D8",
+        "JP2": "D39"
+      },
+      "status": "NOT_ADOPTED_COMPARISON",
+      "metrics": {
+        "fc_gpio": 54,
+        "sfc_shared_core_gpio": 31,
+        "fc_gpio_not_in_sfc_core": 23,
+        "occupied_gpio": 62,
+        "free_gpio": [
+          "D4",
+          "D7",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "D20",
+          "D21"
+        ],
+        "groups": {
+          "cpu_controls": [
+            "PE"
+          ],
+          "ppu_controls": [
+            "PG"
+          ],
+          "inputs": [
+            "PD"
+          ],
+          "m2_romsel": [
+            "PE"
+          ],
+          "sfc_controls_and_reservations": [
+            "PG",
+            "PH"
+          ]
+        },
+        "m2_timer": "TIMER3A",
+        "simultaneous_m2_romsel_latch_write": true,
+        "m2_romsel_single_store_cycles": 1,
+        "sfc_connection_changes": {
+          "JP2": {
+            "before": "D3",
+            "after": "D39"
+          }
+        },
+        "jp2_timer": "NOT_ON_TIMER"
+      }
+    },
+    {
+      "name": "cpu_trio_sfc_ph",
+      "assignments": [
+        {
+          "signal": "CPU_A0",
+          "mega_pad": "A0",
+          "avr_port": "PF0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A0"
+        },
+        {
+          "signal": "CPU_A1",
+          "mega_pad": "A1",
+          "avr_port": "PF1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A1"
+        },
+        {
+          "signal": "CPU_A2",
+          "mega_pad": "A2",
+          "avr_port": "PF2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A2"
+        },
+        {
+          "signal": "CPU_A3",
+          "mega_pad": "A3",
+          "avr_port": "PF3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A3"
+        },
+        {
+          "signal": "CPU_A4",
+          "mega_pad": "A4",
+          "avr_port": "PF4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A4"
+        },
+        {
+          "signal": "CPU_A5",
+          "mega_pad": "A5",
+          "avr_port": "PF5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A5"
+        },
+        {
+          "signal": "CPU_A6",
+          "mega_pad": "A6",
+          "avr_port": "PF6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A6"
+        },
+        {
+          "signal": "CPU_A7",
+          "mega_pad": "A7",
+          "avr_port": "PF7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A7"
+        },
+        {
+          "signal": "CPU_A8",
+          "mega_pad": "A8",
+          "avr_port": "PK0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A8"
+        },
+        {
+          "signal": "CPU_A9",
+          "mega_pad": "A9",
+          "avr_port": "PK1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A9"
+        },
+        {
+          "signal": "CPU_A10",
+          "mega_pad": "A10",
+          "avr_port": "PK2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A10"
+        },
+        {
+          "signal": "CPU_A11",
+          "mega_pad": "A11",
+          "avr_port": "PK3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A11"
+        },
+        {
+          "signal": "CPU_A12",
+          "mega_pad": "A12",
+          "avr_port": "PK4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A12"
+        },
+        {
+          "signal": "CPU_A13",
+          "mega_pad": "A13",
+          "avr_port": "PK5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A13"
+        },
+        {
+          "signal": "CPU_A14",
+          "mega_pad": "A14",
+          "avr_port": "PK6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A14"
+        },
+        {
+          "signal": "PPU_A0",
+          "mega_pad": "D49",
+          "avr_port": "PL0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A16"
+        },
+        {
+          "signal": "PPU_A1",
+          "mega_pad": "D48",
+          "avr_port": "PL1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A17"
+        },
+        {
+          "signal": "PPU_A2",
+          "mega_pad": "D47",
+          "avr_port": "PL2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A18"
+        },
+        {
+          "signal": "PPU_A3",
+          "mega_pad": "D46",
+          "avr_port": "PL3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A19"
+        },
+        {
+          "signal": "PPU_A4",
+          "mega_pad": "D45",
+          "avr_port": "PL4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A20"
+        },
+        {
+          "signal": "PPU_A5",
+          "mega_pad": "D44",
+          "avr_port": "PL5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A21"
+        },
+        {
+          "signal": "PPU_A6",
+          "mega_pad": "D43",
+          "avr_port": "PL6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A22"
+        },
+        {
+          "signal": "PPU_A7",
+          "mega_pad": "D42",
+          "avr_port": "PL7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A23"
+        },
+        {
+          "signal": "PPU_A8",
+          "mega_pad": "D53",
+          "avr_port": "PB0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A9",
+          "mega_pad": "D52",
+          "avr_port": "PB1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A10",
+          "mega_pad": "D51",
+          "avr_port": "PB2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A11",
+          "mega_pad": "D50",
+          "avr_port": "PB3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A12",
+          "mega_pad": "D10",
+          "avr_port": "PB4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13",
+          "mega_pad": "D11",
+          "avr_port": "PB5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D0",
+          "mega_pad": "D37",
+          "avr_port": "PC0",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D0"
+        },
+        {
+          "signal": "PPU_D0",
+          "mega_pad": "D22",
+          "avr_port": "PA0",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D1",
+          "mega_pad": "D36",
+          "avr_port": "PC1",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D1"
+        },
+        {
+          "signal": "PPU_D1",
+          "mega_pad": "D23",
+          "avr_port": "PA1",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D2",
+          "mega_pad": "D35",
+          "avr_port": "PC2",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D2"
+        },
+        {
+          "signal": "PPU_D2",
+          "mega_pad": "D24",
+          "avr_port": "PA2",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D3",
+          "mega_pad": "D34",
+          "avr_port": "PC3",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D3"
+        },
+        {
+          "signal": "PPU_D3",
+          "mega_pad": "D25",
+          "avr_port": "PA3",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D4",
+          "mega_pad": "D33",
+          "avr_port": "PC4",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D4"
+        },
+        {
+          "signal": "PPU_D4",
+          "mega_pad": "D26",
+          "avr_port": "PA4",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D5",
+          "mega_pad": "D32",
+          "avr_port": "PC5",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D5"
+        },
+        {
+          "signal": "PPU_D5",
+          "mega_pad": "D27",
+          "avr_port": "PA5",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D6",
+          "mega_pad": "D31",
+          "avr_port": "PC6",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D6"
+        },
+        {
+          "signal": "PPU_D6",
+          "mega_pad": "D28",
+          "avr_port": "PA6",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D7",
+          "mega_pad": "D30",
+          "avr_port": "PC7",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D7"
+        },
+        {
+          "signal": "PPU_D7",
+          "mega_pad": "D29",
+          "avr_port": "PA7",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13_N",
+          "mega_pad": "D12",
+          "avr_port": "PB6",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "M2",
+          "mega_pad": "D5",
+          "avr_port": "PE3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "ROMSEL_N",
+          "mega_pad": "D2",
+          "avr_port": "PE4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_RW",
+          "mega_pad": "D3",
+          "avr_port": "PE5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_RD_N",
+          "mega_pad": "D41",
+          "avr_port": "PG0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_WR_N",
+          "mega_pad": "D40",
+          "avr_port": "PG1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "IRQ_N",
+          "mega_pad": "D18",
+          "avr_port": "PD3",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_A10",
+          "mega_pad": "D19",
+          "avr_port": "PD2",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_CE_N",
+          "mega_pad": "D38",
+          "avr_port": "PD7",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        }
+      ],
+      "sfc": {
+        "CART_A11": "A11",
+        "CART_A10": "A10",
+        "CART_A9": "A9",
+        "CART_A8": "A8",
+        "CART_A7": "A7",
+        "CART_A6": "A6",
+        "CART_A5": "A5",
+        "CART_A4": "A4",
+        "CART_A3": "A3",
+        "CART_A2": "A2",
+        "CART_A1": "A1",
+        "CART_A0": "A0",
+        "CART_D0": "D37",
+        "CART_D1": "D36",
+        "CART_D2": "D35",
+        "CART_D3": "D34",
+        "CART_RD_N": "D9",
+        "CART_RESET_N": "D17",
+        "CART_A12": "A12",
+        "CART_A13": "A13",
+        "CART_A14": "A14",
+        "CART_A15": "A15",
+        "CART_A16": "D49",
+        "CART_A17": "D48",
+        "CART_A18": "D47",
+        "CART_A19": "D46",
+        "CART_A20": "D45",
+        "CART_A21": "D44",
+        "CART_A22": "D43",
+        "CART_A23": "D42",
+        "CART_CS_N": "D6",
+        "CART_D4": "D33",
+        "CART_D5": "D32",
+        "CART_D6": "D31",
+        "CART_D7": "D30"
+      },
+      "reservations": {
+        "JP1": "D8",
+        "JP2": "D7"
+      },
+      "status": "ADOPTED_NOT_IMPLEMENTED",
+      "metrics": {
+        "fc_gpio": 54,
+        "sfc_shared_core_gpio": 31,
+        "fc_gpio_not_in_sfc_core": 23,
+        "occupied_gpio": 62,
+        "free_gpio": [
+          "D4",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "D20",
+          "D21",
+          "D39"
+        ],
+        "groups": {
+          "cpu_controls": [
+            "PE"
+          ],
+          "ppu_controls": [
+            "PG"
+          ],
+          "inputs": [
+            "PD"
+          ],
+          "m2_romsel": [
+            "PE"
+          ],
+          "sfc_controls_and_reservations": [
+            "PH"
+          ]
+        },
+        "m2_timer": "TIMER3A",
+        "simultaneous_m2_romsel_latch_write": true,
+        "m2_romsel_single_store_cycles": 1,
+        "sfc_connection_changes": {
+          "JP2": {
+            "before": "D3",
+            "after": "D7"
+          }
+        },
+        "jp2_timer": "TIMER4B"
+      }
+    },
+    {
+      "name": "all_five_ph",
+      "assignments": [
+        {
+          "signal": "CPU_A0",
+          "mega_pad": "A0",
+          "avr_port": "PF0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A0"
+        },
+        {
+          "signal": "CPU_A1",
+          "mega_pad": "A1",
+          "avr_port": "PF1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A1"
+        },
+        {
+          "signal": "CPU_A2",
+          "mega_pad": "A2",
+          "avr_port": "PF2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A2"
+        },
+        {
+          "signal": "CPU_A3",
+          "mega_pad": "A3",
+          "avr_port": "PF3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A3"
+        },
+        {
+          "signal": "CPU_A4",
+          "mega_pad": "A4",
+          "avr_port": "PF4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A4"
+        },
+        {
+          "signal": "CPU_A5",
+          "mega_pad": "A5",
+          "avr_port": "PF5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A5"
+        },
+        {
+          "signal": "CPU_A6",
+          "mega_pad": "A6",
+          "avr_port": "PF6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A6"
+        },
+        {
+          "signal": "CPU_A7",
+          "mega_pad": "A7",
+          "avr_port": "PF7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A7"
+        },
+        {
+          "signal": "CPU_A8",
+          "mega_pad": "A8",
+          "avr_port": "PK0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A8"
+        },
+        {
+          "signal": "CPU_A9",
+          "mega_pad": "A9",
+          "avr_port": "PK1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A9"
+        },
+        {
+          "signal": "CPU_A10",
+          "mega_pad": "A10",
+          "avr_port": "PK2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A10"
+        },
+        {
+          "signal": "CPU_A11",
+          "mega_pad": "A11",
+          "avr_port": "PK3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A11"
+        },
+        {
+          "signal": "CPU_A12",
+          "mega_pad": "A12",
+          "avr_port": "PK4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A12"
+        },
+        {
+          "signal": "CPU_A13",
+          "mega_pad": "A13",
+          "avr_port": "PK5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A13"
+        },
+        {
+          "signal": "CPU_A14",
+          "mega_pad": "A14",
+          "avr_port": "PK6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A14"
+        },
+        {
+          "signal": "PPU_A0",
+          "mega_pad": "D49",
+          "avr_port": "PL0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A16"
+        },
+        {
+          "signal": "PPU_A1",
+          "mega_pad": "D48",
+          "avr_port": "PL1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A17"
+        },
+        {
+          "signal": "PPU_A2",
+          "mega_pad": "D47",
+          "avr_port": "PL2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A18"
+        },
+        {
+          "signal": "PPU_A3",
+          "mega_pad": "D46",
+          "avr_port": "PL3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A19"
+        },
+        {
+          "signal": "PPU_A4",
+          "mega_pad": "D45",
+          "avr_port": "PL4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A20"
+        },
+        {
+          "signal": "PPU_A5",
+          "mega_pad": "D44",
+          "avr_port": "PL5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A21"
+        },
+        {
+          "signal": "PPU_A6",
+          "mega_pad": "D43",
+          "avr_port": "PL6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A22"
+        },
+        {
+          "signal": "PPU_A7",
+          "mega_pad": "D42",
+          "avr_port": "PL7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A23"
+        },
+        {
+          "signal": "PPU_A8",
+          "mega_pad": "D53",
+          "avr_port": "PB0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A9",
+          "mega_pad": "D52",
+          "avr_port": "PB1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A10",
+          "mega_pad": "D51",
+          "avr_port": "PB2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A11",
+          "mega_pad": "D50",
+          "avr_port": "PB3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A12",
+          "mega_pad": "D10",
+          "avr_port": "PB4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13",
+          "mega_pad": "D11",
+          "avr_port": "PB5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D0",
+          "mega_pad": "D37",
+          "avr_port": "PC0",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D0"
+        },
+        {
+          "signal": "PPU_D0",
+          "mega_pad": "D22",
+          "avr_port": "PA0",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D1",
+          "mega_pad": "D36",
+          "avr_port": "PC1",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D1"
+        },
+        {
+          "signal": "PPU_D1",
+          "mega_pad": "D23",
+          "avr_port": "PA1",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D2",
+          "mega_pad": "D35",
+          "avr_port": "PC2",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D2"
+        },
+        {
+          "signal": "PPU_D2",
+          "mega_pad": "D24",
+          "avr_port": "PA2",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D3",
+          "mega_pad": "D34",
+          "avr_port": "PC3",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D3"
+        },
+        {
+          "signal": "PPU_D3",
+          "mega_pad": "D25",
+          "avr_port": "PA3",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D4",
+          "mega_pad": "D33",
+          "avr_port": "PC4",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D4"
+        },
+        {
+          "signal": "PPU_D4",
+          "mega_pad": "D26",
+          "avr_port": "PA4",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D5",
+          "mega_pad": "D32",
+          "avr_port": "PC5",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D5"
+        },
+        {
+          "signal": "PPU_D5",
+          "mega_pad": "D27",
+          "avr_port": "PA5",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D6",
+          "mega_pad": "D31",
+          "avr_port": "PC6",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D6"
+        },
+        {
+          "signal": "PPU_D6",
+          "mega_pad": "D28",
+          "avr_port": "PA6",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D7",
+          "mega_pad": "D30",
+          "avr_port": "PC7",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D7"
+        },
+        {
+          "signal": "PPU_D7",
+          "mega_pad": "D29",
+          "avr_port": "PA7",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13_N",
+          "mega_pad": "D12",
+          "avr_port": "PB6",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "M2",
+          "mega_pad": "D6",
+          "avr_port": "PH3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "ROMSEL_N",
+          "mega_pad": "D7",
+          "avr_port": "PH4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_RW",
+          "mega_pad": "D8",
+          "avr_port": "PH5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_RD_N",
+          "mega_pad": "D9",
+          "avr_port": "PH6",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_WR_N",
+          "mega_pad": "D17",
+          "avr_port": "PH0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "IRQ_N",
+          "mega_pad": "D2",
+          "avr_port": "PE4",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_A10",
+          "mega_pad": "D18",
+          "avr_port": "PD3",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_CE_N",
+          "mega_pad": "D19",
+          "avr_port": "PD2",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        }
+      ],
+      "sfc": {
+        "CART_A11": "A11",
+        "CART_A10": "A10",
+        "CART_A9": "A9",
+        "CART_A8": "A8",
+        "CART_A7": "A7",
+        "CART_A6": "A6",
+        "CART_A5": "A5",
+        "CART_A4": "A4",
+        "CART_A3": "A3",
+        "CART_A2": "A2",
+        "CART_A1": "A1",
+        "CART_A0": "A0",
+        "CART_D0": "D37",
+        "CART_D1": "D36",
+        "CART_D2": "D35",
+        "CART_D3": "D34",
+        "CART_RD_N": "D40",
+        "CART_RESET_N": "D39",
+        "CART_A12": "A12",
+        "CART_A13": "A13",
+        "CART_A14": "A14",
+        "CART_A15": "A15",
+        "CART_A16": "D49",
+        "CART_A17": "D48",
+        "CART_A18": "D47",
+        "CART_A19": "D46",
+        "CART_A20": "D45",
+        "CART_A21": "D44",
+        "CART_A22": "D43",
+        "CART_A23": "D42",
+        "CART_CS_N": "D41",
+        "CART_D4": "D33",
+        "CART_D5": "D32",
+        "CART_D6": "D31",
+        "CART_D7": "D30"
+      },
+      "reservations": {
+        "JP1": "D4",
+        "JP2": "D3"
+      },
+      "status": "NOT_ADOPTED_COMPARISON",
+      "metrics": {
+        "fc_gpio": 54,
+        "sfc_shared_core_gpio": 31,
+        "fc_gpio_not_in_sfc_core": 23,
+        "occupied_gpio": 62,
+        "free_gpio": [
+          "D5",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "D20",
+          "D21",
+          "D38"
+        ],
+        "groups": {
+          "cpu_controls": [
+            "PH"
+          ],
+          "ppu_controls": [
+            "PH"
+          ],
+          "inputs": [
+            "PD",
+            "PE"
+          ],
+          "m2_romsel": [
+            "PH"
+          ],
+          "sfc_controls_and_reservations": [
+            "PE",
+            "PG"
+          ]
+        },
+        "m2_timer": "TIMER4A",
+        "simultaneous_m2_romsel_latch_write": true,
+        "m2_romsel_single_store_cycles": 2,
+        "sfc_connection_changes": {
+          "CART_RD_N": {
+            "before": "D9",
+            "after": "D40"
+          },
+          "CART_RESET_N": {
+            "before": "D17",
+            "after": "D39"
+          },
+          "CART_CS_N": {
+            "before": "D6",
+            "after": "D41"
+          },
+          "JP1": {
+            "before": "D8",
+            "after": "D4"
+          }
+        },
+        "jp2_timer": "TIMER3C"
+      }
+    },
+    {
+      "name": "timer0_m2",
+      "assignments": [
+        {
+          "signal": "CPU_A0",
+          "mega_pad": "A0",
+          "avr_port": "PF0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A0"
+        },
+        {
+          "signal": "CPU_A1",
+          "mega_pad": "A1",
+          "avr_port": "PF1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A1"
+        },
+        {
+          "signal": "CPU_A2",
+          "mega_pad": "A2",
+          "avr_port": "PF2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A2"
+        },
+        {
+          "signal": "CPU_A3",
+          "mega_pad": "A3",
+          "avr_port": "PF3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A3"
+        },
+        {
+          "signal": "CPU_A4",
+          "mega_pad": "A4",
+          "avr_port": "PF4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A4"
+        },
+        {
+          "signal": "CPU_A5",
+          "mega_pad": "A5",
+          "avr_port": "PF5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A5"
+        },
+        {
+          "signal": "CPU_A6",
+          "mega_pad": "A6",
+          "avr_port": "PF6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A6"
+        },
+        {
+          "signal": "CPU_A7",
+          "mega_pad": "A7",
+          "avr_port": "PF7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A7"
+        },
+        {
+          "signal": "CPU_A8",
+          "mega_pad": "A8",
+          "avr_port": "PK0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A8"
+        },
+        {
+          "signal": "CPU_A9",
+          "mega_pad": "A9",
+          "avr_port": "PK1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A9"
+        },
+        {
+          "signal": "CPU_A10",
+          "mega_pad": "A10",
+          "avr_port": "PK2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A10"
+        },
+        {
+          "signal": "CPU_A11",
+          "mega_pad": "A11",
+          "avr_port": "PK3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A11"
+        },
+        {
+          "signal": "CPU_A12",
+          "mega_pad": "A12",
+          "avr_port": "PK4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A12"
+        },
+        {
+          "signal": "CPU_A13",
+          "mega_pad": "A13",
+          "avr_port": "PK5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A13"
+        },
+        {
+          "signal": "CPU_A14",
+          "mega_pad": "A14",
+          "avr_port": "PK6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A14"
+        },
+        {
+          "signal": "PPU_A0",
+          "mega_pad": "D49",
+          "avr_port": "PL0",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A16"
+        },
+        {
+          "signal": "PPU_A1",
+          "mega_pad": "D48",
+          "avr_port": "PL1",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A17"
+        },
+        {
+          "signal": "PPU_A2",
+          "mega_pad": "D47",
+          "avr_port": "PL2",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A18"
+        },
+        {
+          "signal": "PPU_A3",
+          "mega_pad": "D46",
+          "avr_port": "PL3",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A19"
+        },
+        {
+          "signal": "PPU_A4",
+          "mega_pad": "D45",
+          "avr_port": "PL4",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A20"
+        },
+        {
+          "signal": "PPU_A5",
+          "mega_pad": "D44",
+          "avr_port": "PL5",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A21"
+        },
+        {
+          "signal": "PPU_A6",
+          "mega_pad": "D43",
+          "avr_port": "PL6",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A22"
+        },
+        {
+          "signal": "PPU_A7",
+          "mega_pad": "D42",
+          "avr_port": "PL7",
+          "fc_direction": "output",
+          "sfc_core_signal": "CART_A23"
+        },
+        {
+          "signal": "PPU_A8",
+          "mega_pad": "D53",
+          "avr_port": "PB0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A9",
+          "mega_pad": "D52",
+          "avr_port": "PB1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A10",
+          "mega_pad": "D51",
+          "avr_port": "PB2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A11",
+          "mega_pad": "D50",
+          "avr_port": "PB3",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A12",
+          "mega_pad": "D10",
+          "avr_port": "PB4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13",
+          "mega_pad": "D11",
+          "avr_port": "PB5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D0",
+          "mega_pad": "D37",
+          "avr_port": "PC0",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D0"
+        },
+        {
+          "signal": "PPU_D0",
+          "mega_pad": "D22",
+          "avr_port": "PA0",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D1",
+          "mega_pad": "D36",
+          "avr_port": "PC1",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D1"
+        },
+        {
+          "signal": "PPU_D1",
+          "mega_pad": "D23",
+          "avr_port": "PA1",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D2",
+          "mega_pad": "D35",
+          "avr_port": "PC2",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D2"
+        },
+        {
+          "signal": "PPU_D2",
+          "mega_pad": "D24",
+          "avr_port": "PA2",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D3",
+          "mega_pad": "D34",
+          "avr_port": "PC3",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D3"
+        },
+        {
+          "signal": "PPU_D3",
+          "mega_pad": "D25",
+          "avr_port": "PA3",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D4",
+          "mega_pad": "D33",
+          "avr_port": "PC4",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D4"
+        },
+        {
+          "signal": "PPU_D4",
+          "mega_pad": "D26",
+          "avr_port": "PA4",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D5",
+          "mega_pad": "D32",
+          "avr_port": "PC5",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D5"
+        },
+        {
+          "signal": "PPU_D5",
+          "mega_pad": "D27",
+          "avr_port": "PA5",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D6",
+          "mega_pad": "D31",
+          "avr_port": "PC6",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D6"
+        },
+        {
+          "signal": "PPU_D6",
+          "mega_pad": "D28",
+          "avr_port": "PA6",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_D7",
+          "mega_pad": "D30",
+          "avr_port": "PC7",
+          "fc_direction": "input; future approved mapper writes only",
+          "sfc_core_signal": "CART_D7"
+        },
+        {
+          "signal": "PPU_D7",
+          "mega_pad": "D29",
+          "avr_port": "PA7",
+          "fc_direction": "input; future writes not approved",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_A13_N",
+          "mega_pad": "D12",
+          "avr_port": "PB6",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "M2",
+          "mega_pad": "D4",
+          "avr_port": "PG5",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "ROMSEL_N",
+          "mega_pad": "D41",
+          "avr_port": "PG0",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CPU_RW",
+          "mega_pad": "D40",
+          "avr_port": "PG1",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_RD_N",
+          "mega_pad": "D39",
+          "avr_port": "PG2",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "PPU_WR_N",
+          "mega_pad": "D7",
+          "avr_port": "PH4",
+          "fc_direction": "output",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "IRQ_N",
+          "mega_pad": "D2",
+          "avr_port": "PE4",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_A10",
+          "mega_pad": "D18",
+          "avr_port": "PD3",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        },
+        {
+          "signal": "CIRAM_CE_N",
+          "mega_pad": "D19",
+          "avr_port": "PD2",
+          "fc_direction": "input",
+          "sfc_core_signal": null
+        }
+      ],
+      "sfc": {
+        "CART_A11": "A11",
+        "CART_A10": "A10",
+        "CART_A9": "A9",
+        "CART_A8": "A8",
+        "CART_A7": "A7",
+        "CART_A6": "A6",
+        "CART_A5": "A5",
+        "CART_A4": "A4",
+        "CART_A3": "A3",
+        "CART_A2": "A2",
+        "CART_A1": "A1",
+        "CART_A0": "A0",
+        "CART_D0": "D37",
+        "CART_D1": "D36",
+        "CART_D2": "D35",
+        "CART_D3": "D34",
+        "CART_RD_N": "D9",
+        "CART_RESET_N": "D17",
+        "CART_A12": "A12",
+        "CART_A13": "A13",
+        "CART_A14": "A14",
+        "CART_A15": "A15",
+        "CART_A16": "D49",
+        "CART_A17": "D48",
+        "CART_A18": "D47",
+        "CART_A19": "D46",
+        "CART_A20": "D45",
+        "CART_A21": "D44",
+        "CART_A22": "D43",
+        "CART_A23": "D42",
+        "CART_CS_N": "D6",
+        "CART_D4": "D33",
+        "CART_D5": "D32",
+        "CART_D6": "D31",
+        "CART_D7": "D30"
+      },
+      "reservations": {
+        "JP1": "D8",
+        "JP2": "D3"
+      },
+      "status": "NOT_ADOPTED_COMPARISON",
+      "metrics": {
+        "fc_gpio": 54,
+        "sfc_shared_core_gpio": 31,
+        "fc_gpio_not_in_sfc_core": 23,
+        "occupied_gpio": 62,
+        "free_gpio": [
+          "D5",
+          "D13",
+          "D14",
+          "D15",
+          "D16",
+          "D20",
+          "D21",
+          "D38"
+        ],
+        "groups": {
+          "cpu_controls": [
+            "PG"
+          ],
+          "ppu_controls": [
+            "PG",
+            "PH"
+          ],
+          "inputs": [
+            "PD",
+            "PE"
+          ],
+          "m2_romsel": [
+            "PG"
+          ],
+          "sfc_controls_and_reservations": [
+            "PE",
+            "PH"
+          ]
+        },
+        "m2_timer": "TIMER0B",
+        "simultaneous_m2_romsel_latch_write": true,
+        "m2_romsel_single_store_cycles": 1,
+        "sfc_connection_changes": {},
+        "jp2_timer": "TIMER3C"
+      }
+    }
+  ],
+  "transition_example": {
+    "split_port_m2_first": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "same_port_latch": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "tuple_order": [
+      "M2",
+      "ROMSEL_N"
+    ],
+    "physical_skew_modelled": false
+  },
+  "checks": {
+    "official_gpio_table": 70,
+    "variants": 6,
+    "cpu_address_cases": 32768,
+    "ppu_address_cases": 16384,
+    "cpu_control_cases": 2048
+  },
+  "scope": "GPIO resource and latch-state model only; no routing, compiled firmware, or electrical validation"
+}

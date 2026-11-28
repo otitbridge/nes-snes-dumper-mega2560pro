@@ -1,5 +1,7 @@
 # 回路図・PCBの入口
 
+> FC／SFC兼用版の[GPIO割当は採用済み](../../docs/fc_gpio_timing_review.md)、[60端子表](../../docs/fc_connection_table.md)も更新済みです。下記ファイルはSFC専用C85のままで、FC追加・JP2のD3→D7変更は未反映です。
+
 [現行仕様と決定状態](../../docs/current_design.md)を先に参照してください。C85（100×85mm・4層）は配線済み、製造前レビュー待ちです。
 
 | ファイル | 用途 |

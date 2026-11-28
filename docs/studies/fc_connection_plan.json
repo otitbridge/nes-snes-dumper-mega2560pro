@@ -1,0 +1,725 @@
+{
+  "status": "ADOPTED_GPIO_CONNECTION_PLAN_NOT_IMPLEMENTED",
+  "adopted_candidate": "cpu_trio_sfc_ph",
+  "adopted_on": "2026-11-28",
+  "pin31_policy": "5V like OSCR; not cartridge detection",
+  "reference_commit": "060d8ae0bf4be40bfc6a368bf6fbf7b594b3884d",
+  "sfc_reservations": {
+    "JP1": {
+      "mega_pad": "D8",
+      "signal": "CART_WR_N",
+      "open": true
+    },
+    "JP2": {
+      "mega_pad": "D7",
+      "signal": "REFRESH",
+      "open": true
+    }
+  },
+  "gpio_summary": {
+    "fc_gpio": 54,
+    "sfc_shared_core_gpio": 31,
+    "fc_gpio_not_in_sfc_core": 23,
+    "occupied_gpio": 62,
+    "free_gpio": [
+      "D4",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D20",
+      "D21",
+      "D39"
+    ],
+    "groups": {
+      "cpu_controls": [
+        "PE"
+      ],
+      "ppu_controls": [
+        "PG"
+      ],
+      "inputs": [
+        "PD"
+      ],
+      "m2_romsel": [
+        "PE"
+      ],
+      "sfc_controls_and_reservations": [
+        "PH"
+      ]
+    },
+    "m2_timer": "TIMER3A",
+    "simultaneous_m2_romsel_latch_write": true,
+    "m2_romsel_single_store_cycles": 1,
+    "sfc_connection_changes": {
+      "JP2": {
+        "before": "D3",
+        "after": "D7"
+      }
+    },
+    "jp2_timer": "TIMER4B"
+  },
+  "bias_status": "STAGE1_COMPONENT_PROPOSAL",
+  "rows": [
+    {
+      "fc_pin": 1,
+      "signal": "GND",
+      "connection": "power",
+      "mega_pad": "",
+      "avr_port": "",
+      "sfc_signal": "",
+      "nrom_direction": "N/A",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 2,
+      "signal": "CPU_A11",
+      "connection": "gpio",
+      "mega_pad": "A11",
+      "avr_port": "PK3",
+      "sfc_signal": "CART_A11",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 3,
+      "signal": "CPU_A10",
+      "connection": "gpio",
+      "mega_pad": "A10",
+      "avr_port": "PK2",
+      "sfc_signal": "CART_A10",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 4,
+      "signal": "CPU_A9",
+      "connection": "gpio",
+      "mega_pad": "A9",
+      "avr_port": "PK1",
+      "sfc_signal": "CART_A9",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 5,
+      "signal": "CPU_A8",
+      "connection": "gpio",
+      "mega_pad": "A8",
+      "avr_port": "PK0",
+      "sfc_signal": "CART_A8",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 6,
+      "signal": "CPU_A7",
+      "connection": "gpio",
+      "mega_pad": "A7",
+      "avr_port": "PF7",
+      "sfc_signal": "CART_A7",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 7,
+      "signal": "CPU_A6",
+      "connection": "gpio",
+      "mega_pad": "A6",
+      "avr_port": "PF6",
+      "sfc_signal": "CART_A6",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 8,
+      "signal": "CPU_A5",
+      "connection": "gpio",
+      "mega_pad": "A5",
+      "avr_port": "PF5",
+      "sfc_signal": "CART_A5",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 9,
+      "signal": "CPU_A4",
+      "connection": "gpio",
+      "mega_pad": "A4",
+      "avr_port": "PF4",
+      "sfc_signal": "CART_A4",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 10,
+      "signal": "CPU_A3",
+      "connection": "gpio",
+      "mega_pad": "A3",
+      "avr_port": "PF3",
+      "sfc_signal": "CART_A3",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 11,
+      "signal": "CPU_A2",
+      "connection": "gpio",
+      "mega_pad": "A2",
+      "avr_port": "PF2",
+      "sfc_signal": "CART_A2",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 12,
+      "signal": "CPU_A1",
+      "connection": "gpio",
+      "mega_pad": "A1",
+      "avr_port": "PF1",
+      "sfc_signal": "CART_A1",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 13,
+      "signal": "CPU_A0",
+      "connection": "gpio",
+      "mega_pad": "A0",
+      "avr_port": "PF0",
+      "sfc_signal": "CART_A0",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 14,
+      "signal": "CPU_RW",
+      "connection": "gpio",
+      "mega_pad": "D3",
+      "avr_port": "PE5",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "R9",
+      "bias_rail": "+5V"
+    },
+    {
+      "fc_pin": 15,
+      "signal": "IRQ_N",
+      "connection": "gpio",
+      "mega_pad": "D18",
+      "avr_port": "PD3",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "R13",
+      "bias_rail": "+5V"
+    },
+    {
+      "fc_pin": 16,
+      "signal": "GND",
+      "connection": "power",
+      "mega_pad": "",
+      "avr_port": "",
+      "sfc_signal": "",
+      "nrom_direction": "N/A",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 17,
+      "signal": "PPU_RD_N",
+      "connection": "gpio",
+      "mega_pad": "D41",
+      "avr_port": "PG0",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "R10",
+      "bias_rail": "+5V"
+    },
+    {
+      "fc_pin": 18,
+      "signal": "CIRAM_A10",
+      "connection": "gpio",
+      "mega_pad": "D19",
+      "avr_port": "PD2",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 19,
+      "signal": "PPU_A6",
+      "connection": "gpio",
+      "mega_pad": "D43",
+      "avr_port": "PL6",
+      "sfc_signal": "CART_A22",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 20,
+      "signal": "PPU_A5",
+      "connection": "gpio",
+      "mega_pad": "D44",
+      "avr_port": "PL5",
+      "sfc_signal": "CART_A21",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 21,
+      "signal": "PPU_A4",
+      "connection": "gpio",
+      "mega_pad": "D45",
+      "avr_port": "PL4",
+      "sfc_signal": "CART_A20",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 22,
+      "signal": "PPU_A3",
+      "connection": "gpio",
+      "mega_pad": "D46",
+      "avr_port": "PL3",
+      "sfc_signal": "CART_A19",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 23,
+      "signal": "PPU_A2",
+      "connection": "gpio",
+      "mega_pad": "D47",
+      "avr_port": "PL2",
+      "sfc_signal": "CART_A18",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 24,
+      "signal": "PPU_A1",
+      "connection": "gpio",
+      "mega_pad": "D48",
+      "avr_port": "PL1",
+      "sfc_signal": "CART_A17",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 25,
+      "signal": "PPU_A0",
+      "connection": "gpio",
+      "mega_pad": "D49",
+      "avr_port": "PL0",
+      "sfc_signal": "CART_A16",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 26,
+      "signal": "PPU_D0",
+      "connection": "gpio",
+      "mega_pad": "D22",
+      "avr_port": "PA0",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 27,
+      "signal": "PPU_D1",
+      "connection": "gpio",
+      "mega_pad": "D23",
+      "avr_port": "PA1",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 28,
+      "signal": "PPU_D2",
+      "connection": "gpio",
+      "mega_pad": "D24",
+      "avr_port": "PA2",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 29,
+      "signal": "PPU_D3",
+      "connection": "gpio",
+      "mega_pad": "D25",
+      "avr_port": "PA3",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 30,
+      "signal": "+5V",
+      "connection": "power",
+      "mega_pad": "",
+      "avr_port": "",
+      "sfc_signal": "",
+      "nrom_direction": "N/A",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 31,
+      "signal": "+5V",
+      "connection": "power",
+      "mega_pad": "",
+      "avr_port": "",
+      "sfc_signal": "",
+      "nrom_direction": "N/A",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 32,
+      "signal": "M2",
+      "connection": "gpio",
+      "mega_pad": "D5",
+      "avr_port": "PE3",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "R12",
+      "bias_rail": "GND"
+    },
+    {
+      "fc_pin": 33,
+      "signal": "CPU_A12",
+      "connection": "gpio",
+      "mega_pad": "A12",
+      "avr_port": "PK4",
+      "sfc_signal": "CART_A12",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 34,
+      "signal": "CPU_A13",
+      "connection": "gpio",
+      "mega_pad": "A13",
+      "avr_port": "PK5",
+      "sfc_signal": "CART_A13",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 35,
+      "signal": "CPU_A14",
+      "connection": "gpio",
+      "mega_pad": "A14",
+      "avr_port": "PK6",
+      "sfc_signal": "CART_A14",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 36,
+      "signal": "CPU_D7",
+      "connection": "gpio",
+      "mega_pad": "D30",
+      "avr_port": "PC7",
+      "sfc_signal": "CART_D7",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 37,
+      "signal": "CPU_D6",
+      "connection": "gpio",
+      "mega_pad": "D31",
+      "avr_port": "PC6",
+      "sfc_signal": "CART_D6",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 38,
+      "signal": "CPU_D5",
+      "connection": "gpio",
+      "mega_pad": "D32",
+      "avr_port": "PC5",
+      "sfc_signal": "CART_D5",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 39,
+      "signal": "CPU_D4",
+      "connection": "gpio",
+      "mega_pad": "D33",
+      "avr_port": "PC4",
+      "sfc_signal": "CART_D4",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 40,
+      "signal": "CPU_D3",
+      "connection": "gpio",
+      "mega_pad": "D34",
+      "avr_port": "PC3",
+      "sfc_signal": "CART_D3",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 41,
+      "signal": "CPU_D2",
+      "connection": "gpio",
+      "mega_pad": "D35",
+      "avr_port": "PC2",
+      "sfc_signal": "CART_D2",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 42,
+      "signal": "CPU_D1",
+      "connection": "gpio",
+      "mega_pad": "D36",
+      "avr_port": "PC1",
+      "sfc_signal": "CART_D1",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 43,
+      "signal": "CPU_D0",
+      "connection": "gpio",
+      "mega_pad": "D37",
+      "avr_port": "PC0",
+      "sfc_signal": "CART_D0",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 44,
+      "signal": "ROMSEL_N",
+      "connection": "gpio",
+      "mega_pad": "D2",
+      "avr_port": "PE4",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "R8",
+      "bias_rail": "+5V"
+    },
+    {
+      "fc_pin": 45,
+      "signal": "AUDIO_IN",
+      "connection": "nc",
+      "mega_pad": "",
+      "avr_port": "",
+      "sfc_signal": "",
+      "nrom_direction": "N/A",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 46,
+      "signal": "AUDIO_OUT",
+      "connection": "nc",
+      "mega_pad": "",
+      "avr_port": "",
+      "sfc_signal": "",
+      "nrom_direction": "N/A",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 47,
+      "signal": "PPU_WR_N",
+      "connection": "gpio",
+      "mega_pad": "D40",
+      "avr_port": "PG1",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "R11",
+      "bias_rail": "+5V"
+    },
+    {
+      "fc_pin": 48,
+      "signal": "CIRAM_CE_N",
+      "connection": "gpio",
+      "mega_pad": "D38",
+      "avr_port": "PD7",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 49,
+      "signal": "PPU_A13_N",
+      "connection": "gpio",
+      "mega_pad": "D12",
+      "avr_port": "PB6",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 50,
+      "signal": "PPU_A7",
+      "connection": "gpio",
+      "mega_pad": "D42",
+      "avr_port": "PL7",
+      "sfc_signal": "CART_A23",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 51,
+      "signal": "PPU_A8",
+      "connection": "gpio",
+      "mega_pad": "D53",
+      "avr_port": "PB0",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 52,
+      "signal": "PPU_A9",
+      "connection": "gpio",
+      "mega_pad": "D52",
+      "avr_port": "PB1",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 53,
+      "signal": "PPU_A10",
+      "connection": "gpio",
+      "mega_pad": "D51",
+      "avr_port": "PB2",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 54,
+      "signal": "PPU_A11",
+      "connection": "gpio",
+      "mega_pad": "D50",
+      "avr_port": "PB3",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 55,
+      "signal": "PPU_A12",
+      "connection": "gpio",
+      "mega_pad": "D10",
+      "avr_port": "PB4",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 56,
+      "signal": "PPU_A13",
+      "connection": "gpio",
+      "mega_pad": "D11",
+      "avr_port": "PB5",
+      "sfc_signal": "FC only",
+      "nrom_direction": "output",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 57,
+      "signal": "PPU_D7",
+      "connection": "gpio",
+      "mega_pad": "D29",
+      "avr_port": "PA7",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 58,
+      "signal": "PPU_D6",
+      "connection": "gpio",
+      "mega_pad": "D28",
+      "avr_port": "PA6",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 59,
+      "signal": "PPU_D5",
+      "connection": "gpio",
+      "mega_pad": "D27",
+      "avr_port": "PA5",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    },
+    {
+      "fc_pin": 60,
+      "signal": "PPU_D4",
+      "connection": "gpio",
+      "mega_pad": "D26",
+      "avr_port": "PA4",
+      "sfc_signal": "FC only",
+      "nrom_direction": "input",
+      "bias_ref": "",
+      "bias_rail": ""
+    }
+  ]
+}

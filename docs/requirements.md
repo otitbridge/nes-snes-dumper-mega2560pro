@@ -1,5 +1,7 @@
 # 要件（工程1・確認ポイント②）
 
+> 兼用版の追加決定（2026-11-28）：[C案のGPIO割当](fc_gpio_timing_review.md)を採用し、[FC60接続仕様](fc_stage1_connections.md)へ反映済み。通常SFC35GPIOは維持し、JP2の予約先をD3→D7へ変更する。以下は回路・PCBに反映済みのSFC専用基準要件であり、REQ-08のD3と実回路は次工程で更新する。手持ち機材は現在テスターと簡易ロジアナ（型式回答保留）。
+
 更新日：2026-11-16。状態：回路図・C85 PCB配線完了、製造・実機検証は未実施。採用判断は[現行決定台帳](current_design.md)を参照。
 基準は[引継ぎ書](../SFC_ROM_Dumper_Mega2560Pro_Codex_Handoff_v0.1_2026-11-15.md)第1～19章と最新のユーザー合意。出典は[sources.md](sources.md)。本書は製造承認ではない。
 

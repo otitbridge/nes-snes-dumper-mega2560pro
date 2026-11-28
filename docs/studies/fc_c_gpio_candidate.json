@@ -1,5 +1,6 @@
 {
-  "status": "PROPOSAL_NOT_IMPLEMENTED",
+  "status": "HISTORICAL_SUPERSEDED_GPIO_CANDIDATE",
+  "superseded_by": "docs/fc_gpio_timing_review.md",
   "fc_gpio_count": 54,
   "new_gpio_vs_sfc": 22,
   "shared_sfc_gpio": 32,

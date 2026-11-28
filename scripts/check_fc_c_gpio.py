@@ -1,4 +1,8 @@
-"""Read-only feasibility audit; does not change the SFC circuit or PCB."""
+"""Historical first C-architecture candidate; not the adopted GPIO assignment.
+
+Use check_fc_connection_plan.py for the adopted mapping. This audit preserves
+the original comparison baseline and does not change the SFC circuit or PCB.
+"""
 import csv
 import json
 import re
@@ -55,7 +59,8 @@ def audit():
     free = sorted(all_gpio-pins-protected)
     assert len(free)==9
     assert len(pins & set(sfc))==32
-    return dict(status='PROPOSAL_NOT_IMPLEMENTED', fc_gpio_count=54,
+    return dict(status='HISTORICAL_SUPERSEDED_GPIO_CANDIDATE',
+                superseded_by='docs/fc_gpio_timing_review.md', fc_gpio_count=54,
                 new_gpio_vs_sfc=22, shared_sfc_gpio=32,
                 retained_sfc_controls=['D6','D9','D17'],
                 retained_expansion=['D8','D3'], uart0=['D0','D1'],
