@@ -1,5 +1,7 @@
 # 配置・配線図の索引
 
+> FC／SFC検討ブランチ：追加した[fc_sfc_c100.svg](fc_sfc_c100.svg)は100×100mmの**未配線・仮配置図**です。[確認結果と未確定寸法](../../docs/fc_sfc_placement_review.md)を参照。以下のC85はSFC専用基準設計のまま保持しています。
+
 [現行設計](../../docs/current_design.md)は100×85mm・4層のC85です。**最新は[routed_c85.svg](routed_c85.svg)**。KiCad PCBが実配置・配線の正本です。
 
 | 図 | 状態・用途 |
