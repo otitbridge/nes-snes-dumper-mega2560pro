@@ -1,5 +1,5 @@
 {
-  "status": "PASSIVES_RELOCATED_TP_RENUMBERED_UNROUTED",
+  "status": "TOP_EDGE_CLEARANCE_REVISED_UNROUTED",
   "positions_mm": {
     "R2": [
       45,
@@ -171,55 +171,55 @@
     ],
     "C4": [
       85,
-      3
+      4
     ],
     "C5": [
       11.5,
-      3
+      4
     ],
     "C6": [
       26,
-      3
+      4
     ],
     "TP18": [
       20,
-      3
+      4
     ],
     "TP19": [
       36,
-      3
+      4
     ],
     "TP20": [
       40,
-      3
+      4
     ],
     "TP21": [
       44,
-      3
+      4
     ],
     "TP22": [
       54,
-      3
+      4
     ],
     "TP23": [
       58,
-      3
+      4
     ],
     "TP24": [
       62,
-      3
+      4
     ],
     "TP25": [
       66,
-      3
+      4
     ],
     "TP26": [
       74,
-      3
+      4
     ],
     "TP27": [
       78,
-      3
+      4
     ]
   },
   "comparison": [
@@ -254,5 +254,6 @@
     "violations": 0,
     "schematic_parity": 0,
     "unconnected_items": 168
-  }
+  },
+  "unconnected_items": 152
 }

@@ -1,0 +1,3534 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T01:19:11",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "fc_sfc_dumper.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 5V1 [/+5V] (U1)",
+                    "pos": {
+                        "x": 8.485,
+                        "y": 83.29
+                    },
+                    "uuid": "19463cc1-a37d-4e3a-a122-26253f916de8"
+                },
+                {
+                    "description": "PTHパッド 5V3 [/+5V] (U1)",
+                    "pos": {
+                        "x": 8.485,
+                        "y": 85.83
+                    },
+                    "uuid": "9103c43d-cf18-4007-b5c4-f83064a48b08"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 5V1 [/+5V] (U1)",
+                    "pos": {
+                        "x": 8.485,
+                        "y": 83.29
+                    },
+                    "uuid": "19463cc1-a37d-4e3a-a122-26253f916de8"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R2)",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 37.0
+                    },
+                    "uuid": "8e5a9963-a0bc-476b-8471-12d8ca100db2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 31 [/+5V] (J3)",
+                    "pos": {
+                        "x": 13.17,
+                        "y": 12.46
+                    },
+                    "uuid": "c2736da6-fefd-4913-b141-5e1fbafa5119"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (C5)",
+                    "pos": {
+                        "x": 11.5,
+                        "y": 4.0
+                    },
+                    "uuid": "0f6c2393-cfeb-47da-8bae-a689bf4b8b64"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (C6)",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 4.0
+                    },
+                    "uuid": "fdfd47d2-c85c-499f-b3c3-8559eb404767"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (C5)",
+                    "pos": {
+                        "x": 11.5,
+                        "y": 4.0
+                    },
+                    "uuid": "0f6c2393-cfeb-47da-8bae-a689bf4b8b64"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R9)",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 22.0
+                    },
+                    "uuid": "f7f38611-90fd-4901-8f8b-afbe26f64f07"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R13)",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 22.0
+                    },
+                    "uuid": "0c800b75-d5f0-4639-8cb4-fa4840341e4c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R9)",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 22.0
+                    },
+                    "uuid": "f7f38611-90fd-4901-8f8b-afbe26f64f07"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R8)",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 8.0
+                    },
+                    "uuid": "452fbd87-e483-423d-b02f-847c9b5357d2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R8)",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 8.0
+                    },
+                    "uuid": "452fbd87-e483-423d-b02f-847c9b5357d2"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (C6)",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 4.0
+                    },
+                    "uuid": "fdfd47d2-c85c-499f-b3c3-8559eb404767"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R2)",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 37.0
+                    },
+                    "uuid": "8e5a9963-a0bc-476b-8471-12d8ca100db2"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R13)",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 22.0
+                    },
+                    "uuid": "0c800b75-d5f0-4639-8cb4-fa4840341e4c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R13)",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 22.0
+                    },
+                    "uuid": "0c800b75-d5f0-4639-8cb4-fa4840341e4c"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R10)",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 22.0
+                    },
+                    "uuid": "ddc7e35b-e7a2-4df0-89d2-60feec8f6c1c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R11)",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 8.0
+                    },
+                    "uuid": "9d61fc6f-0bbb-42bd-a6bf-b16245982e9f"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R8)",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 8.0
+                    },
+                    "uuid": "452fbd87-e483-423d-b02f-847c9b5357d2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R3)",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 37.0
+                    },
+                    "uuid": "7b3927b0-bd45-4e4c-966a-fccceded1658"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R5)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 41.0
+                    },
+                    "uuid": "f349fb4b-8524-4f4b-8309-fdb8d5bfa248"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R3)",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 37.0
+                    },
+                    "uuid": "7b3927b0-bd45-4e4c-966a-fccceded1658"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R2)",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 37.0
+                    },
+                    "uuid": "8e5a9963-a0bc-476b-8471-12d8ca100db2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R5)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 41.0
+                    },
+                    "uuid": "f349fb4b-8524-4f4b-8309-fdb8d5bfa248"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (C1)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 46.0
+                    },
+                    "uuid": "9d6c0474-8895-4da6-a93a-36ff68bb2819"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (R1)",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 37.0
+                    },
+                    "uuid": "6fe8cb5e-ca35-45dc-9fec-ca7f415295b4"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R5)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 41.0
+                    },
+                    "uuid": "f349fb4b-8524-4f4b-8309-fdb8d5bfa248"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (TP1)",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 74.0
+                    },
+                    "uuid": "7b4c4d4f-4718-4806-8442-39b856912f13"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (C1)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 46.0
+                    },
+                    "uuid": "9d6c0474-8895-4da6-a93a-36ff68bb2819"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 58 [/+5V] (J1)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 27.5
+                    },
+                    "uuid": "ee98a495-8a24-4b52-8beb-b509f5bb1e64"
+                },
+                {
+                    "description": "PTHパッド 27 [/+5V] (J1)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 32.5
+                    },
+                    "uuid": "8b042fef-eb9f-4204-a40f-c930e2516602"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 27 [/+5V] (J1)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 32.5
+                    },
+                    "uuid": "8b042fef-eb9f-4204-a40f-c930e2516602"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (R1)",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 37.0
+                    },
+                    "uuid": "6fe8cb5e-ca35-45dc-9fec-ca7f415295b4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (C1)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 46.0
+                    },
+                    "uuid": "9d6c0474-8895-4da6-a93a-36ff68bb2819"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (C2)",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 46.0
+                    },
+                    "uuid": "92dbe5f2-a52f-4c8a-8a94-c7e70b4382f1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (C4)",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 4.0
+                    },
+                    "uuid": "19c844c0-9aeb-42f6-bcfa-2bd4c46c9872"
+                },
+                {
+                    "description": "PTHパッド 30 [/+5V] (J3)",
+                    "pos": {
+                        "x": 86.83,
+                        "y": 17.54
+                    },
+                    "uuid": "d1cce811-6730-4eeb-a25d-c45ba325daa4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/+5V] (C2)",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 46.0
+                    },
+                    "uuid": "92dbe5f2-a52f-4c8a-8a94-c7e70b4382f1"
+                },
+                {
+                    "description": "PTHパッド 1 [/+5V] (C3)",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 46.0
+                    },
+                    "uuid": "ed732785-e097-489b-8d4b-0872f19e530c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 30 [/+5V] (J3)",
+                    "pos": {
+                        "x": 86.83,
+                        "y": 17.54
+                    },
+                    "uuid": "d1cce811-6730-4eeb-a25d-c45ba325daa4"
+                },
+                {
+                    "description": "PTHパッド 58 [/+5V] (J1)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 27.5
+                    },
+                    "uuid": "ee98a495-8a24-4b52-8beb-b509f5bb1e64"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 25 [/CIC_RESET] (J1)",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 32.5
+                    },
+                    "uuid": "d63a8965-17b4-4332-ac33-e5d54d5a4dd9"
+                },
+                {
+                    "description": "PTHパッド 2 [/CIC_RESET] (R5)",
+                    "pos": {
+                        "x": 72.62,
+                        "y": 41.0
+                    },
+                    "uuid": "d205c64b-f271-4502-8369-5c249a5c548e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/CIC_RESET] (R5)",
+                    "pos": {
+                        "x": 72.62,
+                        "y": 41.0
+                    },
+                    "uuid": "d205c64b-f271-4502-8369-5c249a5c548e"
+                },
+                {
+                    "description": "PTHパッド 1 [/CIC_RESET] (TP16)",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 78.0
+                    },
+                    "uuid": "06a6d5f6-dfea-4a20-a64b-498caea365b3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 55 [/CIC_DATA_0] (J1)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 27.5
+                    },
+                    "uuid": "00a1bd61-a35d-4c77-91f5-3f7975fbd6b0"
+                },
+                {
+                    "description": "PTHパッド 1 [/CIC_DATA_0] (TP17)",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 78.0
+                    },
+                    "uuid": "e4033a9f-7315-4517-9dbb-e6f5648a6b8c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D2 [/FC_ROMSEL_N] (U1)",
+                    "pos": {
+                        "x": 18.645,
+                        "y": 83.29
+                    },
+                    "uuid": "64503e15-6a28-42e2-9853-14e3f0025843"
+                },
+                {
+                    "description": "PTHパッド 44 [/FC_ROMSEL_N] (J3)",
+                    "pos": {
+                        "x": 46.19,
+                        "y": 12.46
+                    },
+                    "uuid": "f75e1699-64ef-474d-8f1b-974aaa144665"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/FC_ROMSEL_N] (R8)",
+                    "pos": {
+                        "x": 44.62,
+                        "y": 8.0
+                    },
+                    "uuid": "f87c50fe-c945-4e27-8182-b058eb2ef6ad"
+                },
+                {
+                    "description": "PTHパッド 1 [/FC_ROMSEL_N] (TP19)",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 4.0
+                    },
+                    "uuid": "a1d168b1-5284-4b50-81ea-aba6908d3572"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 44 [/FC_ROMSEL_N] (J3)",
+                    "pos": {
+                        "x": 46.19,
+                        "y": 12.46
+                    },
+                    "uuid": "f75e1699-64ef-474d-8f1b-974aaa144665"
+                },
+                {
+                    "description": "PTHパッド 2 [/FC_ROMSEL_N] (R8)",
+                    "pos": {
+                        "x": 44.62,
+                        "y": 8.0
+                    },
+                    "uuid": "f87c50fe-c945-4e27-8182-b058eb2ef6ad"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CIC_CLK] (R6)",
+                    "pos": {
+                        "x": 77.0,
+                        "y": 41.0
+                    },
+                    "uuid": "7b177e9f-3b54-49cc-9a0f-fc939ed91de6"
+                },
+                {
+                    "description": "PTHパッド 56 [/CIC_CLK] (J1)",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 27.5
+                    },
+                    "uuid": "75617ed5-7cd6-4c21-b074-3ad7ee14e504"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CIC_CLK] (TP14)",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 78.0
+                    },
+                    "uuid": "aa015735-5bc6-4431-bdf2-f22fd2b25fe4"
+                },
+                {
+                    "description": "PTHパッド 1 [/CIC_CLK] (R6)",
+                    "pos": {
+                        "x": 77.0,
+                        "y": 41.0
+                    },
+                    "uuid": "7b177e9f-3b54-49cc-9a0f-fc939ed91de6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D9 [/CART_RD_N] (U1)",
+                    "pos": {
+                        "x": 26.265,
+                        "y": 85.83
+                    },
+                    "uuid": "84faa110-c07e-4e90-858d-1a24b3e2ae32"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_RD_N] (TP3)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 74.0
+                    },
+                    "uuid": "72a08bca-0dd0-47a3-b34a-7d71250e3392"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/CART_RD_N] (R1)",
+                    "pos": {
+                        "x": 74.62,
+                        "y": 37.0
+                    },
+                    "uuid": "909be6f4-04f8-4a34-a347-c77a9cb78b2b"
+                },
+                {
+                    "description": "PTHパッド 23 [/CART_RD_N] (J1)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 32.5
+                    },
+                    "uuid": "efe92889-b91b-493a-a8aa-b2be036440d2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CART_RD_N] (TP3)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 74.0
+                    },
+                    "uuid": "72a08bca-0dd0-47a3-b34a-7d71250e3392"
+                },
+                {
+                    "description": "PTHパッド 2 [/CART_RD_N] (R1)",
+                    "pos": {
+                        "x": 74.62,
+                        "y": 37.0
+                    },
+                    "uuid": "909be6f4-04f8-4a34-a347-c77a9cb78b2b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D17 [/CART_RESET_N] (U1)",
+                    "pos": {
+                        "x": 36.425,
+                        "y": 85.83
+                    },
+                    "uuid": "8f900d46-997b-4fdb-bb1b-7e019cbf424e"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_RESET_N] (TP5)",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 74.0
+                    },
+                    "uuid": "8c3e57f7-2d81-4b38-872a-91866233e662"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CART_RESET_N] (R4)",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 37.0
+                    },
+                    "uuid": "9a3ad609-75d3-4b13-89e5-050e2aa37ded"
+                },
+                {
+                    "description": "PTHパッド 26 [/CART_RESET_N] (J1)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 32.5
+                    },
+                    "uuid": "09e35b2e-7297-4340-a5fa-395b0f37d3cb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CART_RESET_N] (TP5)",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 74.0
+                    },
+                    "uuid": "8c3e57f7-2d81-4b38-872a-91866233e662"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_RESET_N] (R4)",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 37.0
+                    },
+                    "uuid": "9a3ad609-75d3-4b13-89e5-050e2aa37ded"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 41 [/CART_A16] (J1)",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 27.5
+                    },
+                    "uuid": "fed4f255-ac64-4421-bd4f-1f29e3a048fe"
+                },
+                {
+                    "description": "PTHパッド D49 [/CART_A16] (U1)",
+                    "pos": {
+                        "x": 51.665,
+                        "y": 55.35
+                    },
+                    "uuid": "f6d0daf0-e2c3-446a-9ff6-01484e863ba6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D49 [/CART_A16] (U1)",
+                    "pos": {
+                        "x": 51.665,
+                        "y": 55.35
+                    },
+                    "uuid": "f6d0daf0-e2c3-446a-9ff6-01484e863ba6"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_A16] (TP9)",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 74.0
+                    },
+                    "uuid": "8b680e06-ca72-45ea-bb92-27c978f5d7c7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 25 [/CART_A16] (J3)",
+                    "pos": {
+                        "x": 74.13,
+                        "y": 17.54
+                    },
+                    "uuid": "2bf62f44-6dbc-4cad-b2e1-cf18a2d191aa"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_A16] (TP26)",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 4.0
+                    },
+                    "uuid": "571675eb-1297-46f4-807c-51c3658a68ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 25 [/CART_A16] (J3)",
+                    "pos": {
+                        "x": 74.13,
+                        "y": 17.54
+                    },
+                    "uuid": "2bf62f44-6dbc-4cad-b2e1-cf18a2d191aa"
+                },
+                {
+                    "description": "PTHパッド 41 [/CART_A16] (J1)",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 27.5
+                    },
+                    "uuid": "fed4f255-ac64-4421-bd4f-1f29e3a048fe"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D18 [/FC_IRQ_N] (U1)",
+                    "pos": {
+                        "x": 38.965,
+                        "y": 83.29
+                    },
+                    "uuid": "13fdfaf9-eeb6-4813-b6ed-c49fca547ac4"
+                },
+                {
+                    "description": "PTHパッド 2 [/FC_IRQ_N] (R13)",
+                    "pos": {
+                        "x": 54.62,
+                        "y": 22.0
+                    },
+                    "uuid": "bb38dabe-a348-42fa-8c11-772afad49a27"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/FC_IRQ_N] (TP21)",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 4.0
+                    },
+                    "uuid": "a0d254a4-4e09-4f17-ab34-bd94513bf100"
+                },
+                {
+                    "description": "PTHパッド 15 [/FC_IRQ_N] (J3)",
+                    "pos": {
+                        "x": 48.73,
+                        "y": 17.54
+                    },
+                    "uuid": "8228a8ad-84a1-4573-bb52-c6af21f83fc6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 15 [/FC_IRQ_N] (J3)",
+                    "pos": {
+                        "x": 48.73,
+                        "y": 17.54
+                    },
+                    "uuid": "8228a8ad-84a1-4573-bb52-c6af21f83fc6"
+                },
+                {
+                    "description": "PTHパッド 2 [/FC_IRQ_N] (R13)",
+                    "pos": {
+                        "x": 54.62,
+                        "y": 22.0
+                    },
+                    "uuid": "bb38dabe-a348-42fa-8c11-772afad49a27"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 17 [/FC_PPU_RD_N] (J3)",
+                    "pos": {
+                        "x": 53.81,
+                        "y": 17.54
+                    },
+                    "uuid": "22371201-ecde-411d-a84e-4e0a344125f1"
+                },
+                {
+                    "description": "PTHパッド 2 [/FC_PPU_RD_N] (R10)",
+                    "pos": {
+                        "x": 66.62,
+                        "y": 22.0
+                    },
+                    "uuid": "183c8626-7b2c-471b-907f-88705f60ec3a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 17 [/FC_PPU_RD_N] (J3)",
+                    "pos": {
+                        "x": 53.81,
+                        "y": 17.54
+                    },
+                    "uuid": "22371201-ecde-411d-a84e-4e0a344125f1"
+                },
+                {
+                    "description": "PTHパッド D41 [/FC_PPU_RD_N] (U1)",
+                    "pos": {
+                        "x": 46.585,
+                        "y": 52.81
+                    },
+                    "uuid": "994923cc-0007-4ded-9467-612022d3dbb3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/FC_PPU_RD_N] (TP23)",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 4.0
+                    },
+                    "uuid": "eca3c980-2960-41f5-895f-d75c790cec24"
+                },
+                {
+                    "description": "PTHパッド 17 [/FC_PPU_RD_N] (J3)",
+                    "pos": {
+                        "x": 53.81,
+                        "y": 17.54
+                    },
+                    "uuid": "22371201-ecde-411d-a84e-4e0a344125f1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CPU_CLK] (TP13)",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 78.0
+                    },
+                    "uuid": "fb8a5143-1289-471d-a58b-6a5e50525b0b"
+                },
+                {
+                    "description": "PTHパッド 1 [/CPU_CLK] (R7)",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 41.0
+                    },
+                    "uuid": "f9122267-97de-4044-b2fd-686d8e25bb6e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CPU_CLK] (R7)",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 41.0
+                    },
+                    "uuid": "f9122267-97de-4044-b2fd-686d8e25bb6e"
+                },
+                {
+                    "description": "PTHパッド 57 [/CPU_CLK] (J1)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 27.5
+                    },
+                    "uuid": "a5b7a7aa-b83d-4fad-84fa-39a1ee9cd2ea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 54 [/CART_WR_N] (J1)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 27.5
+                    },
+                    "uuid": "6316b573-3f6b-4b71-a5a2-f962af698445"
+                },
+                {
+                    "description": "PTHパッド 2 [/CART_WR_N] (R3)",
+                    "pos": {
+                        "x": 63.62,
+                        "y": 37.0
+                    },
+                    "uuid": "f0b5ef93-b900-499b-9819-407a5cfee601"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CART_WR_N] (TP6)",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 74.0
+                    },
+                    "uuid": "ec1075cf-3990-4616-885c-243c82d6679d"
+                },
+                {
+                    "description": "PTHパッド 2 [/CART_WR_N] (JP1)",
+                    "pos": {
+                        "x": 87.54,
+                        "y": 64.0
+                    },
+                    "uuid": "a9bdec8c-5930-4169-b5e6-5e356a2339ad"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/CART_WR_N] (JP1)",
+                    "pos": {
+                        "x": 87.54,
+                        "y": 64.0
+                    },
+                    "uuid": "a9bdec8c-5930-4169-b5e6-5e356a2339ad"
+                },
+                {
+                    "description": "PTHパッド 2 [/CART_WR_N] (R3)",
+                    "pos": {
+                        "x": 63.62,
+                        "y": 37.0
+                    },
+                    "uuid": "f0b5ef93-b900-499b-9819-407a5cfee601"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D7 [/EXP_REFRESH_MCU] (U1)",
+                    "pos": {
+                        "x": 23.725,
+                        "y": 85.83
+                    },
+                    "uuid": "92de4183-00fb-4352-b025-7617fe6720ff"
+                },
+                {
+                    "description": "PTHパッド 1 [/EXP_REFRESH_MCU] (JP2)",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 64.0
+                    },
+                    "uuid": "dafe29bf-f301-49c9-8528-ba8e7c9ea068"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 33 [/REFRESH] (J1)",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 27.5
+                    },
+                    "uuid": "32d394b3-b1c2-4f43-8c01-969d7b2d6be9"
+                },
+                {
+                    "description": "PTHパッド 2 [/REFRESH] (JP2)",
+                    "pos": {
+                        "x": 94.54,
+                        "y": 64.0
+                    },
+                    "uuid": "e02546f2-670b-45ef-b557-8fb9a99a5033"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/MASTER_CLK] (J1)",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 32.5
+                    },
+                    "uuid": "b1a0f6cf-5bba-4ac6-b7f2-497ee90f1df7"
+                },
+                {
+                    "description": "PTHパッド 1 [/MASTER_CLK] (TP12)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 78.0
+                    },
+                    "uuid": "6275f0b0-d70a-4e58-b2a6-81ebe786dd08"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 6 [/CART_A11] (J1)",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 32.5
+                    },
+                    "uuid": "95ea221d-bf56-4b0f-8f82-6cf75befc4ba"
+                },
+                {
+                    "description": "PTHパッド 2 [/CART_A11] (J3)",
+                    "pos": {
+                        "x": 15.71,
+                        "y": 17.54
+                    },
+                    "uuid": "5477f96c-363f-4101-8f4d-93a5e525c6a2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A11 [/CART_A11] (U1)",
+                    "pos": {
+                        "x": 28.805,
+                        "y": 52.81
+                    },
+                    "uuid": "a978bc1b-147e-4454-811e-fc7483095aac"
+                },
+                {
+                    "description": "PTHパッド 6 [/CART_A11] (J1)",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 32.5
+                    },
+                    "uuid": "95ea221d-bf56-4b0f-8f82-6cf75befc4ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 7 [/CART_A10] (J1)",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 32.5
+                    },
+                    "uuid": "648fb809-5e2f-4593-bc3e-5b2aececd2a7"
+                },
+                {
+                    "description": "PTHパッド 3 [/CART_A10] (J3)",
+                    "pos": {
+                        "x": 18.25,
+                        "y": 17.54
+                    },
+                    "uuid": "89ff331d-886f-46c5-ae7a-769c56454cf4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A10 [/CART_A10] (U1)",
+                    "pos": {
+                        "x": 28.805,
+                        "y": 50.27
+                    },
+                    "uuid": "43bb9a7c-2715-4f26-8854-1febd1183543"
+                },
+                {
+                    "description": "PTHパッド 7 [/CART_A10] (J1)",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 32.5
+                    },
+                    "uuid": "648fb809-5e2f-4593-bc3e-5b2aececd2a7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A9 [/CART_A9] (U1)",
+                    "pos": {
+                        "x": 26.265,
+                        "y": 52.81
+                    },
+                    "uuid": "56b8d43b-fe01-4e14-bea2-109752dcba91"
+                },
+                {
+                    "description": "PTHパッド 8 [/CART_A9] (J1)",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 32.5
+                    },
+                    "uuid": "94182cb3-f26f-4233-a9cf-df79a6b92b92"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 8 [/CART_A9] (J1)",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 32.5
+                    },
+                    "uuid": "94182cb3-f26f-4233-a9cf-df79a6b92b92"
+                },
+                {
+                    "description": "PTHパッド 4 [/CART_A9] (J3)",
+                    "pos": {
+                        "x": 20.79,
+                        "y": 17.54
+                    },
+                    "uuid": "491eeddf-0036-47f1-ac28-734bea546066"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A8 [/CART_A8] (U1)",
+                    "pos": {
+                        "x": 26.265,
+                        "y": 50.27
+                    },
+                    "uuid": "8bb87edb-2d89-4b87-b5c0-592e162a82e4"
+                },
+                {
+                    "description": "PTHパッド 9 [/CART_A8] (J1)",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 32.5
+                    },
+                    "uuid": "b93e2231-548a-4e26-b7bd-fbf39e55e22d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A8 [/CART_A8] (U1)",
+                    "pos": {
+                        "x": 26.265,
+                        "y": 50.27
+                    },
+                    "uuid": "8bb87edb-2d89-4b87-b5c0-592e162a82e4"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_A8] (TP8)",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 74.0
+                    },
+                    "uuid": "34e0409e-4ccb-45fc-bfae-6553ffab5c7e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 9 [/CART_A8] (J1)",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 32.5
+                    },
+                    "uuid": "b93e2231-548a-4e26-b7bd-fbf39e55e22d"
+                },
+                {
+                    "description": "PTHパッド 5 [/CART_A8] (J3)",
+                    "pos": {
+                        "x": 23.33,
+                        "y": 17.54
+                    },
+                    "uuid": "28ae5ff6-c225-4d38-89bf-285daa1031b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A7 [/CART_A7] (U1)",
+                    "pos": {
+                        "x": 23.725,
+                        "y": 52.81
+                    },
+                    "uuid": "b4845a76-077c-44cc-b5f8-642e1b063347"
+                },
+                {
+                    "description": "PTHパッド 10 [/CART_A7] (J1)",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 32.5
+                    },
+                    "uuid": "3e941a40-18a6-4450-9e7c-95f0c0caf23d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 10 [/CART_A7] (J1)",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 32.5
+                    },
+                    "uuid": "3e941a40-18a6-4450-9e7c-95f0c0caf23d"
+                },
+                {
+                    "description": "PTHパッド 6 [/CART_A7] (J3)",
+                    "pos": {
+                        "x": 25.87,
+                        "y": 17.54
+                    },
+                    "uuid": "55830ac3-0a42-4d37-99f9-28e2318ebd86"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A6 [/CART_A6] (U1)",
+                    "pos": {
+                        "x": 23.725,
+                        "y": 50.27
+                    },
+                    "uuid": "f699c1a7-a16e-4a56-bd45-2b423529156b"
+                },
+                {
+                    "description": "PTHパッド 11 [/CART_A6] (J1)",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 32.5
+                    },
+                    "uuid": "e5f151de-4f8c-4f73-8d31-59af95710c03"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 11 [/CART_A6] (J1)",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 32.5
+                    },
+                    "uuid": "e5f151de-4f8c-4f73-8d31-59af95710c03"
+                },
+                {
+                    "description": "PTHパッド 7 [/CART_A6] (J3)",
+                    "pos": {
+                        "x": 28.41,
+                        "y": 17.54
+                    },
+                    "uuid": "b4cb2fc7-8632-450c-be39-0aaa1056eb93"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A5 [/CART_A5] (U1)",
+                    "pos": {
+                        "x": 21.185,
+                        "y": 52.81
+                    },
+                    "uuid": "fa0301ff-fccf-4cd2-ad2d-0c271fe3b613"
+                },
+                {
+                    "description": "PTHパッド 12 [/CART_A5] (J1)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 32.5
+                    },
+                    "uuid": "05168ef8-be76-4a98-9fe3-114e236104c9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 12 [/CART_A5] (J1)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 32.5
+                    },
+                    "uuid": "05168ef8-be76-4a98-9fe3-114e236104c9"
+                },
+                {
+                    "description": "PTHパッド 8 [/CART_A5] (J3)",
+                    "pos": {
+                        "x": 30.95,
+                        "y": 17.54
+                    },
+                    "uuid": "846ade05-5161-4be8-a91a-4d0925fc3cf3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A4 [/CART_A4] (U1)",
+                    "pos": {
+                        "x": 21.185,
+                        "y": 50.27
+                    },
+                    "uuid": "cfbfcd86-8574-4296-95bc-682174d8e542"
+                },
+                {
+                    "description": "PTHパッド 13 [/CART_A4] (J1)",
+                    "pos": {
+                        "x": 42.5,
+                        "y": 32.5
+                    },
+                    "uuid": "11dc30b9-5ffd-42f9-b5b1-977dbcc90a70"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 13 [/CART_A4] (J1)",
+                    "pos": {
+                        "x": 42.5,
+                        "y": 32.5
+                    },
+                    "uuid": "11dc30b9-5ffd-42f9-b5b1-977dbcc90a70"
+                },
+                {
+                    "description": "PTHパッド 9 [/CART_A4] (J3)",
+                    "pos": {
+                        "x": 33.49,
+                        "y": 17.54
+                    },
+                    "uuid": "20a21513-a860-4cc9-bcec-bac86ee20de7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A3 [/CART_A3] (U1)",
+                    "pos": {
+                        "x": 18.645,
+                        "y": 52.81
+                    },
+                    "uuid": "07e8bcb4-b19e-4c11-948d-0ee6c9386c59"
+                },
+                {
+                    "description": "PTHパッド 14 [/CART_A3] (J1)",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 32.5
+                    },
+                    "uuid": "e95a240e-e111-493d-b524-ffda1bf99122"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 14 [/CART_A3] (J1)",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 32.5
+                    },
+                    "uuid": "e95a240e-e111-493d-b524-ffda1bf99122"
+                },
+                {
+                    "description": "PTHパッド 10 [/CART_A3] (J3)",
+                    "pos": {
+                        "x": 36.03,
+                        "y": 17.54
+                    },
+                    "uuid": "1655f8ec-c29c-4952-903d-b8f4eaca728d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A2 [/CART_A2] (U1)",
+                    "pos": {
+                        "x": 18.645,
+                        "y": 50.27
+                    },
+                    "uuid": "ced1abbe-1cd3-4ba8-95b7-a55225a1ff0d"
+                },
+                {
+                    "description": "PTHパッド 15 [/CART_A2] (J1)",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 32.5
+                    },
+                    "uuid": "acb70835-6d0b-4de7-9da0-11d3d94ee714"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 15 [/CART_A2] (J1)",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 32.5
+                    },
+                    "uuid": "acb70835-6d0b-4de7-9da0-11d3d94ee714"
+                },
+                {
+                    "description": "PTHパッド 11 [/CART_A2] (J3)",
+                    "pos": {
+                        "x": 38.57,
+                        "y": 17.54
+                    },
+                    "uuid": "2dc5604b-711e-4c99-acb3-52c221286605"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A1 [/CART_A1] (U1)",
+                    "pos": {
+                        "x": 16.105,
+                        "y": 52.81
+                    },
+                    "uuid": "5899310f-d518-46f1-bff7-295bbda36ea8"
+                },
+                {
+                    "description": "PTHパッド 16 [/CART_A1] (J1)",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 32.5
+                    },
+                    "uuid": "ef6a09a4-3f34-4a83-8aa2-77d9c0f437f4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 16 [/CART_A1] (J1)",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 32.5
+                    },
+                    "uuid": "ef6a09a4-3f34-4a83-8aa2-77d9c0f437f4"
+                },
+                {
+                    "description": "PTHパッド 12 [/CART_A1] (J3)",
+                    "pos": {
+                        "x": 41.11,
+                        "y": 17.54
+                    },
+                    "uuid": "dfc88d12-a3a4-416c-ab97-6d0eaf05a1eb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A0 [/CART_A0] (U1)",
+                    "pos": {
+                        "x": 16.105,
+                        "y": 50.27
+                    },
+                    "uuid": "80d26f0b-e144-4a84-9deb-8a3c5dd1586b"
+                },
+                {
+                    "description": "PTHパッド 17 [/CART_A0] (J1)",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 32.5
+                    },
+                    "uuid": "3df75cab-d055-4f17-8c15-e5f1a13683f6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 17 [/CART_A0] (J1)",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 32.5
+                    },
+                    "uuid": "3df75cab-d055-4f17-8c15-e5f1a13683f6"
+                },
+                {
+                    "description": "PTHパッド 13 [/CART_A0] (J3)",
+                    "pos": {
+                        "x": 43.65,
+                        "y": 17.54
+                    },
+                    "uuid": "2899184e-c83f-438d-89a7-b200f41f7598"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CART_A0] (TP7)",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 74.0
+                    },
+                    "uuid": "f87bbd83-2dda-438b-9f77-eaeba5492f63"
+                },
+                {
+                    "description": "PTHパッド 17 [/CART_A0] (J1)",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 32.5
+                    },
+                    "uuid": "3df75cab-d055-4f17-8c15-e5f1a13683f6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D37 [/CART_D0] (U1)",
+                    "pos": {
+                        "x": 41.505,
+                        "y": 52.81
+                    },
+                    "uuid": "01238411-3553-449b-bab3-62dd1b519c8c"
+                },
+                {
+                    "description": "PTHパッド 19 [/CART_D0] (J1)",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 32.5
+                    },
+                    "uuid": "7e2e143b-b7b1-4dde-a3f9-f5564c2a4c33"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D37 [/CART_D0] (U1)",
+                    "pos": {
+                        "x": 41.505,
+                        "y": 52.81
+                    },
+                    "uuid": "01238411-3553-449b-bab3-62dd1b519c8c"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_D0] (TP10)",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 78.0
+                    },
+                    "uuid": "5280bd8a-61b8-4f60-8f1d-c36288fc02fc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 19 [/CART_D0] (J1)",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 32.5
+                    },
+                    "uuid": "7e2e143b-b7b1-4dde-a3f9-f5564c2a4c33"
+                },
+                {
+                    "description": "PTHパッド 43 [/CART_D0] (J3)",
+                    "pos": {
+                        "x": 43.65,
+                        "y": 12.46
+                    },
+                    "uuid": "038d3434-33b6-4e0d-b537-98e4be37dfbe"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D36 [/CART_D1] (U1)",
+                    "pos": {
+                        "x": 41.505,
+                        "y": 50.27
+                    },
+                    "uuid": "fa352987-e286-4191-a8a6-7ee918010c12"
+                },
+                {
+                    "description": "PTHパッド 20 [/CART_D1] (J1)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 32.5
+                    },
+                    "uuid": "464d0d58-4178-4d41-b2ff-f8a75e362e70"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 20 [/CART_D1] (J1)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 32.5
+                    },
+                    "uuid": "464d0d58-4178-4d41-b2ff-f8a75e362e70"
+                },
+                {
+                    "description": "PTHパッド 42 [/CART_D1] (J3)",
+                    "pos": {
+                        "x": 41.11,
+                        "y": 12.46
+                    },
+                    "uuid": "3d0f79bf-3a69-4704-ae3b-46c11a0d0865"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D35 [/CART_D2] (U1)",
+                    "pos": {
+                        "x": 38.965,
+                        "y": 52.81
+                    },
+                    "uuid": "ddee94bc-69e1-4202-920f-861dfaf2e45c"
+                },
+                {
+                    "description": "PTHパッド 21 [/CART_D2] (J1)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 32.5
+                    },
+                    "uuid": "cb1de252-55de-43df-8453-c316c106be54"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 21 [/CART_D2] (J1)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 32.5
+                    },
+                    "uuid": "cb1de252-55de-43df-8453-c316c106be54"
+                },
+                {
+                    "description": "PTHパッド 41 [/CART_D2] (J3)",
+                    "pos": {
+                        "x": 38.57,
+                        "y": 12.46
+                    },
+                    "uuid": "9cfa06f3-4ba4-4c79-97d3-f4e5627ab56f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D34 [/CART_D3] (U1)",
+                    "pos": {
+                        "x": 38.965,
+                        "y": 50.27
+                    },
+                    "uuid": "2b9079fb-dc1c-4422-91fd-5256c8dab54d"
+                },
+                {
+                    "description": "PTHパッド 22 [/CART_D3] (J1)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 32.5
+                    },
+                    "uuid": "748c8d40-3b8b-49df-87b2-1af74283cd62"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 22 [/CART_D3] (J1)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 32.5
+                    },
+                    "uuid": "748c8d40-3b8b-49df-87b2-1af74283cd62"
+                },
+                {
+                    "description": "PTHパッド 40 [/CART_D3] (J3)",
+                    "pos": {
+                        "x": 36.03,
+                        "y": 12.46
+                    },
+                    "uuid": "28ca1838-82e9-4316-b732-10bb167b4ae9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 24 [/CIC_DATA_1] (J1)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 32.5
+                    },
+                    "uuid": "60ef755c-610b-4fff-9495-43d9e7c0f69e"
+                },
+                {
+                    "description": "PTHパッド 1 [/CIC_DATA_1] (TP15)",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 78.0
+                    },
+                    "uuid": "9f3a5549-a86a-491b-86e1-ba01bc7d50e0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 37 [/CART_A12] (J1)",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 27.5
+                    },
+                    "uuid": "a89fee9e-0fe5-4d62-b390-d7f723da2fc2"
+                },
+                {
+                    "description": "PTHパッド 33 [/CART_A12] (J3)",
+                    "pos": {
+                        "x": 18.25,
+                        "y": 12.46
+                    },
+                    "uuid": "2506b443-62d4-4233-94c3-dfa1525e9685"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A12 [/CART_A12] (U1)",
+                    "pos": {
+                        "x": 31.345,
+                        "y": 50.27
+                    },
+                    "uuid": "76e38672-c838-49d5-9c6b-d2d7b75eb91a"
+                },
+                {
+                    "description": "PTHパッド 37 [/CART_A12] (J1)",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 27.5
+                    },
+                    "uuid": "a89fee9e-0fe5-4d62-b390-d7f723da2fc2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 38 [/CART_A13] (J1)",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 27.5
+                    },
+                    "uuid": "d9a6526f-a7c6-44fc-8509-90c457f3024b"
+                },
+                {
+                    "description": "PTHパッド 34 [/CART_A13] (J3)",
+                    "pos": {
+                        "x": 20.79,
+                        "y": 12.46
+                    },
+                    "uuid": "6b13bd3c-f65f-4c71-9b7a-4a236f1dfc1b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A13 [/CART_A13] (U1)",
+                    "pos": {
+                        "x": 31.345,
+                        "y": 52.81
+                    },
+                    "uuid": "d44f3f93-818d-4a6d-8216-07e54ccee60a"
+                },
+                {
+                    "description": "PTHパッド 38 [/CART_A13] (J1)",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 27.5
+                    },
+                    "uuid": "d9a6526f-a7c6-44fc-8509-90c457f3024b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 39 [/CART_A14] (J1)",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 27.5
+                    },
+                    "uuid": "e2e53d4d-82e4-413b-a261-bbbfd5918a4d"
+                },
+                {
+                    "description": "PTHパッド 35 [/CART_A14] (J3)",
+                    "pos": {
+                        "x": 23.33,
+                        "y": 12.46
+                    },
+                    "uuid": "d2c44bfc-972c-4112-a145-ee3d8199822e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド A14 [/CART_A14] (U1)",
+                    "pos": {
+                        "x": 33.885,
+                        "y": 50.27
+                    },
+                    "uuid": "1b27c75c-5b40-48fe-a7c9-acb8483dd8bd"
+                },
+                {
+                    "description": "PTHパッド 39 [/CART_A14] (J1)",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 27.5
+                    },
+                    "uuid": "e2e53d4d-82e4-413b-a261-bbbfd5918a4d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 40 [/CART_A15] (J1)",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 27.5
+                    },
+                    "uuid": "f5b3777c-da48-4bef-9db0-15a01ad9a27f"
+                },
+                {
+                    "description": "PTHパッド A15 [/CART_A15] (U1)",
+                    "pos": {
+                        "x": 33.885,
+                        "y": 52.81
+                    },
+                    "uuid": "15877e4e-2c42-4965-b74e-a164bd18a7fd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 42 [/CART_A17] (J1)",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 27.5
+                    },
+                    "uuid": "a748fe94-e42d-41f2-b338-244694002f5e"
+                },
+                {
+                    "description": "PTHパッド D48 [/CART_A17] (U1)",
+                    "pos": {
+                        "x": 54.205,
+                        "y": 55.35
+                    },
+                    "uuid": "ea40581f-dcc1-424b-a9c8-881145b5fe6b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 24 [/CART_A17] (J3)",
+                    "pos": {
+                        "x": 71.59,
+                        "y": 17.54
+                    },
+                    "uuid": "f3c3ff13-e2b8-42e0-baff-22dc1595a8d8"
+                },
+                {
+                    "description": "PTHパッド 42 [/CART_A17] (J1)",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 27.5
+                    },
+                    "uuid": "a748fe94-e42d-41f2-b338-244694002f5e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 43 [/CART_A18] (J1)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 27.5
+                    },
+                    "uuid": "f6c4c4a7-44e3-4ff5-930a-a47455a9623e"
+                },
+                {
+                    "description": "PTHパッド D47 [/CART_A18] (U1)",
+                    "pos": {
+                        "x": 54.205,
+                        "y": 52.81
+                    },
+                    "uuid": "48681178-f6f5-4fb5-b26f-02bfb43af7c0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 23 [/CART_A18] (J3)",
+                    "pos": {
+                        "x": 69.05,
+                        "y": 17.54
+                    },
+                    "uuid": "44649169-e13a-4d2f-9e21-b0216e20ebb1"
+                },
+                {
+                    "description": "PTHパッド 43 [/CART_A18] (J1)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 27.5
+                    },
+                    "uuid": "f6c4c4a7-44e3-4ff5-930a-a47455a9623e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 44 [/CART_A19] (J1)",
+                    "pos": {
+                        "x": 42.5,
+                        "y": 27.5
+                    },
+                    "uuid": "457afbb4-246b-4353-b1e2-ccaaa0636821"
+                },
+                {
+                    "description": "PTHパッド D46 [/CART_A19] (U1)",
+                    "pos": {
+                        "x": 54.205,
+                        "y": 50.27
+                    },
+                    "uuid": "1f3d18bd-000f-4a1b-a6c4-5635074f3455"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 22 [/CART_A19] (J3)",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 17.54
+                    },
+                    "uuid": "4eb6a610-a382-4fc2-ab1e-8c8e25ec05ae"
+                },
+                {
+                    "description": "PTHパッド 44 [/CART_A19] (J1)",
+                    "pos": {
+                        "x": 42.5,
+                        "y": 27.5
+                    },
+                    "uuid": "457afbb4-246b-4353-b1e2-ccaaa0636821"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 45 [/CART_A20] (J1)",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 27.5
+                    },
+                    "uuid": "c4ba288b-026f-48b1-9991-352867e8b336"
+                },
+                {
+                    "description": "PTHパッド D45 [/CART_A20] (U1)",
+                    "pos": {
+                        "x": 51.665,
+                        "y": 52.81
+                    },
+                    "uuid": "a4e36308-93d4-47a2-9cf3-27fee6a85c9e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 21 [/CART_A20] (J3)",
+                    "pos": {
+                        "x": 63.97,
+                        "y": 17.54
+                    },
+                    "uuid": "0ae3188f-8fc1-4d7c-84ba-607ab57793c8"
+                },
+                {
+                    "description": "PTHパッド 45 [/CART_A20] (J1)",
+                    "pos": {
+                        "x": 45.0,
+                        "y": 27.5
+                    },
+                    "uuid": "c4ba288b-026f-48b1-9991-352867e8b336"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 46 [/CART_A21] (J1)",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 27.5
+                    },
+                    "uuid": "10ddf3b6-629a-4c1f-a424-58d31883aa32"
+                },
+                {
+                    "description": "PTHパッド D44 [/CART_A21] (U1)",
+                    "pos": {
+                        "x": 51.665,
+                        "y": 50.27
+                    },
+                    "uuid": "5b7e8a54-1b52-437b-8036-091e4c713a83"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 20 [/CART_A21] (J3)",
+                    "pos": {
+                        "x": 61.43,
+                        "y": 17.54
+                    },
+                    "uuid": "729e0ae7-97f7-48b8-8c1b-f2fbc1cc6f3a"
+                },
+                {
+                    "description": "PTHパッド 46 [/CART_A21] (J1)",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 27.5
+                    },
+                    "uuid": "10ddf3b6-629a-4c1f-a424-58d31883aa32"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 47 [/CART_A22] (J1)",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 27.5
+                    },
+                    "uuid": "45d5c285-70f7-4101-8621-2c68e04aad8e"
+                },
+                {
+                    "description": "PTHパッド D43 [/CART_A22] (U1)",
+                    "pos": {
+                        "x": 49.125,
+                        "y": 52.81
+                    },
+                    "uuid": "15a706c3-9851-4a1c-8b2d-3c1d451dabfc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 19 [/CART_A22] (J3)",
+                    "pos": {
+                        "x": 58.89,
+                        "y": 17.54
+                    },
+                    "uuid": "d5384899-0a91-49f3-b50d-84eb3a4f15df"
+                },
+                {
+                    "description": "PTHパッド 47 [/CART_A22] (J1)",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 27.5
+                    },
+                    "uuid": "45d5c285-70f7-4101-8621-2c68e04aad8e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 48 [/CART_A23] (J1)",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 27.5
+                    },
+                    "uuid": "1b272bfe-2536-4ed6-9839-7e15ef9f5102"
+                },
+                {
+                    "description": "PTHパッド D42 [/CART_A23] (U1)",
+                    "pos": {
+                        "x": 49.125,
+                        "y": 50.27
+                    },
+                    "uuid": "55e0cb1f-886b-4723-9297-a73384d0ef82"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 50 [/CART_A23] (J3)",
+                    "pos": {
+                        "x": 61.43,
+                        "y": 12.46
+                    },
+                    "uuid": "bc5a88fb-4329-481f-99ea-9e81fdf275f5"
+                },
+                {
+                    "description": "PTHパッド 48 [/CART_A23] (J1)",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 27.5
+                    },
+                    "uuid": "1b272bfe-2536-4ed6-9839-7e15ef9f5102"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/CART_CS_N] (R2)",
+                    "pos": {
+                        "x": 52.62,
+                        "y": 37.0
+                    },
+                    "uuid": "dd1879bf-e28e-4f29-ac9b-b6d9357d6c10"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_CS_N] (TP4)",
+                    "pos": {
+                        "x": 78.5,
+                        "y": 74.0
+                    },
+                    "uuid": "93077f92-c3b8-4bd4-8cdc-7f18f58c42c3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/CART_CS_N] (R2)",
+                    "pos": {
+                        "x": 52.62,
+                        "y": 37.0
+                    },
+                    "uuid": "dd1879bf-e28e-4f29-ac9b-b6d9357d6c10"
+                },
+                {
+                    "description": "PTHパッド D6 [/CART_CS_N] (U1)",
+                    "pos": {
+                        "x": 23.725,
+                        "y": 83.29
+                    },
+                    "uuid": "69b17a93-7f65-4a4b-943b-569316b1a797"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 49 [/CART_CS_N] (J1)",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 27.5
+                    },
+                    "uuid": "b72d8395-ff2f-4f83-8c44-16ef3601b823"
+                },
+                {
+                    "description": "PTHパッド 2 [/CART_CS_N] (R2)",
+                    "pos": {
+                        "x": 52.62,
+                        "y": 37.0
+                    },
+                    "uuid": "dd1879bf-e28e-4f29-ac9b-b6d9357d6c10"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D33 [/CART_D4] (U1)",
+                    "pos": {
+                        "x": 36.425,
+                        "y": 52.81
+                    },
+                    "uuid": "837812a6-3f7b-4153-9cc4-94562ce92e55"
+                },
+                {
+                    "description": "PTHパッド 50 [/CART_D4] (J1)",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 27.5
+                    },
+                    "uuid": "9d7738df-d87a-4d88-a1e1-b073de23b9e4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 50 [/CART_D4] (J1)",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 27.5
+                    },
+                    "uuid": "9d7738df-d87a-4d88-a1e1-b073de23b9e4"
+                },
+                {
+                    "description": "PTHパッド 39 [/CART_D4] (J3)",
+                    "pos": {
+                        "x": 33.49,
+                        "y": 12.46
+                    },
+                    "uuid": "c135becb-75da-430b-89e6-5daec8a345a7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D32 [/CART_D5] (U1)",
+                    "pos": {
+                        "x": 36.425,
+                        "y": 50.27
+                    },
+                    "uuid": "a710acf5-4fe3-40f2-a7de-5c100bd642b2"
+                },
+                {
+                    "description": "PTHパッド 51 [/CART_D5] (J1)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 27.5
+                    },
+                    "uuid": "e8ce26fe-9df9-4c40-96aa-88482aa828f3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 51 [/CART_D5] (J1)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 27.5
+                    },
+                    "uuid": "e8ce26fe-9df9-4c40-96aa-88482aa828f3"
+                },
+                {
+                    "description": "PTHパッド 38 [/CART_D5] (J3)",
+                    "pos": {
+                        "x": 30.95,
+                        "y": 12.46
+                    },
+                    "uuid": "ce3aa926-c35a-41ff-9f99-ef4864348b68"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D31 [/CART_D6] (U1)",
+                    "pos": {
+                        "x": 54.205,
+                        "y": 85.83
+                    },
+                    "uuid": "4955a76a-1a33-40af-960a-e2548166445e"
+                },
+                {
+                    "description": "PTHパッド 52 [/CART_D6] (J1)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 27.5
+                    },
+                    "uuid": "871f281e-36e8-467c-8ba6-36e2da483b3d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 52 [/CART_D6] (J1)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 27.5
+                    },
+                    "uuid": "871f281e-36e8-467c-8ba6-36e2da483b3d"
+                },
+                {
+                    "description": "PTHパッド 37 [/CART_D6] (J3)",
+                    "pos": {
+                        "x": 28.41,
+                        "y": 12.46
+                    },
+                    "uuid": "5bc4e695-5c2c-4c5d-9cd1-c8638fd35cf3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D30 [/CART_D7] (U1)",
+                    "pos": {
+                        "x": 54.205,
+                        "y": 83.29
+                    },
+                    "uuid": "7879f1b2-4e3a-4b5b-a6fe-7a395541eca7"
+                },
+                {
+                    "description": "PTHパッド 1 [/CART_D7] (TP11)",
+                    "pos": {
+                        "x": 71.5,
+                        "y": 78.0
+                    },
+                    "uuid": "2d401299-2ded-41e9-958b-97c844535ecc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 53 [/CART_D7] (J1)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 27.5
+                    },
+                    "uuid": "463b3b7c-fafa-4685-9ff9-6caccb704af6"
+                },
+                {
+                    "description": "PTHパッド 36 [/CART_D7] (J3)",
+                    "pos": {
+                        "x": 25.87,
+                        "y": 12.46
+                    },
+                    "uuid": "db4f16d1-3c8c-4e61-9974-ba8b9934528c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/CART_D7] (TP11)",
+                    "pos": {
+                        "x": 71.5,
+                        "y": 78.0
+                    },
+                    "uuid": "2d401299-2ded-41e9-958b-97c844535ecc"
+                },
+                {
+                    "description": "PTHパッド 53 [/CART_D7] (J1)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 27.5
+                    },
+                    "uuid": "463b3b7c-fafa-4685-9ff9-6caccb704af6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 32 [/FC_M2] (J3)",
+                    "pos": {
+                        "x": 15.71,
+                        "y": 12.46
+                    },
+                    "uuid": "a4f98960-5f6d-436a-a804-79bb221ddd81"
+                },
+                {
+                    "description": "PTHパッド 2 [/FC_M2] (R12)",
+                    "pos": {
+                        "x": 23.62,
+                        "y": 8.0
+                    },
+                    "uuid": "06405d78-74c1-490a-94de-dcdbfd212abf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 32 [/FC_M2] (J3)",
+                    "pos": {
+                        "x": 15.71,
+                        "y": 12.46
+                    },
+                    "uuid": "a4f98960-5f6d-436a-a804-79bb221ddd81"
+                },
+                {
+                    "description": "PTHパッド D5 [/FC_M2] (U1)",
+                    "pos": {
+                        "x": 21.185,
+                        "y": 85.83
+                    },
+                    "uuid": "9df0562e-4bd9-4bec-b2f9-4ad24bc96d46"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/FC_M2] (R12)",
+                    "pos": {
+                        "x": 23.62,
+                        "y": 8.0
+                    },
+                    "uuid": "06405d78-74c1-490a-94de-dcdbfd212abf"
+                },
+                {
+                    "description": "PTHパッド 1 [/FC_M2] (TP18)",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 4.0
+                    },
+                    "uuid": "a3701778-5e38-4c6f-b649-06bb29577512"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D40 [/FC_PPU_WR_N] (U1)",
+                    "pos": {
+                        "x": 46.585,
+                        "y": 50.27
+                    },
+                    "uuid": "5e9a4830-a5cc-4f8f-909d-369fe77e0030"
+                },
+                {
+                    "description": "PTHパッド 47 [/FC_PPU_WR_N] (J3)",
+                    "pos": {
+                        "x": 53.81,
+                        "y": 12.46
+                    },
+                    "uuid": "ddc5ffb1-f318-4345-b3d1-b32458412431"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 47 [/FC_PPU_WR_N] (J3)",
+                    "pos": {
+                        "x": 53.81,
+                        "y": 12.46
+                    },
+                    "uuid": "ddc5ffb1-f318-4345-b3d1-b32458412431"
+                },
+                {
+                    "description": "PTHパッド 2 [/FC_PPU_WR_N] (R11)",
+                    "pos": {
+                        "x": 56.62,
+                        "y": 8.0
+                    },
+                    "uuid": "a210f11d-52c3-43fd-9c79-96073a716913"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/FC_PPU_WR_N] (R11)",
+                    "pos": {
+                        "x": 56.62,
+                        "y": 8.0
+                    },
+                    "uuid": "a210f11d-52c3-43fd-9c79-96073a716913"
+                },
+                {
+                    "description": "PTHパッド 1 [/FC_PPU_WR_N] (TP22)",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 4.0
+                    },
+                    "uuid": "83b978ad-dcc1-4a4a-a286-a0d044ccb955"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 18 [/FC_CIRAM_A10] (J3)",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 17.54
+                    },
+                    "uuid": "8d6c445e-44e3-453e-9785-6948c327bf39"
+                },
+                {
+                    "description": "PTHパッド D19 [/FC_CIRAM_A10] (U1)",
+                    "pos": {
+                        "x": 38.965,
+                        "y": 85.83
+                    },
+                    "uuid": "2fbd5aba-4dbf-4374-a64b-39771b1ece0c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/FC_CIRAM_A10] (TP24)",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 4.0
+                    },
+                    "uuid": "d339a3f4-234d-4eae-a130-13ce3972fc00"
+                },
+                {
+                    "description": "PTHパッド 18 [/FC_CIRAM_A10] (J3)",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 17.54
+                    },
+                    "uuid": "8d6c445e-44e3-453e-9785-6948c327bf39"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D22 [/FC_PPU_D0] (U1)",
+                    "pos": {
+                        "x": 44.045,
+                        "y": 83.29
+                    },
+                    "uuid": "bc0eacda-1319-4f74-8b29-7d652931a3f7"
+                },
+                {
+                    "description": "PTHパッド 26 [/FC_PPU_D0] (J3)",
+                    "pos": {
+                        "x": 76.67,
+                        "y": 17.54
+                    },
+                    "uuid": "85d79ae9-cec0-483f-81d9-bcaf02a70130"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 26 [/FC_PPU_D0] (J3)",
+                    "pos": {
+                        "x": 76.67,
+                        "y": 17.54
+                    },
+                    "uuid": "85d79ae9-cec0-483f-81d9-bcaf02a70130"
+                },
+                {
+                    "description": "PTHパッド 1 [/FC_PPU_D0] (TP27)",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 4.0
+                    },
+                    "uuid": "50fb187e-b438-44ed-ae27-9ffa4f38a239"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 48 [/FC_CIRAM_CE_N] (J3)",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 12.46
+                    },
+                    "uuid": "8a4c8cb8-b0cd-415b-9a68-34483393b83f"
+                },
+                {
+                    "description": "PTHパッド D38 [/FC_CIRAM_CE_N] (U1)",
+                    "pos": {
+                        "x": 44.045,
+                        "y": 50.27
+                    },
+                    "uuid": "e1bf4683-6e9e-45d4-b4f9-2b0c986bf50e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 1 [/FC_CIRAM_CE_N] (TP25)",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 4.0
+                    },
+                    "uuid": "651304b1-c413-4652-a3df-471c12df2a17"
+                },
+                {
+                    "description": "PTHパッド 48 [/FC_CIRAM_CE_N] (J3)",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 12.46
+                    },
+                    "uuid": "8a4c8cb8-b0cd-415b-9a68-34483393b83f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D8 [/EXP_WR_MCU] (U1)",
+                    "pos": {
+                        "x": 26.265,
+                        "y": 83.29
+                    },
+                    "uuid": "ae7c6a12-4c2c-4a97-9cba-27f5d6eb32fa"
+                },
+                {
+                    "description": "PTHパッド 1 [/EXP_WR_MCU] (JP1)",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 64.0
+                    },
+                    "uuid": "28e4b147-01aa-4b14-981d-7b6f284718b4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/FC_CPU_RW] (R9)",
+                    "pos": {
+                        "x": 42.62,
+                        "y": 22.0
+                    },
+                    "uuid": "9231938b-c8f6-487f-8f0a-33c8384b63ed"
+                },
+                {
+                    "description": "PTHパッド 14 [/FC_CPU_RW] (J3)",
+                    "pos": {
+                        "x": 46.19,
+                        "y": 17.54
+                    },
+                    "uuid": "987c63af-b3e3-497f-9b1e-608d71faddaa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 2 [/FC_CPU_RW] (R9)",
+                    "pos": {
+                        "x": 42.62,
+                        "y": 22.0
+                    },
+                    "uuid": "9231938b-c8f6-487f-8f0a-33c8384b63ed"
+                },
+                {
+                    "description": "PTHパッド D3 [/FC_CPU_RW] (U1)",
+                    "pos": {
+                        "x": 18.645,
+                        "y": 85.83
+                    },
+                    "uuid": "759408cf-09c7-4e64-9359-f93ec5e9e1c3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド 14 [/FC_CPU_RW] (J3)",
+                    "pos": {
+                        "x": 46.19,
+                        "y": 17.54
+                    },
+                    "uuid": "987c63af-b3e3-497f-9b1e-608d71faddaa"
+                },
+                {
+                    "description": "PTHパッド 1 [/FC_CPU_RW] (TP20)",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 4.0
+                    },
+                    "uuid": "4d6217c9-43ac-446a-aa61-9147832a3d0f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D10 [/FC_PPU_A12] (U1)",
+                    "pos": {
+                        "x": 28.805,
+                        "y": 83.29
+                    },
+                    "uuid": "ad34556f-49cf-4ba5-a139-7ffaf473f73d"
+                },
+                {
+                    "description": "PTHパッド 55 [/FC_PPU_A12] (J3)",
+                    "pos": {
+                        "x": 74.13,
+                        "y": 12.46
+                    },
+                    "uuid": "e537ae9c-1025-4b50-b7f9-06763840a7c2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D11 [/FC_PPU_A13] (U1)",
+                    "pos": {
+                        "x": 28.805,
+                        "y": 85.83
+                    },
+                    "uuid": "1cf6dffe-c100-4e10-9c35-e392d964d60d"
+                },
+                {
+                    "description": "PTHパッド 56 [/FC_PPU_A13] (J3)",
+                    "pos": {
+                        "x": 76.67,
+                        "y": 12.46
+                    },
+                    "uuid": "9daca7eb-1a3b-4d9c-9c6e-1fb106d5eefd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D12 [/FC_PPU_A13_N] (U1)",
+                    "pos": {
+                        "x": 31.345,
+                        "y": 83.29
+                    },
+                    "uuid": "a6c86dbf-9a93-4d5f-ab56-d4ca23229224"
+                },
+                {
+                    "description": "PTHパッド 49 [/FC_PPU_A13_N] (J3)",
+                    "pos": {
+                        "x": 58.89,
+                        "y": 12.46
+                    },
+                    "uuid": "40f8bf68-ddb3-4137-9b5a-55ce99728ca2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D23 [/FC_PPU_D1] (U1)",
+                    "pos": {
+                        "x": 44.045,
+                        "y": 85.83
+                    },
+                    "uuid": "fb01f824-8e38-439b-90b2-25e03e5f4773"
+                },
+                {
+                    "description": "PTHパッド 27 [/FC_PPU_D1] (J3)",
+                    "pos": {
+                        "x": 79.21,
+                        "y": 17.54
+                    },
+                    "uuid": "62002e2b-1c91-4a43-8ad3-0a6a960a9807"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D24 [/FC_PPU_D2] (U1)",
+                    "pos": {
+                        "x": 46.585,
+                        "y": 83.29
+                    },
+                    "uuid": "cd36d308-5f2a-462e-93e8-aee5af323fd6"
+                },
+                {
+                    "description": "PTHパッド 28 [/FC_PPU_D2] (J3)",
+                    "pos": {
+                        "x": 81.75,
+                        "y": 17.54
+                    },
+                    "uuid": "c110c786-4413-4a4f-82e0-29daa5d5a7ec"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D25 [/FC_PPU_D3] (U1)",
+                    "pos": {
+                        "x": 46.585,
+                        "y": 85.83
+                    },
+                    "uuid": "5a3a12be-c529-47aa-ae87-9ce64df0a7e3"
+                },
+                {
+                    "description": "PTHパッド 29 [/FC_PPU_D3] (J3)",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 17.54
+                    },
+                    "uuid": "dac4b194-4c8d-4aca-8371-5009ca5b78b2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D26 [/FC_PPU_D4] (U1)",
+                    "pos": {
+                        "x": 49.125,
+                        "y": 83.29
+                    },
+                    "uuid": "91db0095-a49e-4017-99bd-6777271cc7a1"
+                },
+                {
+                    "description": "PTHパッド 60 [/FC_PPU_D4] (J3)",
+                    "pos": {
+                        "x": 86.83,
+                        "y": 12.46
+                    },
+                    "uuid": "aab47cf5-17a9-40ea-b437-a7fa4f53a89d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D27 [/FC_PPU_D5] (U1)",
+                    "pos": {
+                        "x": 49.125,
+                        "y": 85.83
+                    },
+                    "uuid": "920b3771-6582-4c07-8604-1566224f0b41"
+                },
+                {
+                    "description": "PTHパッド 59 [/FC_PPU_D5] (J3)",
+                    "pos": {
+                        "x": 84.29,
+                        "y": 12.46
+                    },
+                    "uuid": "df05655d-56aa-48dd-b913-e597d1903225"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D28 [/FC_PPU_D6] (U1)",
+                    "pos": {
+                        "x": 51.665,
+                        "y": 83.29
+                    },
+                    "uuid": "273fdf96-fa6c-46e8-b8d9-4b5fc52af156"
+                },
+                {
+                    "description": "PTHパッド 58 [/FC_PPU_D6] (J3)",
+                    "pos": {
+                        "x": 81.75,
+                        "y": 12.46
+                    },
+                    "uuid": "7d96cec4-1f2e-49c1-b579-1d8ceb62012f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D29 [/FC_PPU_D7] (U1)",
+                    "pos": {
+                        "x": 51.665,
+                        "y": 85.83
+                    },
+                    "uuid": "cbcca767-25b9-4381-9036-7575425d8c96"
+                },
+                {
+                    "description": "PTHパッド 57 [/FC_PPU_D7] (J3)",
+                    "pos": {
+                        "x": 79.21,
+                        "y": 12.46
+                    },
+                    "uuid": "8f1ebbe0-ff4a-4e0d-9d96-49c77a063ffb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D50 [/FC_PPU_A11] (U1)",
+                    "pos": {
+                        "x": 54.205,
+                        "y": 57.89
+                    },
+                    "uuid": "d164851d-1dad-4a81-977c-bc6e87e4dae8"
+                },
+                {
+                    "description": "PTHパッド 54 [/FC_PPU_A11] (J3)",
+                    "pos": {
+                        "x": 71.59,
+                        "y": 12.46
+                    },
+                    "uuid": "387efb18-4fb9-4a33-8e85-f07302772b9a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D51 [/FC_PPU_A10] (U1)",
+                    "pos": {
+                        "x": 51.665,
+                        "y": 57.89
+                    },
+                    "uuid": "f09d517b-3bdd-4e39-a6ab-f466b2871a9a"
+                },
+                {
+                    "description": "PTHパッド 53 [/FC_PPU_A10] (J3)",
+                    "pos": {
+                        "x": 69.05,
+                        "y": 12.46
+                    },
+                    "uuid": "52654522-2565-4fb1-a95d-87e48efc777f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D52 [/FC_PPU_A9] (U1)",
+                    "pos": {
+                        "x": 54.205,
+                        "y": 60.43
+                    },
+                    "uuid": "0ec220e0-05ed-4648-883e-38ed712e9bc8"
+                },
+                {
+                    "description": "PTHパッド 52 [/FC_PPU_A9] (J3)",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 12.46
+                    },
+                    "uuid": "bf623d9d-d45f-4063-a153-09c0c9026e09"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTHパッド D53 [/FC_PPU_A8] (U1)",
+                    "pos": {
+                        "x": 51.665,
+                        "y": 60.43
+                    },
+                    "uuid": "ab9ecde3-91dd-4a40-880a-4ebc0cc93a8a"
+                },
+                {
+                    "description": "PTHパッド 51 [/FC_PPU_A8] (J3)",
+                    "pos": {
+                        "x": 63.97,
+                        "y": 12.46
+                    },
+                    "uuid": "d7e3a330-06b4-4b82-9584-a358ed9f2f9e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

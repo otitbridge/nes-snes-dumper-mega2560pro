@@ -5,7 +5,10 @@ import pcbnew as p
 from html import escape
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'hardware/fc_sfc/fc_sfc_dumper.kicad_pcb'
-if OUT.exists() and list(p.LoadBoard(str(OUT)).GetTracks()):raise SystemExit('Refuse to overwrite routed board')
+if OUT.exists():
+ existing=p.LoadBoard(str(OUT))
+ if list(existing.GetTracks()) or any(not z.GetIsRuleArea() for z in existing.Zones()):
+  raise SystemExit('Refuse to overwrite board with tracks or configured copper zones')
 def xy(x,y):return p.VECTOR2I(p.FromMM(x),p.FromMM(y))
 def mm(v):return p.ToMM(v.x),p.ToMM(v.y)
 tree=ET.parse(ROOT/'hardware/fc_sfc/reports/netlist.xml')
@@ -14,8 +17,8 @@ locations['J3']=locations.pop('FC_SLOT_CONCEPT')
 # Signal-proximate revision; low resistors may be beneath shell projections (user approved).
 locations.update(R8=[37,8],R11=[49,8],R12=[16,8],R9=[35,22],R13=[47,22],R10=[59,22],
  R2=[45,37],R3=[56,37],R1=[67,37],R4=[80,37],R5=[65,41],R6=[77,41],R7=[88,41],
- C1=[77.5,46],C2=[85,46],C3=[92.5,46],C4=[85,3],C5=[11.5,3],C6=[26,3])
-for i,x in enumerate([20,36,40,44,54,58,62,66,74,78],18):locations[f'TP{i}']=[x,3]
+ C1=[77.5,46],C2=[85,46],C3=[92.5,46],C4=[85,4],C5=[11.5,4],C6=[26,4])
+for i,x in enumerate([20,36,40,44,54,58,62,66,74,78],18):locations[f'TP{i}']=[x,4]
 b=p.BOARD();b.SetCopperLayerCount(4);b.GetDesignSettings().SetBoardThickness(p.FromMM(1.6))
 fps={}
 for comp in tree.findall('./components/comp'):
@@ -30,7 +33,7 @@ for comp in tree.findall('./components/comp'):
  b.Add(f);f.SetPosition(xy(*locations[ref]));f.Value().SetVisible(False)
  f.Reference().SetTextSize(xy(.8,.8));f.Reference().SetTextThickness(p.FromMM(.12));fps[ref]=f
  if ref.startswith('R'):f.Reference().SetPosition(xy(locations[ref][0]+3.81,locations[ref][1]))
- if ref in ['C4','C5','C6']:f.Reference().SetPosition(xy(locations[ref][0],6))
+ if ref in ['C4','C5','C6']:f.Reference().SetPosition(xy(locations[ref][0],7))
 # Connector labels are retained on fabrication layer where nearby low resistors occupy silk.
 for ref in ['J1','J3']:
  for item in fps[ref].GraphicalItems():
