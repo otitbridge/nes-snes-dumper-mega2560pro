@@ -9,7 +9,7 @@
 ## 現行成果物
 
 - [全部品配置SVG](../hardware/layout/fc_sfc_c100.svg)
-- [未配線KiCad PCB](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)：100×100mm、4層、板厚1.6mmは従来の暫定値。
+- 現行の同一基板は配線済み。配置時点の測定値は本書の座標表と配置DRCに記録している。[KiCad PCB](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)・[C100配線レビュー](fc_sfc_routing_review.md)
 - [ラベルSFC側の結線比較](../hardware/layout/fc_orientation_0.svg)／[ラベル上辺側の結線比較](../hardware/layout/fc_orientation_180.svg)
 - [全座標・比較値](studies/fc_sfc_full_placement.json)／[配置DRC](../hardware/fc_sfc/reports/placement_drc.json)
 

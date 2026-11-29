@@ -6,15 +6,15 @@
 
 ## FC／SFC兼用版の現行状態（2026-11-30）
 
-- 現行配置は[R/C/TP近傍配置](passive_placement_review.md)。前案637e9f1の右下集約を更新し、今回のユーザー指示で整理・保存する。
+- 配線済みC100は、J1/J3近傍に抵抗を置く採用配置を使用する。[R/C/TP近傍配置](passive_placement_review.md)
 - 100×100mm・4層、FC中心(50,15)、SFC中心(50,30)。FCラベル面はSFC側（0°）。中心間15mmと方向はユーザー採用済み。
 - 抵抗はJ1/J3近傍、FC用TP18～27は上辺の左から右へ連番。上辺余裕確保のためTP18～27・C4～C6をy=4mmへ更新済み。番号変更時の位置・信号同一という記録は採番時点のもの。J1の参照文字は本体中央(50,30)へ修正。
 - 51回路要素＋固定穴4個を配置。H1～H4は四隅のM3用NPTH径3.2mm、金具用径8mm領域。H1中心は(5,5)。
-- ERC0件。配線条件設定・GND面充填後はDRC違反0件、回路図不一致0件、未配線152件（設定前168件）。トラック・ビア0。製造承認ではない。
+- ERC 0件。配線・GND再充填後のKiCad検査はDRC違反0件、回路図不一致0件、未配線0件。全277電気パッドの割当とPCB上の接続を照合した。[配線レビュー](fc_sfc_routing_review.md)
 - [採用配線条件](fc_sfc_routing_rules.md)：外層信号／5V、内層2枚GND、公称1.6mm。信号0.20mm、電源0.50mm以上、サーマル0.25／0.30mmを設定済み。
 - 電気的同時接続防止、プローブ・工具空間、実機動作・最終製造データは未検証。物理確認は筐体で挿入が止まることまで。
 
-回路・BOMは[兼用フォルダ](../hardware/fc_sfc/README.md)、PCBは[未配線PCB](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)、図は[配置SVG](../hardware/layout/fc_sfc_c100.svg)。配線条件の設定は完了。次は配線作業。現在は設定・検査の区切りで停止。
+次は製造前の図面レビュー。配線図は両外層・5V経路・内層GNDを掲載し、配置図は部品位置の照合に使用する。[配線済みPCB](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線SVG](../hardware/layout/routed_c100.svg)・[配置SVG](../hardware/layout/fc_sfc_c100.svg)・[兼用版の回路・BOM](../hardware/fc_sfc/README.md)
 
 以下のSFC専用基準設計は2026-11-16の文書整理時点の記録です。配線成果の保存コミットは `cc5b919`。兼用版の追加決定は上記リンクと[成立性・進捗](fc_sfc_feasibility.md)を参照してください。
 
@@ -78,7 +78,7 @@ SFCカートリッジの張出しは、2026-11-29のユーザー再測定によ�
 
 ## 文書の優先関係
 
-兼用版の採用判断は本書冒頭と[成立性・採用仕様](fc_sfc_feasibility.md)、接続仕様は[FC接続仕様](fc_stage1_connections.md)、実際の回路・配線表・BOMは[hardware/fc_sfc](../hardware/fc_sfc/README.md)を参照します。兼用PCBは未作成です。
+兼用版の採用判断は本書冒頭にまとめています。回路・BOM・PCBは兼用フォルダに収録しています。[成立性・採用仕様](fc_sfc_feasibility.md)・[FC接続仕様](fc_stage1_connections.md)・[兼用版の設計ファイル](../hardware/fc_sfc/README.md)
 
 SFC専用C85の比較基準は[requirements](requirements.md)、[pinmap](../hardware/pinmap.csv)、[BOM](../hardware/bom.csv)、[選定表](stage3_parts.md)、[KiCad PCB](../hardware/schematic/sfc_dumper.kicad_pcb)です。兼用版の製作データと混用しないでください。不一致を見つけた場合は製造を進めず整合させます。
 
