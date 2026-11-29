@@ -1,5 +1,7 @@
 # SFC ROMダンパー — 現行資料の入口
 
+> 更新（2026-11-29）：[FCスロット実測仕様・番号・検査](docs/fc_slot_physical.md)を反映し、J3のフットプリント作成・割当を完了。寸法回答保留は解除。以下の約80mm・参照外形・フットプリント未割当は更新前の記録。C100図は旧仮配置であり、次は両方向の配線距離比較と配置・干渉検査。短手方向の樹脂位置は脚列中央でユーザー確認済み。
+
 **工程2「兼用回路図への反映」完了（2026-11-28）**：[閲覧用SVG](hardware/fc_sfc/preview/fc_sfc_dumper.svg)／[KiCad回路図](hardware/fc_sfc/fc_sfc_dumper.kicad_sch)／[BOM・配線表・検査記録](hardware/fc_sfc/README.md)。ERC 0件、全接続検査・ユーザー目視レビュー合格。次はFCスロットの現物確認・物理フットプリント・配置の確定。寸法回答保留は維持し、兼用PCBは未作成です。
 
 **FC／SFC兼用版の部品表は [hardware/fc_sfc/bom.csv](hardware/fc_sfc/bom.csv) です。** `hardware/bom.csv`はSFC専用C85の比較基準です。兼用版の数量は抵抗13本、100nFコンデンサ4個、4.7µFコンデンサ2個、FCスロット1個を含みます。

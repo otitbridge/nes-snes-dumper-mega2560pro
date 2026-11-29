@@ -25,6 +25,6 @@ class DualCircuitTests(unittest.TestCase):
                     n=net('FC_PPU_WR_N');n.remove(next(p for p in n.findall('node') if p.get('ref')=='R11'))
                 if fault=='audio_connected':ET.SubElement(net('GND'),'node',ref='J3',pin='45')
                 if fault=='jumper_closed':tree.find('./components/comp[@ref="JP2"]/value').text='CLOSED'
-                if fault=='invented_footprint':ET.SubElement(tree.find('./components/comp[@ref="J3"]'),'footprint').text='Unverified:FC60'
+                if fault=='invented_footprint':tree.find('./components/comp[@ref="J3"]/footprint').text='Unverified:FC60'
                 path=Path(tmp)/'netlist.xml';tree.write(path)
                 self.assertTrue(validate(path))

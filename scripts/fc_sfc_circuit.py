@@ -12,6 +12,7 @@ with (ROOT / 'hardware/pinmap.csv').open() as f:
     SFC = list(csv.DictReader(f))
 RESERVED = {'D8': 'EXP_WR_MCU', 'D7': 'EXP_REFRESH_MCU'}
 FP = dict(ASSIGNMENTS)
+FP['J3'] = 'FC60_Label_PosY'
 FP.update({f'R{i}': 'R_MFS25_P7.62' for i in range(8,14)})
 FP.update(C4='C_Murata_RDER71H104', C5='C_Murata_RDER71H104', C6='C_Murata_RDEC71H475')
 FP.update({f'TP{i}': 'TP_Plated_D0.8' for i in range(18,28)})
@@ -45,8 +46,8 @@ def bom_rows():
     for ref,template,where in [('C4','C1','J3-30'),('C5','C2','J3-31'),('C6','C3','J3 supply branch')]:
         item=deepcopy(templates[template]);item.update(ref=ref,placement=where);rows.append(item)
     item=deepcopy(templates['J1'])
-    item.update(ref='J3',value='FC 60 contacts',status='FOOTPRINT_PENDING',
-                notes='User-owned repair slot; mounting ears removed; length approx 80mm; physical numbering and remaining dimensions pending')
+    item.update(ref='J3',value='FC 60 contacts',status='FOOTPRINT_ASSIGNED_PLACEMENT_PENDING',
+                notes='User measured 83.3x9.3x14.6mm; pins 0.6x0.1mm length 4.6mm; pitch 2.54 row 5.08 drill 0.762 pad 1.524; label +Y library convention; PCB rotation pending; body transverse centering user confirmed')
     rows.append(item)
     for i,signal in enumerate(FC_TP,18):
         item=deepcopy(templates['TP12'])

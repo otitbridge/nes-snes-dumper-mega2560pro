@@ -2,16 +2,16 @@
 <export version="E">
   <design>
     <source>hardware/fc_sfc/fc_sfc_dumper.kicad_sch</source>
-    <date>2026-11-28T17:11:08</date>
+    <date>2026-11-29T23:25:58</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>FC / SFC ROM dumper - logical circuit</title>
         <company/>
         <rev>0.2-fc</rev>
-        <date>2026-11-28</date>
+        <date>2026-11-29</date>
         <source>fc_sfc_dumper.kicad_sch</source>
-        <comment number="1" value="J3 FOOTPRINT PENDING / NOT FOR MANUFACTURE"/>
+        <comment number="1" value="J3 FOOTPRINT ASSIGNED / PCB PENDING"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -253,15 +253,16 @@
       </units>
     </comp>
     <comp ref="J3">
-      <value>FC60 - PHYSICAL MAPPING PENDING</value>
+      <value>FC60 - LABEL +Y FOOTPRINT</value>
+      <footprint>Dumper:FC60_Label_PosY</footprint>
       <fields>
-        <field name="Status">FC PHYSICAL FOOTPRINT PENDING</field>
-        <field name="Footprint"/>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:FC60_Label_PosY</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Draft" part="FC60Logical" description=""/>
-      <property name="Status" value="FC PHYSICAL FOOTPRINT PENDING"/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
       <property name="Sheetname" value="fc_sfc_dumper"/>
       <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>

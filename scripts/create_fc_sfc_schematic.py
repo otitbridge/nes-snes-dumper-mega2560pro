@@ -1,4 +1,4 @@
-"""Generate the adopted FC/SFC schematic; FC physical footprint remains pending."""
+"""Generate the adopted FC/SFC schematic; FC footprint assigned; PCB placement pending."""
 import csv
 import json
 from pathlib import Path
@@ -56,7 +56,7 @@ def symbol(lib,ref,value,x,y):
  {prop('Reference',ref,x+7 if lib in ('R','C') else x,y-3 if lib in ('R','C') else y-10)}
  {prop('Value',value,x+12 if lib in ('R','C') else x,y+1 if lib in ('R','C') else y-6)}
  {prop('Footprint','Dumper:'+ASSIGNMENTS[ref] if ref in ASSIGNMENTS else '',x,y,True)}
- {prop('Status','FC PHYSICAL FOOTPRINT PENDING' if ref=='J3' else 'FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED',x,y,True)}
+ {prop('Status','FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED',x,y,True)}
  (instances (project "{NAME}" (path "/{uid('root')}" (reference {q(ref)}) (unit 1)))))''')
 def wire(x,y,xx,yy):items.append(f'(wire (pts (xy {x} {y}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid {uid(f"wire{x},{y},{xx},{yy}")}))')
 def label(net,x,y):items.append(f'(label {q(net)} (at {x} {y} 0) {effects(1,"(justify left bottom)")} (uuid {uid(f"label{net}{x},{y}")}))')
@@ -72,7 +72,7 @@ for i,r in enumerate(rows):
  y=round(50+i*3.81,4)
  if r['connection']=='nc' and not r.get('reservation'): items.append(f'(no_connect (at 299.92 {y}) (uuid {uid("nc"+r["slot_pin"])}))')
  else:wire(299.92,y,260,y);label(r['signal'],260,y)
-symbol('FC60Logical','J3','FC60 - PHYSICAL MAPPING PENDING',690.88,50)
+symbol('FC60Logical','J3','FC60 - LABEL +Y FOOTPRINT',690.88,50)
 for i,r in enumerate(FC):
  y=round(50+i*3.81,4);net=fc_net(r)
  if net is None:items.append(f'(no_connect (at 660.4 {y}) (uuid {uid("fcnc"+str(r["fc_pin"]))}))')
@@ -99,7 +99,7 @@ for i,(ref,left,right) in enumerate([('JP1','EXP_WR_MCU','CART_WR_N'),('JP2','EX
 for i,net in enumerate(TP_NETS[17:],18):
  x=500+((i-18)%5)*65;y=325+((i-18)//5)*45
  symbol('TP','TP'+str(i),net,x,y);wire(x,y+5.08,x,y+10.16);label(net,x,y+10.16)
-text('LOGICAL CIRCUIT / NOT FOR MANUFACTURE - J3 footprint and orientation pending',25,29,2)
+text('LOGICAL CIRCUIT / NOT FOR MANUFACTURE - J3 footprint assigned; PCB orientation pending',25,29,2)
 text('U1: 86 reference pads; ICSP pads isolated, ICSP socket DNP.',25,218)
 text('U1: 64 connected / 22 NC. USB USART0 reserved; Serial1/2 prohibited.',25,226)
 text('JP1 = D8; JP2 = D7. CPU controls = PE; PPU = PG; SFC = PH.',25,234)
@@ -108,7 +108,7 @@ text('R1-R13 / C1-C6: Akizuki THT; see bom.csv. TP and JP: plated pads only.',25
 text('Only one cartridge fitted; all power OFF before exchange. NROM read only.',250,565)
 text('C4 near J3-30; C5 near J3-31; C6 near FC supply branch. USB power path unverified.',250,575)
 s=f'''(kicad_sch (version 20250114) (generator "eeschema") (uuid {uid('root')}) (paper "A1")
-(title_block (title "FC / SFC ROM dumper - logical circuit") (date "2026-11-28") (rev "0.2-fc") (comment 1 "J3 FOOTPRINT PENDING / NOT FOR MANUFACTURE"))
+(title_block (title "FC / SFC ROM dumper - logical circuit") (date "2026-11-29") (rev "0.2-fc") (comment 1 "J3 FOOTPRINT ASSIGNED / PCB PENDING"))
 (lib_symbols {''.join(libs)})
 {chr(10).join(items)}
 )'''
@@ -120,7 +120,7 @@ OUT.mkdir(exist_ok=True)
 export_tables()
 (OUT/(NAME+'.kicad_sch')).write_text(snap_coords(s))
 (OUT/'Draft.kicad_sym').write_text('(kicad_symbol_lib (version 20250114) (generator "kicad_symbol_editor") '+snap_coords(''.join(libs).replace('"Draft:', '"'))+')')
-(OUT/'sym-lib-table').write_text('(sym_lib_table (version 7) (lib (name "Draft") (type "KiCad") (uri "${KIPRJMOD}/Draft.kicad_sym") (options "") (descr "Project logical symbols; no physical footprint mapping")))')
+(OUT/'sym-lib-table').write_text('(sym_lib_table (version 7) (lib (name "Draft") (type "KiCad") (uri "${KIPRJMOD}/Draft.kicad_sym") (options "") (descr "Project logical symbols; footprints assigned")))')
 (OUT/'fp-lib-table').write_text((ROOT/'hardware/schematic/fp-lib-table').read_text())
 if not (OUT/(NAME+'.kicad_pro')).exists():
  (OUT/(NAME+'.kicad_pro')).write_text(json.dumps({'meta':{'filename':NAME+'.kicad_pro','version':1}},indent=2)+'\n')

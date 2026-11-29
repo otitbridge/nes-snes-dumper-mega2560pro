@@ -1,6 +1,6 @@
 {
   "status": "STAGE2_COMPLETE_PCB_PENDING",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "components": 51,
   "u1_connected": 64,
   "u1_nc": 22,
@@ -12,15 +12,24 @@
     "reviewer": "USER",
     "date": "2026-11-28",
     "source": "目視レビュー　問題ないです",
-    "scope": "FC/SFC schematic SVG visual review only; physical fit, PCB, manufacturing approval and hardware operation excluded"
+    "scope": "FC/SFC schematic SVG visual review only; physical fit, PCB, manufacturing approval and hardware operation excluded; applies to 2026-11-28 schematic before footprint assignment"
   },
-  "fc_physical_footprint": "UNASSIGNED_PENDING_USER_MEASUREMENTS",
+  "fc_physical_footprint": "ASSIGNED_FC60_Label_PosY_PCB_ROTATION_PENDING",
   "files_sha256": {
-    "fc_sfc_dumper.kicad_sch": "87b8893698710f8847253aeb0cfad67c23127d67f45aa605b3e0dc9dc4cc1a49",
-    "bom.csv": "85f602884bbbf06c5ebe561b23b562a350a775118343cfed4dae1c52e7f3af24",
+    "fc_sfc_dumper.kicad_sch": "2c70dfe97b53ac662a31a4bc3f943069b13eae5d696a8a0bb7106f3fa63cfa5e",
+    "bom.csv": "ae8de0b55e145a5bbb5eba1f2bc9aa371d404b98b0321700a42ae5c084c006c4",
     "pinmap.csv": "a74895b36a05feeb1a507fd56b4bc06efb2fe05e06a0a791c7b5354b4673146f",
-    "reports/netlist.xml": "073fd63bf51dd8d7f017fb1f10fd5fbce3958722f860f394bb99d9119a4f8cf5",
-    "reports/erc.json": "aeb09812702809cbb3a3a35c3a913e8f8d42582eaaa7e0c17493a8630125fea9",
-    "preview/fc_sfc_dumper.svg": "d3a81f17d1e537c386a4e853860b9efb9e7485f29014f11e940d9f11085b4913"
+    "reports/netlist.xml": "f98c4332023ba6b387fc26bdc9e72e6e6e32dc813f94b4b6c28292afe32d052b",
+    "reports/erc.json": "3654ef63713fb2ae9f25c27bebd441ddf33b86be97566a71822f0c88b023239e",
+    "preview/fc_sfc_dumper.svg": "90cc66a1892fba0ba1b30178a902f78022b8a9f1bcc12abd3b04e16c956fbd54",
+    "../footprints/Dumper.pretty/FC60_Label_PosY.kicad_mod": "6ab72d6bdb5b8f2910cd9d272c4c636028254ad90b5e406b49f1fae683bf4b1e"
+  },
+  "footprint_validation": {
+    "date": "2026-11-29",
+    "pads": 60,
+    "fault_cases": 3,
+    "result": "PASS",
+    "body_transverse_centering": "USER_CONFIRMED_2026-11-29",
+    "pcb_placement": "PENDING"
   }
 }

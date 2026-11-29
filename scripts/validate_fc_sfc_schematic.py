@@ -57,6 +57,7 @@ def validate(path=TARGET):
     extras={'J3'}|{f'R{i}' for i in range(8,14)}|{'C4','C5','C6'}|{f'TP{i}' for i in range(18,28)}
     check(set(comps)==base_comps|extras,'Component inventory: expected 51')
     fp=dict(ASSIGNMENTS)
+    fp['J3']='FC60_Label_PosY'
     fp.update({f'R{i}':'R_MFS25_P7.62' for i in range(8,14)})
     fp.update(C4='C_Murata_RDER71H104',C5='C_Murata_RDER71H104',C6='C_Murata_RDEC71H475')
     fp.update({f'TP{i}':'TP_Plated_D0.8' for i in range(18,28)})
