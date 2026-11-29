@@ -1,5 +1,9 @@
 # 配置・配線図の索引
 
+[シルクとレジスト開口の確認図](c100_mask_silk_review.svg)は製造前レビュー用。実装面から見た表面の開口とシルクを表示する。[レビュー結果](../../docs/c100_preproduction_review.md)
+
+確認図の下部にGitHubのQRとURLを掲載。濃緑はレジスト色の仮表示で、淡色の円は開口位置を示す。
+
 FC／SFC兼用C100の現行配線図は **[routed_c100.svg](routed_c100.svg)** です。表裏を部品面から同じ向きで表示し、下段で5Vの分配とGND面を確認できます。部品位置の照合には配置図を使用します。[配置図](fc_sfc_c100.svg)・[KiCad基板](../fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線レビュー](../../docs/fc_sfc_routing_review.md)
 
 ## SFC専用C85の配線図と比較案

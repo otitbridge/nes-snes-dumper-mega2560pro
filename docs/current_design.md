@@ -6,6 +6,10 @@
 
 ## FC／SFC兼用版の現行状態（2026-11-30）
 
+製造前レビューを実施し、配線・配置・シルク・開口に修正を要する不具合は検出されなかった。次は製造データの出力と確認。FCスロット穴の適合余裕と、BOMの旧状態記載をレビューに記録した。[製造前レビュー](c100_preproduction_review.md)
+
+ユーザー指定のGitHub URLをQRコードと2行の文字で表面下部へ追加。QRは余白込み18.04mm角、濃色レジストと白シルクを想定。KiCad出力からの復号と追加後DRCは合格。[QR配置・検証記録](c100_preproduction_review.md#githubのqrコードとurl追加)
+
 - 配線済みC100は、J1/J3近傍に抵抗を置く採用配置を使用する。[R/C/TP近傍配置](passive_placement_review.md)
 - 100×100mm・4層、FC中心(50,15)、SFC中心(50,30)。FCラベル面はSFC側（0°）。中心間15mmと方向はユーザー採用済み。
 - 抵抗はJ1/J3近傍、FC用TP18～27は上辺の左から右へ連番。上辺余裕確保のためTP18～27・C4～C6をy=4mmへ更新済み。番号変更時の位置・信号同一という記録は採番時点のもの。J1の参照文字は本体中央(50,30)へ修正。
@@ -14,7 +18,7 @@
 - [採用配線条件](fc_sfc_routing_rules.md)：外層信号／5V、内層2枚GND、公称1.6mm。信号0.20mm、電源0.50mm以上、サーマル0.25／0.30mmを設定済み。
 - 電気的同時接続防止、プローブ・工具空間、実機動作・最終製造データは未検証。物理確認は筐体で挿入が止まることまで。
 
-次は製造前の図面レビュー。配線図は両外層・5V経路・内層GNDを掲載し、配置図は部品位置の照合に使用する。[配線済みPCB](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線SVG](../hardware/layout/routed_c100.svg)・[配置SVG](../hardware/layout/fc_sfc_c100.svg)・[兼用版の回路・BOM](../hardware/fc_sfc/README.md)
+製造前レビューは実施済み。次は製造データの出力と確認。配線図は両外層・5V経路・内層GNDを掲載し、配置図は部品位置の照合に使用する。[配線済みPCB](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線SVG](../hardware/layout/routed_c100.svg)・[配置SVG](../hardware/layout/fc_sfc_c100.svg)・[兼用版の回路・BOM](../hardware/fc_sfc/README.md)
 
 以下のSFC専用基準設計は2026-11-16の文書整理時点の記録です。配線成果の保存コミットは `cc5b919`。兼用版の追加決定は上記リンクと[成立性・進捗](fc_sfc_feasibility.md)を参照してください。
 

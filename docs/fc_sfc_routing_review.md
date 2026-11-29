@@ -1,6 +1,6 @@
 # FC／SFC兼用 C100 配線レビュー
 
-2026-11-30。100×100mm、板厚1.6mm、4層の兼用基板を配線した。KiCad 10.0.6でGND面を再充填し、**未配線0件、DRC違反0件、回路図との不一致0件**を確認した。設計段階の次の確認点は製造前の図面レビュー。[配線済みKiCad基板](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線図SVG](../hardware/layout/routed_c100.svg)・[KiCad DRC](../hardware/fc_sfc/reports/routed_drc.json)
+2026-11-30。100×100mm、板厚1.6mm、4層の兼用基板を配線した。KiCad 10.0.6でGND面を再充填し、**未配線0件、DRC違反0件、回路図との不一致0件**を確認した。製造前レビューの結果は[確認記録](c100_preproduction_review.md)に記載した。[配線済みKiCad基板](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線図SVG](../hardware/layout/routed_c100.svg)・[KiCad DRC](../hardware/fc_sfc/reports/routed_drc.json)
 
 ## 配置と接続
 
