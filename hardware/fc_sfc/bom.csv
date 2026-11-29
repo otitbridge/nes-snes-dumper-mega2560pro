@@ -36,10 +36,10 @@ J3,connector,FC 60 contacts,1,piece,THT,,,,,,,,HAND,,FOOTPRINT_ASSIGNED_PLACEMEN
 TP18,expansion_point,FC M2,1,piece,THT,,,,,FC_M2,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
 TP19,expansion_point,FC ROMSEL_N,1,piece,THT,,,,,FC_ROMSEL_N,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
 TP20,expansion_point,FC CPU_RW,1,piece,THT,,,,,FC_CPU_RW,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
-TP21,expansion_point,FC PPU_RD_N,1,piece,THT,,,,,FC_PPU_RD_N,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP21,expansion_point,FC IRQ_N,1,piece,THT,,,,,FC_IRQ_N,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
 TP22,expansion_point,FC PPU_WR_N,1,piece,THT,,,,,FC_PPU_WR_N,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
-TP23,expansion_point,FC IRQ_N,1,piece,THT,,,,,FC_IRQ_N,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
-TP24,expansion_point,FC PPU_D0,1,piece,THT,,,,,FC_PPU_D0,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
-TP25,expansion_point,FC PPU_A0,1,piece,THT,,,,,CART_A16,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
-TP26,expansion_point,FC CIRAM_A10,1,piece,THT,,,,,FC_CIRAM_A10,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
-TP27,expansion_point,FC CIRAM_CE_N,1,piece,THT,,,,,FC_CIRAM_CE_N,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP23,expansion_point,FC PPU_RD_N,1,piece,THT,,,,,FC_PPU_RD_N,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP24,expansion_point,FC CIRAM_A10,1,piece,THT,,,,,FC_CIRAM_A10,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP25,expansion_point,FC CIRAM_CE_N,1,piece,THT,,,,,FC_CIRAM_CE_N,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP26,expansion_point,FC PPU_A0,1,piece,THT,,,,,CART_A16,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only
+TP27,expansion_point,FC PPU_D0,1,piece,THT,,,,,FC_PPU_D0,,FC area; pending,HAND,,PAD_ONLY,Plated hole 0.8mm; land 1.8mm; footprint assigned; no fitted part; future wire connection only

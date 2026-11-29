@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/fc_sfc/fc_sfc_dumper.kicad_sch</source>
-    <date>2026-11-29T23:25:58</date>
+    <date>2026-11-30T00:30:56</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -1177,7 +1177,7 @@
       </units>
     </comp>
     <comp ref="TP21">
-      <value>FC_PPU_RD_N</value>
+      <value>FC_IRQ_N</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
@@ -1225,7 +1225,7 @@
       </units>
     </comp>
     <comp ref="TP23">
-      <value>FC_IRQ_N</value>
+      <value>FC_PPU_RD_N</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
@@ -1249,7 +1249,7 @@
       </units>
     </comp>
     <comp ref="TP24">
-      <value>FC_PPU_D0</value>
+      <value>FC_CIRAM_A10</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
@@ -1273,7 +1273,7 @@
       </units>
     </comp>
     <comp ref="TP25">
-      <value>CART_A16</value>
+      <value>FC_CIRAM_CE_N</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
@@ -1297,7 +1297,7 @@
       </units>
     </comp>
     <comp ref="TP26">
-      <value>FC_CIRAM_A10</value>
+      <value>CART_A16</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
@@ -1321,7 +1321,7 @@
       </units>
     </comp>
     <comp ref="TP27">
-      <value>FC_CIRAM_CE_N</value>
+      <value>FC_PPU_D0</value>
       <footprint>Dumper:TP_Plated_D0.8</footprint>
       <fields>
         <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
@@ -1861,7 +1861,7 @@
     <net code="18" name="/CART_A16" class="Default">
       <node ref="J1" pin="41" pinfunction="CART_A16_41" pintype="input"/>
       <node ref="J3" pin="25" pinfunction="PPU_A0_25" pintype="input"/>
-      <node ref="TP25" pin="1" pintype="passive"/>
+      <node ref="TP26" pin="1" pintype="passive"/>
       <node ref="TP9" pin="1" pintype="passive"/>
       <node ref="U1" pin="D49" pinfunction="D49_D49" pintype="output"/>
     </net>
@@ -1999,12 +1999,12 @@
     </net>
     <net code="45" name="/FC_CIRAM_A10" class="Default">
       <node ref="J3" pin="18" pinfunction="CIRAM_A10_18" pintype="tri_state"/>
-      <node ref="TP26" pin="1" pintype="passive"/>
+      <node ref="TP24" pin="1" pintype="passive"/>
       <node ref="U1" pin="D19" pinfunction="D19_D19" pintype="input"/>
     </net>
     <net code="46" name="/FC_CIRAM_CE_N" class="Default">
       <node ref="J3" pin="48" pinfunction="CIRAM_CE_N_48" pintype="tri_state"/>
-      <node ref="TP27" pin="1" pintype="passive"/>
+      <node ref="TP25" pin="1" pintype="passive"/>
       <node ref="U1" pin="D38" pinfunction="D38_D38" pintype="input"/>
     </net>
     <net code="47" name="/FC_CPU_RW" class="Default">
@@ -2016,7 +2016,7 @@
     <net code="48" name="/FC_IRQ_N" class="Default">
       <node ref="J3" pin="15" pinfunction="IRQ_N_15" pintype="tri_state"/>
       <node ref="R13" pin="2" pintype="passive"/>
-      <node ref="TP23" pin="1" pintype="passive"/>
+      <node ref="TP21" pin="1" pintype="passive"/>
       <node ref="U1" pin="D18" pinfunction="D18_D18" pintype="input"/>
     </net>
     <net code="49" name="/FC_M2" class="Default">
@@ -2055,7 +2055,7 @@
     </net>
     <net code="57" name="/FC_PPU_D0" class="Default">
       <node ref="J3" pin="26" pinfunction="PPU_D0_26" pintype="tri_state"/>
-      <node ref="TP24" pin="1" pintype="passive"/>
+      <node ref="TP27" pin="1" pintype="passive"/>
       <node ref="U1" pin="D22" pinfunction="D22_D22" pintype="input"/>
     </net>
     <net code="58" name="/FC_PPU_D1" class="Default">
@@ -2089,7 +2089,7 @@
     <net code="65" name="/FC_PPU_RD_N" class="Default">
       <node ref="J3" pin="17" pinfunction="PPU_RD_N_17" pintype="input"/>
       <node ref="R10" pin="2" pintype="passive"/>
-      <node ref="TP21" pin="1" pintype="passive"/>
+      <node ref="TP23" pin="1" pintype="passive"/>
       <node ref="U1" pin="D41" pinfunction="D41_D41" pintype="output"/>
     </net>
     <net code="66" name="/FC_PPU_WR_N" class="Default">

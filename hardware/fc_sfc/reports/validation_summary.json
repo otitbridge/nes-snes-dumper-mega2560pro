@@ -1,6 +1,6 @@
 {
   "status": "STAGE2_COMPLETE_PCB_PENDING",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "components": 51,
   "u1_connected": 64,
   "u1_nc": 22,
@@ -16,12 +16,12 @@
   },
   "fc_physical_footprint": "ASSIGNED_FC60_Label_PosY_PCB_ROTATION_PENDING",
   "files_sha256": {
-    "fc_sfc_dumper.kicad_sch": "2c70dfe97b53ac662a31a4bc3f943069b13eae5d696a8a0bb7106f3fa63cfa5e",
-    "bom.csv": "ae8de0b55e145a5bbb5eba1f2bc9aa371d404b98b0321700a42ae5c084c006c4",
+    "fc_sfc_dumper.kicad_sch": "82d2093d094b181f7636e315a3d3cb7bb38dca0e932a9fca33d2ff03f95e84e0",
+    "bom.csv": "04975a6b557865581bed6a60e1004c9a775cbb69e9ecbdb196a76b08d3b168b6",
     "pinmap.csv": "a74895b36a05feeb1a507fd56b4bc06efb2fe05e06a0a791c7b5354b4673146f",
-    "reports/netlist.xml": "f98c4332023ba6b387fc26bdc9e72e6e6e32dc813f94b4b6c28292afe32d052b",
-    "reports/erc.json": "3654ef63713fb2ae9f25c27bebd441ddf33b86be97566a71822f0c88b023239e",
-    "preview/fc_sfc_dumper.svg": "90cc66a1892fba0ba1b30178a902f78022b8a9f1bcc12abd3b04e16c956fbd54",
+    "reports/netlist.xml": "0fdcb919545aacdbdbcd5fd66dc986b067c2e2aff6f195b02e215e33f2d71746",
+    "reports/erc.json": "ef10ca226039dc9e442b3c2d73c1d49ae2c1dc34023ea085feb2042743806c7e",
+    "preview/fc_sfc_dumper.svg": "ae7910fcde099a4a2a00fdb1ce14408619c095868b8a4439c8ae44cf15bb83d3",
     "../footprints/Dumper.pretty/FC60_Label_PosY.kicad_mod": "6ab72d6bdb5b8f2910cd9d272c4c636028254ad90b5e406b49f1fae683bf4b1e"
   },
   "footprint_validation": {
@@ -31,5 +31,6 @@
     "result": "PASS",
     "body_transverse_centering": "USER_CONFIRMED_2026-11-29",
     "pcb_placement": "PENDING"
-  }
+  },
+  "tp_numbering": "TP18-27 left to right; same signal locations; user adopted 2026-11-30"
 }

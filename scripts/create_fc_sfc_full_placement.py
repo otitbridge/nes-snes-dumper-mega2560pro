@@ -11,9 +11,11 @@ def mm(v):return p.ToMM(v.x),p.ToMM(v.y)
 tree=ET.parse(ROOT/'hardware/fc_sfc/reports/netlist.xml')
 locations=json.loads((ROOT/'docs/studies/fc_sfc_c100_positions.json').read_text())['positions_mm']
 locations['J3']=locations.pop('FC_SLOT_CONCEPT')
-for i in range(6):locations[f'R{i+8}']=[62+12*(i%3),84+5*(i//3)]
-for i in range(10):locations[f'TP{i+18}']=[58+3.3*i,96]
-locations.update(C4=[80,3],C5=[15,3],C6=[65,3])
+# Signal-proximate revision; low resistors may be beneath shell projections (user approved).
+locations.update(R8=[37,8],R11=[49,8],R12=[16,8],R9=[35,22],R13=[47,22],R10=[59,22],
+ R2=[45,37],R3=[56,37],R1=[67,37],R4=[80,37],R5=[65,41],R6=[77,41],R7=[88,41],
+ C1=[77.5,46],C2=[85,46],C3=[92.5,46],C4=[85,3],C5=[11.5,3],C6=[26,3])
+for i,x in enumerate([20,36,40,44,54,58,62,66,74,78],18):locations[f'TP{i}']=[x,3]
 b=p.BOARD();b.SetCopperLayerCount(4);b.GetDesignSettings().SetBoardThickness(p.FromMM(1.6))
 fps={}
 for comp in tree.findall('./components/comp'):
@@ -27,7 +29,14 @@ for comp in tree.findall('./components/comp'):
  f.SetReference(ref);f.SetValue(comp.findtext('value'));f.SetPath(p.KIID_PATH('/'+comp.findtext('tstamps')))
  b.Add(f);f.SetPosition(xy(*locations[ref]));f.Value().SetVisible(False)
  f.Reference().SetTextSize(xy(.8,.8));f.Reference().SetTextThickness(p.FromMM(.12));fps[ref]=f
+ if ref.startswith('R'):f.Reference().SetPosition(xy(locations[ref][0]+3.81,locations[ref][1]))
  if ref in ['C4','C5','C6']:f.Reference().SetPosition(xy(locations[ref][0],6))
+# Connector labels are retained on fabrication layer where nearby low resistors occupy silk.
+for ref in ['J1','J3']:
+ for item in fps[ref].GraphicalItems():
+  if isinstance(item,p.PCB_TEXT) and 'LABEL' in item.GetText():item.SetLayer(p.F_Fab)
+fps['J3'].Reference().SetPosition(xy(30,15))
+fps['J1'].Reference().SetPosition(xy(50,30))
 for net in tree.findall('./nets/net'):
  n=p.NETINFO_ITEM(b,net.get('name'));b.Add(n)
  for node in net.findall('node'):
@@ -79,7 +88,7 @@ def svg(angle,wires=False):
   for a in f.Pads():
    x,y=mm(a.GetPosition());r=p.ToMM(a.GetSize().x)/2;dr=p.ToMM(a.GetDrillSize().x)/2
    out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#b88b34"/><circle cx="{x}" cy="{y}" r="{dr}" fill="white"/>')
-  x,y=locations[ref];text(x+(3.81 if ref.startswith('R') else 0), y-2 if ref not in ['U1','J1','J3'] else y,ref)
+  x,y=mm(f.Reference().GetPosition());text(x,y,ref,1.1)
  if wires:
   for a,c,_ in pairs:
    x,y=coord('J3',a);xx,yy=coord('U1',c);out.append(f'<path d="M{x},{y} L{xx},{yy}" stroke="#3578a5" opacity=".35" stroke-width=".15"/>')
@@ -87,6 +96,6 @@ def svg(angle,wires=False):
  out.append('</svg>');return '\n'.join(out)+'\n'
 for angle in [0,180]:(ROOT/f'hardware/layout/fc_orientation_{angle}.svg').write_text(svg(angle,True))
 (ROOT/'hardware/layout/fc_sfc_c100.svg').write_text(svg(selected['angle']))
-report=dict(status='ALL_PARTS_PLACED_UNROUTED',positions_mm=locations,comparison=metrics,selected=selected,method='Sum of direct FC-to-Mega GPIO pad distances; not routed length; no power/NC',copper_layers=4,parts=55,tracks=0,electrical_exclusion='UNVERIFIED')
+report=dict(status='PASSIVES_RELOCATED_TP_RENUMBERED_UNROUTED',positions_mm=locations,comparison=metrics,selected=selected,method='Sum of direct FC-to-Mega GPIO pad distances; not routed length; no power/NC',copper_layers=4,parts=55,tracks=0,electrical_exclusion='UNVERIFIED')
 (ROOT/'docs/studies/fc_sfc_full_placement.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(metrics));print('PASS: 55 footprints, exact pad nets, 4 layers, no tracks')

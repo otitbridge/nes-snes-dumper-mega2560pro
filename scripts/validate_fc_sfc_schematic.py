@@ -37,8 +37,8 @@ def validate(path=TARGET):
             expected[net].add((r['bias_ref'],'2'))
     for ref in ['C4','C5','C6']:
         expected['+5V'].add((ref,'1'));expected['GND'].add((ref,'2'))
-    for i,s in enumerate(['M2','ROMSEL_N','CPU_RW','PPU_RD_N','PPU_WR_N','IRQ_N',
-                           'PPU_D0','PPU_A0','CIRAM_A10','CIRAM_CE_N'],18):
+    for i,s in enumerate(['M2','ROMSEL_N','CPU_RW','IRQ_N','PPU_WR_N','PPU_RD_N',
+                           'CIRAM_A10','CIRAM_CE_N','PPU_A0','PPU_D0'],18):
         expected[signals[s]].add(('TP'+str(i),'1'))
     actual={};actual_nc=set();seen=set()
     for net in tree.findall('./nets/net'):

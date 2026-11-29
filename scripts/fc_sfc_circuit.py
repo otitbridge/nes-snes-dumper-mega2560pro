@@ -22,8 +22,8 @@ def fc_net(row):
     if row['connection']=='nc': return None
     return row['sfc_signal'] if row['sfc_signal']!='FC only' else 'FC_'+row['signal']
 
-FC_TP = ['M2','ROMSEL_N','CPU_RW','PPU_RD_N','PPU_WR_N','IRQ_N',
-         'PPU_D0','PPU_A0','CIRAM_A10','CIRAM_CE_N']
+FC_TP = ['M2','ROMSEL_N','CPU_RW','IRQ_N','PPU_WR_N','PPU_RD_N',
+         'CIRAM_A10','CIRAM_CE_N','PPU_A0','PPU_D0']
 FC_BY_SIGNAL = {r['signal']:r for r in FC}
 BASE_TP = ['+5V','GND','CART_RD_N','CART_CS_N','CART_RESET_N','CART_WR_N',
            'CART_A0','CART_A8','CART_A16','CART_D0','CART_D7',
