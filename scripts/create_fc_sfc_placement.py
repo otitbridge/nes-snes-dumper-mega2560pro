@@ -104,7 +104,7 @@ notes=[
 for i,s in enumerate(notes):text(116,3+i*3.65,s,1.65)
 text(0,111,'FC moved +10 mm / shell stop confirmed / electrical exclusion NOT verified / no routing.',1.8,'#a33333')
 svg='<svg xmlns="http://www.w3.org/2000/svg" width="1472" height="1064" viewBox="-12 -15 184 133" font-family="Arial,sans-serif">\n'+'\n'.join(out)+'\n</svg>\n'
-dest=ROOT/'hardware/layout/fc_sfc_c100.svg';dest.write_text(svg)
+dest=ROOT/'hardware/layout/fc_sfc_c100_dimensions.svg';dest.write_text(svg)
 (ROOT/'docs/studies/fc_sfc_c100_positions.json').write_text(json.dumps(dict(status='CONCEPT_NOT_PCB',board_mm=[100,100],fc_body_width_mm=9.3,geometry_mm=dict(fc_body=[83.3,9.3,14.6],fc_lead=4.6,fc_shell_bottom=4.6,fc_shell_y_reference=[6.7,23.6],sfc_body=[96,9,13.8],sfc_lead=5.8,sfc_shell_bottom=3.2,sfc_shell_y=[21.8,41.6]),checks=dict(fc_body_to_board_top=10.35,fc_body_to_bolt_envelope=round(hypot(3.35,5.35)-4,4),slot_center_spacing=15,shell_stop='USER_CONFIRMED',electrical_exclusion='UNVERIFIED',sfc_shell_to_u1=6.4,fc_rotation='UNSELECTED',shell_long_axis_width='UNKNOWN',fc_shell_center_alignment='ASSUMED'),positions_mm=positions),indent=2)+'\n')
 assert positions['J1']==[50,30] and positions['U1']==[1.5,49]
 assert positions['H3']==[5,95] and positions['H4']==[95,95]
