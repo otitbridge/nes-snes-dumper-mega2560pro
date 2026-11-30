@@ -31,6 +31,32 @@ def position(item):
     return point_mm(item.GetPosition())
 
 
+def check_prototyping(board, footprint):
+    require(footprint.GetFPIDAsString() == "Dumper:Proto_30x4_P2.54_D0.8" and
+            footprint.IsBoardOnly() and footprint.IsExcludedFromBOM() and
+            footprint.IsExcludedFromPosFiles(), "Prototype footprint attributes changed")
+    require(position(footprint) == (12, 90) and footprint.GetOrientationDegrees() == 0,
+            "Prototype footprint moved")
+    pads = {pad.GetNumber(): pad for pad in footprint.Pads()}
+    require(set(pads) == {str(i) for i in range(1, 121)}, "Expected 120 independent pads")
+    connections = board.GetConnectivity()
+    for i in range(120):
+        pad = pads[str(i + 1)]
+        expected = (12 + (i % 30) * 2.54, 90 + (i // 30) * 2.54)
+        require(math.dist(position(pad), expected) < 1e-6 and pad.GetNetCode() == 0 and
+                pad.GetAttribute() == pcb.PAD_ATTRIB_PTH and
+                pad.GetShape() == pcb.PAD_SHAPE_CIRCLE and
+                point_mm(pad.GetSize()) == (1.8, 1.8) and
+                point_mm(pad.GetDrillSize()) == (.8, .8),
+                f"Prototype pad geometry or net differs at {i + 1}")
+        require(all(pad.IsOnLayer(layer) for layer in LAYERS + PLANES + (pcb.F_Mask, pcb.B_Mask)),
+                f"Prototype pad layer differs at {i + 1}")
+        require(not any(item.m_Uuid != pad.m_Uuid for item in connections.GetConnectedItems(pad)),
+                f"Prototype pad {i + 1} touches other copper")
+        require(not any(connections.IsConnectedOnLayer(pad, layer) for layer in PLANES),
+                f"Prototype pad {i + 1} touches a ground plane")
+
+
 def check_pads(board):
     expected = {
         (node.get("ref"), node.get("pin")): net.get("name")
@@ -39,6 +65,8 @@ def check_pads(board):
     }
     locations = json.loads(PLACEMENT.read_text())["positions_mm"]
     parts = {f.GetReference(): f for f in board.GetFootprints()}
+    require("PROTO1" in parts, "Prototype area missing")
+    check_prototyping(board, parts.pop("PROTO1"))
     require(parts.keys() == locations.keys(), "Footprint set changed")
     for ref, fp in parts.items():
         require(math.dist(position(fp), locations[ref]) < 1e-6, f"{ref} moved")
@@ -267,6 +295,7 @@ def main():
         "kicad_version": drc["kicad_version"],
         "footprints": len(list(board.GetFootprints())),
         "schematic_pads_checked": sum(map(len, pads.values())),
+        "independent_prototyping_pads_checked": 120,
         "supply_pads_checked": len(pads["/+5V"]),
         "filled_ground_area_mm2": check_planes(board),
         "gnd_pads_on_both_planes": len(pads["/GND"]),

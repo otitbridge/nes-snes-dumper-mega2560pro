@@ -1,14 +1,15 @@
 {
-  "board_sha256": "6561f4caebe5bd425713f1919dc20c572abaed4b2b18a34ee2845d2981c67992",
+  "board_sha256": "54d1255dcaaa091f9d08872733d3c7e6ed1a282049299512a1fa5bce526a7368",
   "project_sha256": "67b8826fa80f5ca558db694724de3a01dd98aa1d9181ded57fc39deda6d4115c",
   "design_rules_sha256": "388be92415ecf5951becb1bd15dac09610dd64e245a7729e32c1efaf5d7f2af4",
   "kicad_version": "10.0.6",
-  "footprints": 55,
+  "footprints": 56,
   "schematic_pads_checked": 277,
+  "independent_prototyping_pads_checked": 120,
   "supply_pads_checked": 22,
   "filled_ground_area_mm2": {
-    "In1.Cu": 8470.32,
-    "In2.Cu": 8470.32
+    "In1.Cu": 8012.81,
+    "In2.Cu": 8012.81
   },
   "gnd_pads_on_both_planes": 17,
   "track_segments_by_layer": {
@@ -20,7 +21,7 @@
     "0.5": 39,
     "0.8": 19
   },
-  "length_mm": 6515.57,
+  "length_mm": 6515.5,
   "copper_length_mm_by_net_including_branches": {
     "/+5V": 411.02,
     "/CART_A0": 204.46,
@@ -74,7 +75,7 @@
     "/FC_PPU_A10": 58.12,
     "/FC_PPU_A11": 55.34,
     "/FC_PPU_A12": 126.89,
-    "/FC_PPU_A13": 149.34,
+    "/FC_PPU_A13": 149.27,
     "/FC_PPU_A13_N": 152.5,
     "/FC_PPU_A8": 55.07,
     "/FC_PPU_A9": 136.3,

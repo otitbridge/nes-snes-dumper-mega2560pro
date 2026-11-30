@@ -1,10 +1,12 @@
 # C100製造前レビュー
 
+後続変更で下側120穴を追加し、QR・URLをMega右側へ移動した。再配線後のDRC・ランド独立・QR読取りは合格。以下の初回レビュー時の281パッド・QR座標は変更前の記録。[追加後の検査](c100_proto_area_review.md)・[最新シルク図](../hardware/layout/c100_mask_silk_review.svg)
+
 2026-11-30。対象はコミット `972358e` のFC／SFC兼用PCB。配線、GND面、穴、レジスト、シルクと採用寸法をレビューした。図面上で修正を要する配線・配置の不具合は検出されなかった。製造データ出力へ進める状態と評価する。購入資料には旧状態の記載が残り、発注準備で修正が必要。
 
 [現行設計台帳](current_design.md)・[配線レビュー](fc_sfc_routing_review.md)・[シルクと開口の確認図](../hardware/layout/c100_mask_silk_review.svg)
 
-## GitHubのQRコードとURL追加
+## GitHubのQRコードとURL追加（初回配置の履歴）
 
 ユーザー指定の `https://github.com/otitbridge/nes-snes-dumper-mega2560pro` を符号化し、表面シルクに追加した。QRはVersion 4、誤り訂正M、33×33セル。1セル0.44mm、周囲4セル分の余白を含む外形18.04mm角で、左上(60,81.2)mmに配置した。基板下端まで0.76mmの余裕がある。URL文字は高さ1.0mm、線幅0.15mmで、(12,91)mmと(12,94)mmから2行に分けて表示する。
 

@@ -1,5 +1,7 @@
 # FC／SFC兼用版 C100 の回路とPCB
 
+下側120穴のユニバーサル領域 `PROTO1` と、Mega右側のQR・URLを本PCBに反映済み。120ランドは独立した基板加工要素。追加後のDRC違反・未配線・回路図不一致は0件。[追加領域の検査](../../docs/c100_proto_area_review.md)
+
 2026-11-30。100×100mm、4層の基板を配線した。未配線0件、DRC違反0件、回路図との不一致0件。51回路要素と4固定穴は採用配置と同じ座標・向き。次は製造前の図面レビュー。[配線レビュー](../../docs/fc_sfc_routing_review.md)
 
 FCラベル面はSFC側、スロット中心間は15mm。TP18～27とC4～C6はy=4mmとし、TP文字の上端余裕を約1.15mm確保した。配置SVGと実寸PDFは部品位置の照合に使用する。[配置レビュー](../../docs/passive_placement_review.md)・[FCスロット実測](../../docs/fc_slot_physical.md)
