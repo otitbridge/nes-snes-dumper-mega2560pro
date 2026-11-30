@@ -1,6 +1,16 @@
 # 配置・配線図の索引
 
-[現行設計](../../docs/current_design.md)は100×85mm・4層のC85です。**最新は[routed_c85.svg](routed_c85.svg)**。KiCad PCBが実配置・配線の正本です。
+下側120穴とMega右側のQR・URLを本PCBへ反映済み。現行の[配置図](fc_sfc_c100.svg)・[配線図](routed_c100.svg)・[シルク図](c100_mask_silk_review.svg)を更新した。[配置検討図](c100_proto_area_proposal.svg)は採用位置の検討記録。[配置検証](../../docs/c100_proto_area_review.md)
+
+[変更対象配線だけの図](c100_proto_reroute.svg)はFC PPU A13の全経路を表示し、変更した下辺の3区間を橙色で示す。右側は追加ランドとの間隔の拡大図。`scripts/export_c100_proto_reroute.py` で本PCBから生成する。
+
+[シルクとレジスト開口の確認図](c100_mask_silk_review.svg)は製造前レビュー用。実装面から見た表面の開口とシルクを表示する。[レビュー結果](../../docs/c100_preproduction_review.md)
+
+確認図のMega右側にGitHubのQRとURLを掲載。濃緑はレジスト色の仮表示で、淡色の円は開口位置を示す。
+
+FC／SFC兼用C100の現行配線図は **[routed_c100.svg](routed_c100.svg)** です。表裏を部品面から同じ向きで表示し、下段で5Vの分配とGND面を確認できます。部品位置の照合には配置図を使用します。[配置図](fc_sfc_c100.svg)・[KiCad基板](../fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線レビュー](../../docs/fc_sfc_routing_review.md)
+
+## SFC専用C85の配線図と比較案
 
 | 図 | 状態・用途 |
 |---|---|
@@ -21,3 +31,5 @@
 生成スクリプトの旧A/C/C65図を再生成しても現行PCBにはなりません。配線済みPCBを配置生成で上書きしないでください。SVG標準、明示指示なしにPNGは生成しません。
 
 [整理前の検討記録](../../docs/history/hardware/layout/README.md)
+
+既存のA4実寸PDFは120穴追加前の配置記録。現行位置の照合には上記の配置SVGまたは本PCBを使用する。

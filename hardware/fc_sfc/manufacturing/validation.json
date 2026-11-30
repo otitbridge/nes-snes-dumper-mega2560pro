@@ -1,0 +1,58 @@
+{
+  "source_board_sha256": "54d1255dcaaa091f9d08872733d3c7e6ed1a282049299512a1fa5bce526a7368",
+  "parser": "gerbonara 0.13.0",
+  "layers": [
+    "bottom/copper",
+    "bottom/mask",
+    "bottom/silk",
+    "inner_1/copper",
+    "inner_2/copper",
+    "mechanical/outline",
+    "top/copper",
+    "top/mask",
+    "top/silk"
+  ],
+  "outline_centerline_mm": [
+    100,
+    100
+  ],
+  "drills": {
+    "PTH": {
+      "maximum_coordinate_rounding_mm": 0.0005,
+      "count": 690,
+      "diameter_mm_counts": {
+        "0.3": 293,
+        "0.762": 122,
+        "0.8": 185,
+        "1.0": 4,
+        "1.016": 6,
+        "1.02": 80
+      }
+    },
+    "NPTH": {
+      "maximum_coordinate_rounding_mm": 0,
+      "count": 4,
+      "diameter_mm_counts": {
+        "3.2": 4
+      }
+    }
+  },
+  "drill_positions_match_pcb_within_0.000501mm_export_rounding": true,
+  "drill_diameters_match_pcb": true,
+  "both_mask_layers_match_all_401_pad_openings": true,
+  "prototype_120_pads_on_all_4_copper_layers": true,
+  "gerber_files_sha256": {
+    "fc_sfc_dumper-B_Cu.gbl": "e6e8de6b0276deb7d5df520fff89d57b41091db6ef84b4b223cdcf45a7addb91",
+    "fc_sfc_dumper-B_Mask.gbs": "b438ae0475300950c6d9bd19798a26ec38e05071afaf0d7aafb9c25dd2cec641",
+    "fc_sfc_dumper-B_Silkscreen.gbo": "1a8c1df57749376af35dd7a156faf4930637ac361ea08392d0e204c567370e9a",
+    "fc_sfc_dumper-Edge_Cuts.gm1": "7ca6bffc7fdc52d1f12d2c1e95a7490e440f1c1a7b6ba7501a9d3a93c4096cfb",
+    "fc_sfc_dumper-F_Cu.gtl": "ff89f7e328e97c5fd096405e66f221ddd9b6ae9f892e89697e178985f1740caa",
+    "fc_sfc_dumper-F_Mask.gts": "af4af9739b5f4c66b042ec708bfe0598776521dcb8dcca081649e258544a0135",
+    "fc_sfc_dumper-F_Silkscreen.gto": "3a96f2397b8ffe3c8c03a9f83b65eaeaa2692bbe35f07b4c4a1772bc30c8f977",
+    "fc_sfc_dumper-In1_Cu.g1": "c43da7ceb8c757a7d9cad7f192af2f65bfa9a6a6350ac0578ec88699c49a1d5c",
+    "fc_sfc_dumper-In2_Cu.g2": "28df2b0cf65fb2358d357d0ca081b90ab5408c37d6bf0c9aba4a224da902da4a",
+    "fc_sfc_dumper-NPTH.drl": "53a17f7ae058a5b2b7ebc103cf3fc744bb52f5aafc56ed033be58eddc4a3bad6",
+    "fc_sfc_dumper-PTH.drl": "357287b1c3d1f35de0a5bc70fde7af05e2eba69ebbacba4366354ec0c9009cf7",
+    "fc_sfc_dumper-job.gbrjob": "680b18021cfa6b6e9e5e77535a6c45da048091cb4b5e73c982eb065067863ec7"
+  }
+}

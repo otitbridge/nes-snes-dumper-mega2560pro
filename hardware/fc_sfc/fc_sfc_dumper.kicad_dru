@@ -1,0 +1,8 @@
+(version 1)
+(rule "Outer signal layers only"
+ (layer inner)
+ (condition "A.Type == 'Track'")
+ (constraint disallow track))
+(rule "Power track minimum"
+ (condition "A.Type == 'Track' && (A.NetName == '/+5V' || A.NetName == '/GND')")
+ (constraint track_width (min 0.5mm)))

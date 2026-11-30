@@ -1,5 +1,7 @@
 # 試験計画
 
+> 兼用版（2026-11-28）：工程2は完了。ERC 0件、全接続検査、8テストメソッド（異常注入7件を含む）の保存結果に加え、ユーザーによる回路SVGの目視レビュー合格を[兼用版検査記録](../hardware/fc_sfc/reports/validation_summary.json)へ記録した。以下はSFC専用C85の試験計画・履歴であり、そのPCB検査結果を兼用版へ流用しない。兼用PCB・実機試験は未実施。
+
 更新日：2026-11-16。工程1のT-01～T-06は2026-11-15に合格。回路・PCBの設計検査も完了し、保存結果は[配線レビュー](routing_review.md)を参照。ファームウェア・組立後の実機試験は未実施。結果と再実行方法は[stage1_results.md](stage1_results.md)を参照。
 本表の作成や文書リンクの確認を、配線自動検査・実機試験の合格として扱わない。
 要件IDは[requirements.md](requirements.md)、現物確認IDは[board_verification.md](board_verification.md)を参照。

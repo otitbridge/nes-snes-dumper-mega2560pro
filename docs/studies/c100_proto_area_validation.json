@@ -1,0 +1,319 @@
+{
+  "status": "SUPERSEDED_160_PAD_TRIAL",
+  "base_commit": "1e71a83",
+  "base_board_sha256": "6561f4caebe5bd425713f1919dc20c572abaed4b2b18a34ee2845d2981c67992",
+  "method": "Temporary copy of C100 with two board-only unnetted PTH arrays, relocated QR/text, original tracks and vias retained. KiCad refill and schematic parity. Conflicting sites count includes copper-edge clearance 0.20 mm.",
+  "pitch_mm": 2.54,
+  "drill_mm": 0.8,
+  "pad_diameter_mm": 1.8,
+  "groups": [
+    {
+      "reference": "PROTO1",
+      "columns": 10,
+      "rows": 4,
+      "holes": 40,
+      "first_centre": [
+        62,
+        51
+      ],
+      "last_centre": [
+        84.86,
+        58.62
+      ],
+      "conflicting_sites": 33,
+      "affected_nets": [
+        "/+5V",
+        "/CART_A0",
+        "/CART_CS_N",
+        "/CART_D6",
+        "/CART_D7",
+        "/CART_RD_N",
+        "/CART_RESET_N",
+        "/CART_WR_N",
+        "/CIC_CLK",
+        "/CIC_DATA_1",
+        "/CIC_RESET",
+        "/FC_PPU_A11",
+        "/FC_PPU_A12",
+        "/FC_PPU_D0",
+        "/FC_PPU_D1",
+        "/FC_PPU_D2",
+        "/FC_PPU_D3",
+        "/FC_PPU_D6",
+        "/GND",
+        "/REFRESH"
+      ],
+      "per_site_nets": {
+        "1": [
+          "/CART_D7",
+          "/CART_RD_N",
+          "/FC_PPU_A11",
+          "/GND"
+        ],
+        "2": [
+          "/CART_A0",
+          "/CART_D7"
+        ],
+        "4": [
+          "/REFRESH"
+        ],
+        "5": [
+          "/+5V"
+        ],
+        "6": [
+          "/CART_WR_N",
+          "/FC_PPU_D2",
+          "/REFRESH"
+        ],
+        "8": [
+          "/CIC_CLK",
+          "/CIC_RESET",
+          "/FC_PPU_D1",
+          "/FC_PPU_D3"
+        ],
+        "9": [
+          "/CART_RESET_N",
+          "/CIC_DATA_1",
+          "/FC_PPU_D0",
+          "/FC_PPU_D1",
+          "/FC_PPU_D6"
+        ],
+        "10": [
+          "/FC_PPU_A12",
+          "/FC_PPU_D1"
+        ],
+        "11": [
+          "/CART_RD_N"
+        ],
+        "12": [
+          "/CART_D7"
+        ],
+        "13": [
+          "/CART_A0",
+          "/CART_D7",
+          "/REFRESH"
+        ],
+        "14": [
+          "/+5V"
+        ],
+        "15": [
+          "/FC_PPU_D2"
+        ],
+        "17": [
+          "/CART_WR_N",
+          "/REFRESH"
+        ],
+        "18": [
+          "/CIC_CLK",
+          "/FC_PPU_D1",
+          "/FC_PPU_D3"
+        ],
+        "19": [
+          "/CART_RESET_N",
+          "/CIC_DATA_1",
+          "/CIC_RESET",
+          "/FC_PPU_D0",
+          "/FC_PPU_D6"
+        ],
+        "20": [
+          "/FC_PPU_A12"
+        ],
+        "22": [
+          "/REFRESH"
+        ],
+        "23": [
+          "/+5V",
+          "/CART_D7"
+        ],
+        "24": [
+          "/CART_A0",
+          "/CART_D7"
+        ],
+        "25": [
+          "/CART_A0",
+          "/FC_PPU_D2"
+        ],
+        "26": [
+          "/CART_A0"
+        ],
+        "27": [
+          "/CART_A0"
+        ],
+        "28": [
+          "/CART_A0",
+          "/CART_WR_N",
+          "/CIC_CLK",
+          "/FC_PPU_D1",
+          "/FC_PPU_D3",
+          "/REFRESH"
+        ],
+        "29": [
+          "/CART_RESET_N",
+          "/CIC_DATA_1",
+          "/FC_PPU_D0",
+          "/FC_PPU_D6"
+        ],
+        "30": [
+          "/CIC_RESET",
+          "/FC_PPU_A12"
+        ],
+        "31": [
+          "/CART_CS_N",
+          "/CART_D6",
+          "/REFRESH"
+        ],
+        "32": [
+          "/+5V"
+        ],
+        "34": [
+          "/CART_D7",
+          "/GND"
+        ],
+        "35": [
+          "/FC_PPU_D2"
+        ],
+        "38": [
+          "/CART_A0",
+          "/CIC_CLK",
+          "/FC_PPU_D1",
+          "/FC_PPU_D3"
+        ],
+        "39": [
+          "/CART_A0",
+          "/CART_RESET_N",
+          "/CART_WR_N",
+          "/CIC_DATA_1",
+          "/FC_PPU_D0",
+          "/FC_PPU_D6",
+          "/REFRESH"
+        ],
+        "40": [
+          "/FC_PPU_A12",
+          "/REFRESH"
+        ]
+      }
+    },
+    {
+      "reference": "PROTO2",
+      "columns": 30,
+      "rows": 4,
+      "holes": 120,
+      "first_centre": [
+        12,
+        90
+      ],
+      "last_centre": [
+        85.66,
+        97.62
+      ],
+      "conflicting_sites": 21,
+      "affected_nets": [
+        "/FC_PPU_A13"
+      ],
+      "per_site_nets": {
+        "9": [
+          "/FC_PPU_A13"
+        ],
+        "10": [
+          "/FC_PPU_A13"
+        ],
+        "11": [
+          "/FC_PPU_A13"
+        ],
+        "12": [
+          "/FC_PPU_A13"
+        ],
+        "13": [
+          "/FC_PPU_A13"
+        ],
+        "14": [
+          "/FC_PPU_A13"
+        ],
+        "15": [
+          "/FC_PPU_A13"
+        ],
+        "16": [
+          "/FC_PPU_A13"
+        ],
+        "17": [
+          "/FC_PPU_A13"
+        ],
+        "18": [
+          "/FC_PPU_A13"
+        ],
+        "19": [
+          "/FC_PPU_A13"
+        ],
+        "20": [
+          "/FC_PPU_A13"
+        ],
+        "21": [
+          "/FC_PPU_A13"
+        ],
+        "22": [
+          "/FC_PPU_A13"
+        ],
+        "23": [
+          "/FC_PPU_A13"
+        ],
+        "24": [
+          "/FC_PPU_A13"
+        ],
+        "25": [
+          "/FC_PPU_A13"
+        ],
+        "26": [
+          "/FC_PPU_A13"
+        ],
+        "27": [
+          "/FC_PPU_A13"
+        ],
+        "28": [
+          "/FC_PPU_A13"
+        ],
+        "29": [
+          "/FC_PPU_A13"
+        ]
+      }
+    }
+  ],
+  "trial_drc": {
+    "violations": 169,
+    "by_type": {
+      "shorting_items": 47,
+      "clearance": 11,
+      "hole_clearance": 20,
+      "solder_mask_bridge": 84,
+      "via_dangling": 1,
+      "hole_to_hole": 6
+    },
+    "unconnected_items": 1,
+    "schematic_parity": 0
+  },
+  "ground_planes": {
+    "In1.Cu": {
+      "connected_polygons": 1,
+      "area_mm2": 7861.96
+    },
+    "In2.Cu": {
+      "connected_polygons": 1,
+      "area_mm2": 7861.96
+    }
+  },
+  "qr": {
+    "top_left_mm": [
+      10,
+      35.5
+    ],
+    "total_side_mm": 12.3,
+    "cell_mm": 0.3,
+    "quiet_zone_cells": 4,
+    "decoded_from_rendered_kicad_svg": "https://github.com/otitbridge/nes-snes-dumper-mega2560pro"
+  },
+  "limitations": [
+    "Copper conflicts not rerouted in this placement validation",
+    "GND via at (62,50.95) conflicts with first pad and becomes disconnected",
+    "Actual printing and future component fit need physical verification"
+  ],
+  "superseded_by": "User removed right 40 pads. Current accepted proposal is bottom 120 pads plus QR/URL to the right of Mega, QR 18.04 mm at (60,48.5). DRC counts below are historical 160-pad trial results."
+}

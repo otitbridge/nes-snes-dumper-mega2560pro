@@ -114,3 +114,7 @@ READMEに新しいプロジェクトURLへの案内がある参照コミット�
 - スタック情報：https://gcc.gnu.org/onlinedocs/gcc-15.1.0/gcc/Developer-Options.html
 
 地域・版未確認のカートリッジに既知ハッシュを決め打ちしない。
+
+## Mega TYPE-C給電調査（2026-11-30）
+
+[給電調査記録](mega_usb_power_review.md)にユーザー写真・測定と公開資料の適用範囲を整理。JinRui JK-nSMDの刻印表・電気特性表と、旧RobotDyn MEGA PRO回路図を照合。現物JGはPTC候補であり、対象TYPE-C基板の型番・保護性能を確定したものではない。

@@ -1,0 +1,500 @@
+{
+  "status": "REFERENCE_FACTS_NOT_TYPE_C_HARDWARE_VERIFICATION",
+  "checked_date": "2026-11-28",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/arduino/ArduinoCore-avr/master/variants/mega/pins_arduino.h",
+      "sha256": "d563f983b968f8859b667bf586a6bea48de49c1a80621d40f1c60181b28cc8a3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/avrdudes/avr-libc/main/include/avr/iomxx0_1.h",
+      "sha256": "039bb4e8991f3273fdc2744d76a078286b63f3a190b7948421a709871977b241"
+    }
+  ],
+  "pins": {
+    "D0": {
+      "arduino_number": 0,
+      "avr_port": "PE0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D1": {
+      "arduino_number": 1,
+      "avr_port": "PE1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D2": {
+      "arduino_number": 2,
+      "avr_port": "PE4",
+      "timer": "TIMER3B"
+    },
+    "D3": {
+      "arduino_number": 3,
+      "avr_port": "PE5",
+      "timer": "TIMER3C"
+    },
+    "D4": {
+      "arduino_number": 4,
+      "avr_port": "PG5",
+      "timer": "TIMER0B"
+    },
+    "D5": {
+      "arduino_number": 5,
+      "avr_port": "PE3",
+      "timer": "TIMER3A"
+    },
+    "D6": {
+      "arduino_number": 6,
+      "avr_port": "PH3",
+      "timer": "TIMER4A"
+    },
+    "D7": {
+      "arduino_number": 7,
+      "avr_port": "PH4",
+      "timer": "TIMER4B"
+    },
+    "D8": {
+      "arduino_number": 8,
+      "avr_port": "PH5",
+      "timer": "TIMER4C"
+    },
+    "D9": {
+      "arduino_number": 9,
+      "avr_port": "PH6",
+      "timer": "TIMER2B"
+    },
+    "D10": {
+      "arduino_number": 10,
+      "avr_port": "PB4",
+      "timer": "TIMER2A"
+    },
+    "D11": {
+      "arduino_number": 11,
+      "avr_port": "PB5",
+      "timer": "TIMER1A"
+    },
+    "D12": {
+      "arduino_number": 12,
+      "avr_port": "PB6",
+      "timer": "TIMER1B"
+    },
+    "D13": {
+      "arduino_number": 13,
+      "avr_port": "PB7",
+      "timer": "TIMER0A"
+    },
+    "D14": {
+      "arduino_number": 14,
+      "avr_port": "PJ1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D15": {
+      "arduino_number": 15,
+      "avr_port": "PJ0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D16": {
+      "arduino_number": 16,
+      "avr_port": "PH1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D17": {
+      "arduino_number": 17,
+      "avr_port": "PH0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D18": {
+      "arduino_number": 18,
+      "avr_port": "PD3",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D19": {
+      "arduino_number": 19,
+      "avr_port": "PD2",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D20": {
+      "arduino_number": 20,
+      "avr_port": "PD1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D21": {
+      "arduino_number": 21,
+      "avr_port": "PD0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D22": {
+      "arduino_number": 22,
+      "avr_port": "PA0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D23": {
+      "arduino_number": 23,
+      "avr_port": "PA1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D24": {
+      "arduino_number": 24,
+      "avr_port": "PA2",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D25": {
+      "arduino_number": 25,
+      "avr_port": "PA3",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D26": {
+      "arduino_number": 26,
+      "avr_port": "PA4",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D27": {
+      "arduino_number": 27,
+      "avr_port": "PA5",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D28": {
+      "arduino_number": 28,
+      "avr_port": "PA6",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D29": {
+      "arduino_number": 29,
+      "avr_port": "PA7",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D30": {
+      "arduino_number": 30,
+      "avr_port": "PC7",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D31": {
+      "arduino_number": 31,
+      "avr_port": "PC6",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D32": {
+      "arduino_number": 32,
+      "avr_port": "PC5",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D33": {
+      "arduino_number": 33,
+      "avr_port": "PC4",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D34": {
+      "arduino_number": 34,
+      "avr_port": "PC3",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D35": {
+      "arduino_number": 35,
+      "avr_port": "PC2",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D36": {
+      "arduino_number": 36,
+      "avr_port": "PC1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D37": {
+      "arduino_number": 37,
+      "avr_port": "PC0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D38": {
+      "arduino_number": 38,
+      "avr_port": "PD7",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D39": {
+      "arduino_number": 39,
+      "avr_port": "PG2",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D40": {
+      "arduino_number": 40,
+      "avr_port": "PG1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D41": {
+      "arduino_number": 41,
+      "avr_port": "PG0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D42": {
+      "arduino_number": 42,
+      "avr_port": "PL7",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D43": {
+      "arduino_number": 43,
+      "avr_port": "PL6",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D44": {
+      "arduino_number": 44,
+      "avr_port": "PL5",
+      "timer": "TIMER5C"
+    },
+    "D45": {
+      "arduino_number": 45,
+      "avr_port": "PL4",
+      "timer": "TIMER5B"
+    },
+    "D46": {
+      "arduino_number": 46,
+      "avr_port": "PL3",
+      "timer": "TIMER5A"
+    },
+    "D47": {
+      "arduino_number": 47,
+      "avr_port": "PL2",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D48": {
+      "arduino_number": 48,
+      "avr_port": "PL1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D49": {
+      "arduino_number": 49,
+      "avr_port": "PL0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D50": {
+      "arduino_number": 50,
+      "avr_port": "PB3",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D51": {
+      "arduino_number": 51,
+      "avr_port": "PB2",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D52": {
+      "arduino_number": 52,
+      "avr_port": "PB1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "D53": {
+      "arduino_number": 53,
+      "avr_port": "PB0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A0": {
+      "arduino_number": 54,
+      "avr_port": "PF0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A1": {
+      "arduino_number": 55,
+      "avr_port": "PF1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A2": {
+      "arduino_number": 56,
+      "avr_port": "PF2",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A3": {
+      "arduino_number": 57,
+      "avr_port": "PF3",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A4": {
+      "arduino_number": 58,
+      "avr_port": "PF4",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A5": {
+      "arduino_number": 59,
+      "avr_port": "PF5",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A6": {
+      "arduino_number": 60,
+      "avr_port": "PF6",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A7": {
+      "arduino_number": 61,
+      "avr_port": "PF7",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A8": {
+      "arduino_number": 62,
+      "avr_port": "PK0",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A9": {
+      "arduino_number": 63,
+      "avr_port": "PK1",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A10": {
+      "arduino_number": 64,
+      "avr_port": "PK2",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A11": {
+      "arduino_number": 65,
+      "avr_port": "PK3",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A12": {
+      "arduino_number": 66,
+      "avr_port": "PK4",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A13": {
+      "arduino_number": 67,
+      "avr_port": "PK5",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A14": {
+      "arduino_number": 68,
+      "avr_port": "PK6",
+      "timer": "NOT_ON_TIMER"
+    },
+    "A15": {
+      "arduino_number": 69,
+      "avr_port": "PK7",
+      "timer": "NOT_ON_TIMER"
+    }
+  },
+  "registers": {
+    "PINA": {
+      "data_address": 32,
+      "in_out_access": true
+    },
+    "DDRA": {
+      "data_address": 33,
+      "in_out_access": true
+    },
+    "PORTA": {
+      "data_address": 34,
+      "in_out_access": true
+    },
+    "PINB": {
+      "data_address": 35,
+      "in_out_access": true
+    },
+    "DDRB": {
+      "data_address": 36,
+      "in_out_access": true
+    },
+    "PORTB": {
+      "data_address": 37,
+      "in_out_access": true
+    },
+    "PINC": {
+      "data_address": 38,
+      "in_out_access": true
+    },
+    "DDRC": {
+      "data_address": 39,
+      "in_out_access": true
+    },
+    "PORTC": {
+      "data_address": 40,
+      "in_out_access": true
+    },
+    "PIND": {
+      "data_address": 41,
+      "in_out_access": true
+    },
+    "DDRD": {
+      "data_address": 42,
+      "in_out_access": true
+    },
+    "PORTD": {
+      "data_address": 43,
+      "in_out_access": true
+    },
+    "PINE": {
+      "data_address": 44,
+      "in_out_access": true
+    },
+    "DDRE": {
+      "data_address": 45,
+      "in_out_access": true
+    },
+    "PORTE": {
+      "data_address": 46,
+      "in_out_access": true
+    },
+    "PINF": {
+      "data_address": 47,
+      "in_out_access": true
+    },
+    "DDRF": {
+      "data_address": 48,
+      "in_out_access": true
+    },
+    "PORTF": {
+      "data_address": 49,
+      "in_out_access": true
+    },
+    "PING": {
+      "data_address": 50,
+      "in_out_access": true
+    },
+    "DDRG": {
+      "data_address": 51,
+      "in_out_access": true
+    },
+    "PORTG": {
+      "data_address": 52,
+      "in_out_access": true
+    },
+    "PINH": {
+      "data_address": 256,
+      "in_out_access": false
+    },
+    "DDRH": {
+      "data_address": 257,
+      "in_out_access": false
+    },
+    "PORTH": {
+      "data_address": 258,
+      "in_out_access": false
+    },
+    "PINJ": {
+      "data_address": 259,
+      "in_out_access": false
+    },
+    "DDRJ": {
+      "data_address": 260,
+      "in_out_access": false
+    },
+    "PORTJ": {
+      "data_address": 261,
+      "in_out_access": false
+    },
+    "PINK": {
+      "data_address": 262,
+      "in_out_access": false
+    },
+    "DDRK": {
+      "data_address": 263,
+      "in_out_access": false
+    },
+    "PORTK": {
+      "data_address": 264,
+      "in_out_access": false
+    },
+    "PINL": {
+      "data_address": 265,
+      "in_out_access": false
+    },
+    "DDRL": {
+      "data_address": 266,
+      "in_out_access": false
+    },
+    "PORTL": {
+      "data_address": 267,
+      "in_out_access": false
+    }
+  }
+}

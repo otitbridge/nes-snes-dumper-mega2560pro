@@ -1,0 +1,2252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>hardware/fc_sfc/fc_sfc_dumper.kicad_sch</source>
+    <date>2026-11-30T00:30:56</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>FC / SFC ROM dumper - logical circuit</title>
+        <company/>
+        <rev>0.2-fc</rev>
+        <date>2026-11-29</date>
+        <source>fc_sfc_dumper.kicad_sch</source>
+        <comment number="1" value="J3 FOOTPRINT ASSIGNED / PCB PENDING"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>Dumper:C_Murata_RDER71H104</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:C_Murata_RDER71H104</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="C" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a60520f-cd7d-5dec-9ea0-c9548e494a2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF</value>
+      <footprint>Dumper:C_Murata_RDER71H104</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:C_Murata_RDER71H104</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="C" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fcb3cfee-271b-5417-a070-16877354c2aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>4.7uF</value>
+      <footprint>Dumper:C_Murata_RDEC71H475</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:C_Murata_RDEC71H475</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="C" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11331630-e619-5edc-86aa-344554fda47f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Dumper:C_Murata_RDER71H104</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:C_Murata_RDER71H104</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="C" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c10362ee-2d7e-5ffc-ad25-14fab4ab777e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF</value>
+      <footprint>Dumper:C_Murata_RDER71H104</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:C_Murata_RDER71H104</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="C" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1784e00b-3d23-5bfa-940b-e618623c0e42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>4.7uF</value>
+      <footprint>Dumper:C_Murata_RDEC71H475</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:C_Murata_RDEC71H475</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="C" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8cc6f54d-240f-55d4-b832-f76abac1ad6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>SFC 62 contacts (OSCR numbering)</value>
+      <footprint>Dumper:SFC62_Label_PosY</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:SFC62_Label_PosY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="SFC62Logical" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02428dfe-8cb5-556e-89ce-45bb822569f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+            <pin num="49"/>
+            <pin num="50"/>
+            <pin num="51"/>
+            <pin num="52"/>
+            <pin num="53"/>
+            <pin num="54"/>
+            <pin num="55"/>
+            <pin num="56"/>
+            <pin num="57"/>
+            <pin num="58"/>
+            <pin num="59"/>
+            <pin num="60"/>
+            <pin num="61"/>
+            <pin num="62"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>FC60 - LABEL +Y FOOTPRINT</value>
+      <footprint>Dumper:FC60_Label_PosY</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:FC60_Label_PosY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="FC60Logical" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8eadf36-b70a-5301-a829-897a0edb8663</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+            <pin num="49"/>
+            <pin num="50"/>
+            <pin num="51"/>
+            <pin num="52"/>
+            <pin num="53"/>
+            <pin num="54"/>
+            <pin num="55"/>
+            <pin num="56"/>
+            <pin num="57"/>
+            <pin num="58"/>
+            <pin num="59"/>
+            <pin num="60"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>OPEN - PADS ONLY</value>
+      <footprint>Dumper:OpenPads_P2.54</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:OpenPads_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="OpenHeader2" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25ed6a8c-711c-56df-b1e3-d87769afd563</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP2">
+      <value>OPEN - PADS ONLY</value>
+      <footprint>Dumper:OpenPads_P2.54</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:OpenPads_P2.54</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="OpenHeader2" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79db344b-2eda-5c05-8d49-4fdb85aaf404</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1eda7e70-8430-5ab0-bb95-6e167310e083</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9136b2cc-9a15-5fca-b245-af79ad18daf8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d2b1ea2-d8d6-56b0-a4ef-b75a61beb5d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce907a3f-5774-5277-b199-4094548cfde6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>abf88893-ca18-58a9-903a-cc9951eed319</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d941f634-ba5d-58e1-b1e6-9f60009ae87a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31b8e724-d6c8-5035-819c-9f3e30623dc3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5772f881-c0a8-59a3-b296-ebb60a3aeff0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05e0ff4c-3a51-5be3-a993-523f0e49bd2a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db8bebea-dfde-53bd-babe-58c62136fec2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6acf27a9-806e-5155-a0d7-23094a2ce256</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d770b22-5718-528c-adb6-8c6f5a46b9f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>10k</value>
+      <footprint>Dumper:R_MFS25_P7.62</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:R_MFS25_P7.62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="R" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>badaed82-b3dc-5a8f-851b-b5e523fbb1d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>+5V</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>48227587-d223-579d-b203-7771054b2450</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>GND</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23d9db89-f6ac-5cd3-86c1-e953394ce7d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>CART_RD_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b10ac2fc-6f51-5e58-af3d-a1036c83005e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>CART_CS_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>294c74ff-0d2b-5ff7-8023-01ed5215ee6c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>CART_RESET_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c15db84-5c0a-55cd-98fc-da5064646e1a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>CART_WR_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65862321-6415-5909-972a-3ecff18a5acf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>CART_A0</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0882fab5-8f5c-5ec4-8c9e-9698f310bd62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>CART_A8</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da23cd35-0acf-5ce1-bed0-9fd48c2e65b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>CART_A16</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>616fbc14-2892-5511-8e68-b8b2272a87f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>CART_D0</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4eb338e0-e766-5a54-ab2c-0469748080ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>CART_D7</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f5d9b65e-3d3c-55a7-b31d-a97901ec1dbd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP12">
+      <value>MASTER_CLK</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05d4c81e-1361-5908-88a3-8e06ff078873</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP13">
+      <value>CPU_CLK</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcf2bde8-c4d2-5a7c-aee0-ed02cc674bb3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP14">
+      <value>CIC_CLK</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f9c845a-3d81-5553-baf4-905b62739b7a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP15">
+      <value>CIC_DATA_1</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0567bf50-1f81-5002-a4b5-56ffb275ff96</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP16">
+      <value>CIC_RESET</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a72fd69-dcdf-5e59-96f5-33890a533082</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP17">
+      <value>CIC_DATA_0</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a3d370a-8491-5023-a0e4-a426695a3634</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP18">
+      <value>FC_M2</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65783cec-ebba-5413-b2a3-28e9cba1e38e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP19">
+      <value>FC_ROMSEL_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce0a0407-03e1-5834-982f-8658e0ceafdf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP20">
+      <value>FC_CPU_RW</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3472e93-e35c-5874-8468-ce1ac7e868d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP21">
+      <value>FC_IRQ_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57874a49-23b8-58a0-8f4e-a4e77b36854b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP22">
+      <value>FC_PPU_WR_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65a4b73a-02ec-5349-b3f2-853e6569a3c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP23">
+      <value>FC_PPU_RD_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62bc1125-e047-52be-8ee3-5bdb9d529c04</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP24">
+      <value>FC_CIRAM_A10</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d1e1ae0-fac3-5991-9f24-5efc1fb6c582</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP25">
+      <value>FC_CIRAM_CE_N</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>370e0080-8fb9-5111-97b5-8026708980f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP26">
+      <value>CART_A16</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9eb762dc-07f7-56fd-bae7-398ff78b27f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP27">
+      <value>FC_PPU_D0</value>
+      <footprint>Dumper:TP_Plated_D0.8</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:TP_Plated_D0.8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="TP" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60cefebb-0b8e-54de-b593-6cfd89460350</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>Mega2560 Pro TYPE-C (86-pad basis)</value>
+      <footprint>Dumper:MegaPro86_FHU</footprint>
+      <fields>
+        <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
+        <field name="Footprint">Dumper:MegaPro86_FHU</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Draft" part="MegaPro86" description=""/>
+      <property name="Status" value="FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED"/>
+      <property name="Sheetname" value="fc_sfc_dumper"/>
+      <property name="Sheetfile" value="fc_sfc_dumper.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f863c4c9-4005-517e-a7a7-f4d10b5ff5aa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="D0"/>
+            <pin num="D1"/>
+            <pin num="D2"/>
+            <pin num="D3"/>
+            <pin num="D4"/>
+            <pin num="D5"/>
+            <pin num="D6"/>
+            <pin num="D7"/>
+            <pin num="D8"/>
+            <pin num="D9"/>
+            <pin num="D10"/>
+            <pin num="D11"/>
+            <pin num="D12"/>
+            <pin num="D13"/>
+            <pin num="D14"/>
+            <pin num="D15"/>
+            <pin num="D16"/>
+            <pin num="D17"/>
+            <pin num="D18"/>
+            <pin num="D19"/>
+            <pin num="D20"/>
+            <pin num="D21"/>
+            <pin num="D22"/>
+            <pin num="D23"/>
+            <pin num="D24"/>
+            <pin num="D25"/>
+            <pin num="D26"/>
+            <pin num="D27"/>
+            <pin num="D28"/>
+            <pin num="D29"/>
+            <pin num="D30"/>
+            <pin num="D31"/>
+            <pin num="D32"/>
+            <pin num="D33"/>
+            <pin num="D34"/>
+            <pin num="D35"/>
+            <pin num="D36"/>
+            <pin num="D37"/>
+            <pin num="D38"/>
+            <pin num="D39"/>
+            <pin num="D40"/>
+            <pin num="D41"/>
+            <pin num="D42"/>
+            <pin num="D43"/>
+            <pin num="D44"/>
+            <pin num="D45"/>
+            <pin num="D46"/>
+            <pin num="D47"/>
+            <pin num="D48"/>
+            <pin num="D49"/>
+            <pin num="D50"/>
+            <pin num="D51"/>
+            <pin num="D52"/>
+            <pin num="D53"/>
+            <pin num="A0"/>
+            <pin num="A1"/>
+            <pin num="A2"/>
+            <pin num="A3"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A10"/>
+            <pin num="A11"/>
+            <pin num="A12"/>
+            <pin num="A13"/>
+            <pin num="A14"/>
+            <pin num="A15"/>
+            <pin num="AREF"/>
+            <pin num="3V31"/>
+            <pin num="3V32"/>
+            <pin num="5V1"/>
+            <pin num="5V2"/>
+            <pin num="5V3"/>
+            <pin num="GND1"/>
+            <pin num="GND2"/>
+            <pin num="GND4"/>
+            <pin num="RST1"/>
+            <pin num="RST2"/>
+            <pin num="VIN1"/>
+            <pin num="VIN2"/>
+            <pin num="MISO"/>
+            <pin num="MOSI"/>
+            <pin num="SCK"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Draft" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Draft" part="FC60Logical">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">FC60Logical</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="CPU_A11" type="input"/>
+        <pin num="3" name="CPU_A10" type="input"/>
+        <pin num="4" name="CPU_A9" type="input"/>
+        <pin num="5" name="CPU_A8" type="input"/>
+        <pin num="6" name="CPU_A7" type="input"/>
+        <pin num="7" name="CPU_A6" type="input"/>
+        <pin num="8" name="CPU_A5" type="input"/>
+        <pin num="9" name="CPU_A4" type="input"/>
+        <pin num="10" name="CPU_A3" type="input"/>
+        <pin num="11" name="CPU_A2" type="input"/>
+        <pin num="12" name="CPU_A1" type="input"/>
+        <pin num="13" name="CPU_A0" type="input"/>
+        <pin num="14" name="CPU_RW" type="input"/>
+        <pin num="15" name="IRQ_N" type="tri_state"/>
+        <pin num="16" name="GND" type="power_in"/>
+        <pin num="17" name="PPU_RD_N" type="input"/>
+        <pin num="18" name="CIRAM_A10" type="tri_state"/>
+        <pin num="19" name="PPU_A6" type="input"/>
+        <pin num="20" name="PPU_A5" type="input"/>
+        <pin num="21" name="PPU_A4" type="input"/>
+        <pin num="22" name="PPU_A3" type="input"/>
+        <pin num="23" name="PPU_A2" type="input"/>
+        <pin num="24" name="PPU_A1" type="input"/>
+        <pin num="25" name="PPU_A0" type="input"/>
+        <pin num="26" name="PPU_D0" type="tri_state"/>
+        <pin num="27" name="PPU_D1" type="tri_state"/>
+        <pin num="28" name="PPU_D2" type="tri_state"/>
+        <pin num="29" name="PPU_D3" type="tri_state"/>
+        <pin num="30" name="+5V" type="power_in"/>
+        <pin num="31" name="+5V" type="power_in"/>
+        <pin num="32" name="M2" type="input"/>
+        <pin num="33" name="CPU_A12" type="input"/>
+        <pin num="34" name="CPU_A13" type="input"/>
+        <pin num="35" name="CPU_A14" type="input"/>
+        <pin num="36" name="CPU_D7" type="tri_state"/>
+        <pin num="37" name="CPU_D6" type="tri_state"/>
+        <pin num="38" name="CPU_D5" type="tri_state"/>
+        <pin num="39" name="CPU_D4" type="tri_state"/>
+        <pin num="40" name="CPU_D3" type="tri_state"/>
+        <pin num="41" name="CPU_D2" type="tri_state"/>
+        <pin num="42" name="CPU_D1" type="tri_state"/>
+        <pin num="43" name="CPU_D0" type="tri_state"/>
+        <pin num="44" name="ROMSEL_N" type="input"/>
+        <pin num="45" name="AUDIO_IN" type="passive"/>
+        <pin num="46" name="AUDIO_OUT" type="passive"/>
+        <pin num="47" name="PPU_WR_N" type="input"/>
+        <pin num="48" name="CIRAM_CE_N" type="tri_state"/>
+        <pin num="49" name="PPU_A13_N" type="input"/>
+        <pin num="50" name="PPU_A7" type="input"/>
+        <pin num="51" name="PPU_A8" type="input"/>
+        <pin num="52" name="PPU_A9" type="input"/>
+        <pin num="53" name="PPU_A10" type="input"/>
+        <pin num="54" name="PPU_A11" type="input"/>
+        <pin num="55" name="PPU_A12" type="input"/>
+        <pin num="56" name="PPU_A13" type="input"/>
+        <pin num="57" name="PPU_D7" type="tri_state"/>
+        <pin num="58" name="PPU_D6" type="tri_state"/>
+        <pin num="59" name="PPU_D5" type="tri_state"/>
+        <pin num="60" name="PPU_D4" type="tri_state"/>
+      </pins>
+    </libpart>
+    <libpart lib="Draft" part="MegaPro86">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MegaPro86</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="3V31" name="3V31" type="passive"/>
+        <pin num="3V32" name="3V32" type="passive"/>
+        <pin num="5V1" name="5V1" type="power_out"/>
+        <pin num="5V2" name="5V2" type="passive"/>
+        <pin num="5V3" name="5V3" type="passive"/>
+        <pin num="A0" name="A0" type="output"/>
+        <pin num="A1" name="A1" type="output"/>
+        <pin num="A2" name="A2" type="output"/>
+        <pin num="A3" name="A3" type="output"/>
+        <pin num="A4" name="A4" type="output"/>
+        <pin num="A5" name="A5" type="output"/>
+        <pin num="A6" name="A6" type="output"/>
+        <pin num="A7" name="A7" type="output"/>
+        <pin num="A8" name="A8" type="output"/>
+        <pin num="A9" name="A9" type="output"/>
+        <pin num="A10" name="A10" type="output"/>
+        <pin num="A11" name="A11" type="output"/>
+        <pin num="A12" name="A12" type="output"/>
+        <pin num="A13" name="A13" type="output"/>
+        <pin num="A14" name="A14" type="output"/>
+        <pin num="A15" name="A15" type="output"/>
+        <pin num="AREF" name="AREF" type="passive"/>
+        <pin num="D0" name="D0" type="passive"/>
+        <pin num="D1" name="D1" type="passive"/>
+        <pin num="D2" name="D2" type="output"/>
+        <pin num="D3" name="D3" type="output"/>
+        <pin num="D4" name="D4" type="passive"/>
+        <pin num="D5" name="D5" type="output"/>
+        <pin num="D6" name="D6" type="output"/>
+        <pin num="D7" name="D7" type="passive"/>
+        <pin num="D8" name="D8" type="passive"/>
+        <pin num="D9" name="D9" type="output"/>
+        <pin num="D10" name="D10" type="output"/>
+        <pin num="D11" name="D11" type="output"/>
+        <pin num="D12" name="D12" type="output"/>
+        <pin num="D13" name="D13" type="passive"/>
+        <pin num="D14" name="D14" type="passive"/>
+        <pin num="D15" name="D15" type="passive"/>
+        <pin num="D16" name="D16" type="passive"/>
+        <pin num="D17" name="D17" type="output"/>
+        <pin num="D18" name="D18" type="input"/>
+        <pin num="D19" name="D19" type="input"/>
+        <pin num="D20" name="D20" type="passive"/>
+        <pin num="D21" name="D21" type="passive"/>
+        <pin num="D22" name="D22" type="input"/>
+        <pin num="D23" name="D23" type="input"/>
+        <pin num="D24" name="D24" type="input"/>
+        <pin num="D25" name="D25" type="input"/>
+        <pin num="D26" name="D26" type="input"/>
+        <pin num="D27" name="D27" type="input"/>
+        <pin num="D28" name="D28" type="input"/>
+        <pin num="D29" name="D29" type="input"/>
+        <pin num="D30" name="D30" type="input"/>
+        <pin num="D31" name="D31" type="input"/>
+        <pin num="D32" name="D32" type="input"/>
+        <pin num="D33" name="D33" type="input"/>
+        <pin num="D34" name="D34" type="input"/>
+        <pin num="D35" name="D35" type="input"/>
+        <pin num="D36" name="D36" type="input"/>
+        <pin num="D37" name="D37" type="input"/>
+        <pin num="D38" name="D38" type="input"/>
+        <pin num="D39" name="D39" type="passive"/>
+        <pin num="D40" name="D40" type="output"/>
+        <pin num="D41" name="D41" type="output"/>
+        <pin num="D42" name="D42" type="output"/>
+        <pin num="D43" name="D43" type="output"/>
+        <pin num="D44" name="D44" type="output"/>
+        <pin num="D45" name="D45" type="output"/>
+        <pin num="D46" name="D46" type="output"/>
+        <pin num="D47" name="D47" type="output"/>
+        <pin num="D48" name="D48" type="output"/>
+        <pin num="D49" name="D49" type="output"/>
+        <pin num="D50" name="D50" type="output"/>
+        <pin num="D51" name="D51" type="output"/>
+        <pin num="D52" name="D52" type="output"/>
+        <pin num="D53" name="D53" type="output"/>
+        <pin num="GND1" name="GND1" type="power_out"/>
+        <pin num="GND2" name="GND2" type="passive"/>
+        <pin num="GND4" name="GND4" type="passive"/>
+        <pin num="MISO" name="MISO" type="passive"/>
+        <pin num="MOSI" name="MOSI" type="passive"/>
+        <pin num="RST1" name="RST1" type="passive"/>
+        <pin num="RST2" name="RST2" type="passive"/>
+        <pin num="SCK" name="SCK" type="passive"/>
+        <pin num="VIN1" name="VIN1" type="passive"/>
+        <pin num="VIN2" name="VIN2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Draft" part="OpenHeader2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OpenHeader2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MCU" type="passive"/>
+        <pin num="2" name="CART" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Draft" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Draft" part="SFC62Logical">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SFC62Logical</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="MASTER_CLK" type="passive"/>
+        <pin num="2" name="EXPAND" type="passive"/>
+        <pin num="3" name="PA6" type="passive"/>
+        <pin num="4" name="PARD_N" type="passive"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="CART_A11" type="input"/>
+        <pin num="7" name="CART_A10" type="input"/>
+        <pin num="8" name="CART_A9" type="input"/>
+        <pin num="9" name="CART_A8" type="input"/>
+        <pin num="10" name="CART_A7" type="input"/>
+        <pin num="11" name="CART_A6" type="input"/>
+        <pin num="12" name="CART_A5" type="input"/>
+        <pin num="13" name="CART_A4" type="input"/>
+        <pin num="14" name="CART_A3" type="input"/>
+        <pin num="15" name="CART_A2" type="input"/>
+        <pin num="16" name="CART_A1" type="input"/>
+        <pin num="17" name="CART_A0" type="input"/>
+        <pin num="18" name="IRQ_N" type="passive"/>
+        <pin num="19" name="CART_D0" type="tri_state"/>
+        <pin num="20" name="CART_D1" type="tri_state"/>
+        <pin num="21" name="CART_D2" type="tri_state"/>
+        <pin num="22" name="CART_D3" type="tri_state"/>
+        <pin num="23" name="CART_RD_N" type="input"/>
+        <pin num="24" name="CIC_DATA_1" type="passive"/>
+        <pin num="25" name="CIC_RESET" type="input"/>
+        <pin num="26" name="CART_RESET_N" type="input"/>
+        <pin num="27" name="+5V" type="power_in"/>
+        <pin num="28" name="PA0" type="passive"/>
+        <pin num="29" name="PA2" type="passive"/>
+        <pin num="30" name="PA4" type="passive"/>
+        <pin num="31" name="AUDIO_L" type="passive"/>
+        <pin num="32" name="WRAM_N" type="passive"/>
+        <pin num="33" name="REFRESH" type="passive"/>
+        <pin num="34" name="PA7" type="passive"/>
+        <pin num="35" name="PAWR_N" type="passive"/>
+        <pin num="36" name="GND" type="power_in"/>
+        <pin num="37" name="CART_A12" type="input"/>
+        <pin num="38" name="CART_A13" type="input"/>
+        <pin num="39" name="CART_A14" type="input"/>
+        <pin num="40" name="CART_A15" type="input"/>
+        <pin num="41" name="CART_A16" type="input"/>
+        <pin num="42" name="CART_A17" type="input"/>
+        <pin num="43" name="CART_A18" type="input"/>
+        <pin num="44" name="CART_A19" type="input"/>
+        <pin num="45" name="CART_A20" type="input"/>
+        <pin num="46" name="CART_A21" type="input"/>
+        <pin num="47" name="CART_A22" type="input"/>
+        <pin num="48" name="CART_A23" type="input"/>
+        <pin num="49" name="CART_CS_N" type="input"/>
+        <pin num="50" name="CART_D4" type="tri_state"/>
+        <pin num="51" name="CART_D5" type="tri_state"/>
+        <pin num="52" name="CART_D6" type="tri_state"/>
+        <pin num="53" name="CART_D7" type="tri_state"/>
+        <pin num="54" name="CART_WR_N" type="input"/>
+        <pin num="55" name="CIC_DATA_0" type="passive"/>
+        <pin num="56" name="CIC_CLK" type="input"/>
+        <pin num="57" name="CPU_CLK" type="input"/>
+        <pin num="58" name="+5V" type="power_in"/>
+        <pin num="59" name="PA1" type="passive"/>
+        <pin num="60" name="PA3" type="passive"/>
+        <pin num="61" name="PA5" type="passive"/>
+        <pin num="62" name="AUDIO_R" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Draft" part="TP">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Draft">
+      <uri>${KIPRJMOD}/Draft.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+5V" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="J1" pin="27" pinfunction="+5V_27" pintype="power_in"/>
+      <node ref="J1" pin="58" pinfunction="+5V_58" pintype="power_in"/>
+      <node ref="J3" pin="30" pinfunction="+5V_30" pintype="power_in"/>
+      <node ref="J3" pin="31" pinfunction="+5V_31" pintype="power_in"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5V1" pinfunction="5V1_5V1" pintype="power_out"/>
+      <node ref="U1" pin="5V3" pinfunction="5V3_5V3" pintype="passive"/>
+    </net>
+    <net code="2" name="/CART_A0" class="Default">
+      <node ref="J1" pin="17" pinfunction="CART_A0_17" pintype="input"/>
+      <node ref="J3" pin="13" pinfunction="CPU_A0_13" pintype="input"/>
+      <node ref="TP7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="A0" pinfunction="A0_A0" pintype="output"/>
+    </net>
+    <net code="3" name="/CART_A1" class="Default">
+      <node ref="J1" pin="16" pinfunction="CART_A1_16" pintype="input"/>
+      <node ref="J3" pin="12" pinfunction="CPU_A1_12" pintype="input"/>
+      <node ref="U1" pin="A1" pinfunction="A1_A1" pintype="output"/>
+    </net>
+    <net code="4" name="/CART_A2" class="Default">
+      <node ref="J1" pin="15" pinfunction="CART_A2_15" pintype="input"/>
+      <node ref="J3" pin="11" pinfunction="CPU_A2_11" pintype="input"/>
+      <node ref="U1" pin="A2" pinfunction="A2_A2" pintype="output"/>
+    </net>
+    <net code="5" name="/CART_A3" class="Default">
+      <node ref="J1" pin="14" pinfunction="CART_A3_14" pintype="input"/>
+      <node ref="J3" pin="10" pinfunction="CPU_A3_10" pintype="input"/>
+      <node ref="U1" pin="A3" pinfunction="A3_A3" pintype="output"/>
+    </net>
+    <net code="6" name="/CART_A4" class="Default">
+      <node ref="J1" pin="13" pinfunction="CART_A4_13" pintype="input"/>
+      <node ref="J3" pin="9" pinfunction="CPU_A4_9" pintype="input"/>
+      <node ref="U1" pin="A4" pinfunction="A4_A4" pintype="output"/>
+    </net>
+    <net code="7" name="/CART_A5" class="Default">
+      <node ref="J1" pin="12" pinfunction="CART_A5_12" pintype="input"/>
+      <node ref="J3" pin="8" pinfunction="CPU_A5_8" pintype="input"/>
+      <node ref="U1" pin="A5" pinfunction="A5_A5" pintype="output"/>
+    </net>
+    <net code="8" name="/CART_A6" class="Default">
+      <node ref="J1" pin="11" pinfunction="CART_A6_11" pintype="input"/>
+      <node ref="J3" pin="7" pinfunction="CPU_A6_7" pintype="input"/>
+      <node ref="U1" pin="A6" pinfunction="A6_A6" pintype="output"/>
+    </net>
+    <net code="9" name="/CART_A7" class="Default">
+      <node ref="J1" pin="10" pinfunction="CART_A7_10" pintype="input"/>
+      <node ref="J3" pin="6" pinfunction="CPU_A7_6" pintype="input"/>
+      <node ref="U1" pin="A7" pinfunction="A7_A7" pintype="output"/>
+    </net>
+    <net code="10" name="/CART_A8" class="Default">
+      <node ref="J1" pin="9" pinfunction="CART_A8_9" pintype="input"/>
+      <node ref="J3" pin="5" pinfunction="CPU_A8_5" pintype="input"/>
+      <node ref="TP8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="A8" pinfunction="A8_A8" pintype="output"/>
+    </net>
+    <net code="11" name="/CART_A9" class="Default">
+      <node ref="J1" pin="8" pinfunction="CART_A9_8" pintype="input"/>
+      <node ref="J3" pin="4" pinfunction="CPU_A9_4" pintype="input"/>
+      <node ref="U1" pin="A9" pinfunction="A9_A9" pintype="output"/>
+    </net>
+    <net code="12" name="/CART_A10" class="Default">
+      <node ref="J1" pin="7" pinfunction="CART_A10_7" pintype="input"/>
+      <node ref="J3" pin="3" pinfunction="CPU_A10_3" pintype="input"/>
+      <node ref="U1" pin="A10" pinfunction="A10_A10" pintype="output"/>
+    </net>
+    <net code="13" name="/CART_A11" class="Default">
+      <node ref="J1" pin="6" pinfunction="CART_A11_6" pintype="input"/>
+      <node ref="J3" pin="2" pinfunction="CPU_A11_2" pintype="input"/>
+      <node ref="U1" pin="A11" pinfunction="A11_A11" pintype="output"/>
+    </net>
+    <net code="14" name="/CART_A12" class="Default">
+      <node ref="J1" pin="37" pinfunction="CART_A12_37" pintype="input"/>
+      <node ref="J3" pin="33" pinfunction="CPU_A12_33" pintype="input"/>
+      <node ref="U1" pin="A12" pinfunction="A12_A12" pintype="output"/>
+    </net>
+    <net code="15" name="/CART_A13" class="Default">
+      <node ref="J1" pin="38" pinfunction="CART_A13_38" pintype="input"/>
+      <node ref="J3" pin="34" pinfunction="CPU_A13_34" pintype="input"/>
+      <node ref="U1" pin="A13" pinfunction="A13_A13" pintype="output"/>
+    </net>
+    <net code="16" name="/CART_A14" class="Default">
+      <node ref="J1" pin="39" pinfunction="CART_A14_39" pintype="input"/>
+      <node ref="J3" pin="35" pinfunction="CPU_A14_35" pintype="input"/>
+      <node ref="U1" pin="A14" pinfunction="A14_A14" pintype="output"/>
+    </net>
+    <net code="17" name="/CART_A15" class="Default">
+      <node ref="J1" pin="40" pinfunction="CART_A15_40" pintype="input"/>
+      <node ref="U1" pin="A15" pinfunction="A15_A15" pintype="output"/>
+    </net>
+    <net code="18" name="/CART_A16" class="Default">
+      <node ref="J1" pin="41" pinfunction="CART_A16_41" pintype="input"/>
+      <node ref="J3" pin="25" pinfunction="PPU_A0_25" pintype="input"/>
+      <node ref="TP26" pin="1" pintype="passive"/>
+      <node ref="TP9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D49" pinfunction="D49_D49" pintype="output"/>
+    </net>
+    <net code="19" name="/CART_A17" class="Default">
+      <node ref="J1" pin="42" pinfunction="CART_A17_42" pintype="input"/>
+      <node ref="J3" pin="24" pinfunction="PPU_A1_24" pintype="input"/>
+      <node ref="U1" pin="D48" pinfunction="D48_D48" pintype="output"/>
+    </net>
+    <net code="20" name="/CART_A18" class="Default">
+      <node ref="J1" pin="43" pinfunction="CART_A18_43" pintype="input"/>
+      <node ref="J3" pin="23" pinfunction="PPU_A2_23" pintype="input"/>
+      <node ref="U1" pin="D47" pinfunction="D47_D47" pintype="output"/>
+    </net>
+    <net code="21" name="/CART_A19" class="Default">
+      <node ref="J1" pin="44" pinfunction="CART_A19_44" pintype="input"/>
+      <node ref="J3" pin="22" pinfunction="PPU_A3_22" pintype="input"/>
+      <node ref="U1" pin="D46" pinfunction="D46_D46" pintype="output"/>
+    </net>
+    <net code="22" name="/CART_A20" class="Default">
+      <node ref="J1" pin="45" pinfunction="CART_A20_45" pintype="input"/>
+      <node ref="J3" pin="21" pinfunction="PPU_A4_21" pintype="input"/>
+      <node ref="U1" pin="D45" pinfunction="D45_D45" pintype="output"/>
+    </net>
+    <net code="23" name="/CART_A21" class="Default">
+      <node ref="J1" pin="46" pinfunction="CART_A21_46" pintype="input"/>
+      <node ref="J3" pin="20" pinfunction="PPU_A5_20" pintype="input"/>
+      <node ref="U1" pin="D44" pinfunction="D44_D44" pintype="output"/>
+    </net>
+    <net code="24" name="/CART_A22" class="Default">
+      <node ref="J1" pin="47" pinfunction="CART_A22_47" pintype="input"/>
+      <node ref="J3" pin="19" pinfunction="PPU_A6_19" pintype="input"/>
+      <node ref="U1" pin="D43" pinfunction="D43_D43" pintype="output"/>
+    </net>
+    <net code="25" name="/CART_A23" class="Default">
+      <node ref="J1" pin="48" pinfunction="CART_A23_48" pintype="input"/>
+      <node ref="J3" pin="50" pinfunction="PPU_A7_50" pintype="input"/>
+      <node ref="U1" pin="D42" pinfunction="D42_D42" pintype="output"/>
+    </net>
+    <net code="26" name="/CART_CS_N" class="Default">
+      <node ref="J1" pin="49" pinfunction="CART_CS_N_49" pintype="input"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D6" pinfunction="D6_D6" pintype="output"/>
+    </net>
+    <net code="27" name="/CART_D0" class="Default">
+      <node ref="J1" pin="19" pinfunction="CART_D0_19" pintype="tri_state"/>
+      <node ref="J3" pin="43" pinfunction="CPU_D0_43" pintype="tri_state"/>
+      <node ref="TP10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D37" pinfunction="D37_D37" pintype="input"/>
+    </net>
+    <net code="28" name="/CART_D1" class="Default">
+      <node ref="J1" pin="20" pinfunction="CART_D1_20" pintype="tri_state"/>
+      <node ref="J3" pin="42" pinfunction="CPU_D1_42" pintype="tri_state"/>
+      <node ref="U1" pin="D36" pinfunction="D36_D36" pintype="input"/>
+    </net>
+    <net code="29" name="/CART_D2" class="Default">
+      <node ref="J1" pin="21" pinfunction="CART_D2_21" pintype="tri_state"/>
+      <node ref="J3" pin="41" pinfunction="CPU_D2_41" pintype="tri_state"/>
+      <node ref="U1" pin="D35" pinfunction="D35_D35" pintype="input"/>
+    </net>
+    <net code="30" name="/CART_D3" class="Default">
+      <node ref="J1" pin="22" pinfunction="CART_D3_22" pintype="tri_state"/>
+      <node ref="J3" pin="40" pinfunction="CPU_D3_40" pintype="tri_state"/>
+      <node ref="U1" pin="D34" pinfunction="D34_D34" pintype="input"/>
+    </net>
+    <net code="31" name="/CART_D4" class="Default">
+      <node ref="J1" pin="50" pinfunction="CART_D4_50" pintype="tri_state"/>
+      <node ref="J3" pin="39" pinfunction="CPU_D4_39" pintype="tri_state"/>
+      <node ref="U1" pin="D33" pinfunction="D33_D33" pintype="input"/>
+    </net>
+    <net code="32" name="/CART_D5" class="Default">
+      <node ref="J1" pin="51" pinfunction="CART_D5_51" pintype="tri_state"/>
+      <node ref="J3" pin="38" pinfunction="CPU_D5_38" pintype="tri_state"/>
+      <node ref="U1" pin="D32" pinfunction="D32_D32" pintype="input"/>
+    </net>
+    <net code="33" name="/CART_D6" class="Default">
+      <node ref="J1" pin="52" pinfunction="CART_D6_52" pintype="tri_state"/>
+      <node ref="J3" pin="37" pinfunction="CPU_D6_37" pintype="tri_state"/>
+      <node ref="U1" pin="D31" pinfunction="D31_D31" pintype="input"/>
+    </net>
+    <net code="34" name="/CART_D7" class="Default">
+      <node ref="J1" pin="53" pinfunction="CART_D7_53" pintype="tri_state"/>
+      <node ref="J3" pin="36" pinfunction="CPU_D7_36" pintype="tri_state"/>
+      <node ref="TP11" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D30" pinfunction="D30_D30" pintype="input"/>
+    </net>
+    <net code="35" name="/CART_RD_N" class="Default">
+      <node ref="J1" pin="23" pinfunction="CART_RD_N_23" pintype="input"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D9" pinfunction="D9_D9" pintype="output"/>
+    </net>
+    <net code="36" name="/CART_RESET_N" class="Default">
+      <node ref="J1" pin="26" pinfunction="CART_RESET_N_26" pintype="input"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D17" pinfunction="D17_D17" pintype="output"/>
+    </net>
+    <net code="37" name="/CART_WR_N" class="Default">
+      <node ref="J1" pin="54" pinfunction="CART_WR_N_54" pintype="input"/>
+      <node ref="JP1" pin="2" pinfunction="CART_2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+    </net>
+    <net code="38" name="/CIC_CLK" class="Default">
+      <node ref="J1" pin="56" pinfunction="CIC_CLK_56" pintype="input"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="TP14" pin="1" pintype="passive"/>
+    </net>
+    <net code="39" name="/CIC_DATA_0" class="Default">
+      <node ref="J1" pin="55" pinfunction="CIC_DATA_0_55" pintype="passive"/>
+      <node ref="TP17" pin="1" pintype="passive"/>
+    </net>
+    <net code="40" name="/CIC_DATA_1" class="Default">
+      <node ref="J1" pin="24" pinfunction="CIC_DATA_1_24" pintype="passive"/>
+      <node ref="TP15" pin="1" pintype="passive"/>
+    </net>
+    <net code="41" name="/CIC_RESET" class="Default">
+      <node ref="J1" pin="25" pinfunction="CIC_RESET_25" pintype="input"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="TP16" pin="1" pintype="passive"/>
+    </net>
+    <net code="42" name="/CPU_CLK" class="Default">
+      <node ref="J1" pin="57" pinfunction="CPU_CLK_57" pintype="input"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="TP13" pin="1" pintype="passive"/>
+    </net>
+    <net code="43" name="/EXP_REFRESH_MCU" class="Default">
+      <node ref="JP2" pin="1" pinfunction="MCU_1" pintype="passive"/>
+      <node ref="U1" pin="D7" pinfunction="D7_D7" pintype="passive"/>
+    </net>
+    <net code="44" name="/EXP_WR_MCU" class="Default">
+      <node ref="JP1" pin="1" pinfunction="MCU_1" pintype="passive"/>
+      <node ref="U1" pin="D8" pinfunction="D8_D8" pintype="passive"/>
+    </net>
+    <net code="45" name="/FC_CIRAM_A10" class="Default">
+      <node ref="J3" pin="18" pinfunction="CIRAM_A10_18" pintype="tri_state"/>
+      <node ref="TP24" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D19" pinfunction="D19_D19" pintype="input"/>
+    </net>
+    <net code="46" name="/FC_CIRAM_CE_N" class="Default">
+      <node ref="J3" pin="48" pinfunction="CIRAM_CE_N_48" pintype="tri_state"/>
+      <node ref="TP25" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D38" pinfunction="D38_D38" pintype="input"/>
+    </net>
+    <net code="47" name="/FC_CPU_RW" class="Default">
+      <node ref="J3" pin="14" pinfunction="CPU_RW_14" pintype="input"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="TP20" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D3" pinfunction="D3_D3" pintype="output"/>
+    </net>
+    <net code="48" name="/FC_IRQ_N" class="Default">
+      <node ref="J3" pin="15" pinfunction="IRQ_N_15" pintype="tri_state"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="TP21" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D18" pinfunction="D18_D18" pintype="input"/>
+    </net>
+    <net code="49" name="/FC_M2" class="Default">
+      <node ref="J3" pin="32" pinfunction="M2_32" pintype="input"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="TP18" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D5" pinfunction="D5_D5" pintype="output"/>
+    </net>
+    <net code="50" name="/FC_PPU_A8" class="Default">
+      <node ref="J3" pin="51" pinfunction="PPU_A8_51" pintype="input"/>
+      <node ref="U1" pin="D53" pinfunction="D53_D53" pintype="output"/>
+    </net>
+    <net code="51" name="/FC_PPU_A9" class="Default">
+      <node ref="J3" pin="52" pinfunction="PPU_A9_52" pintype="input"/>
+      <node ref="U1" pin="D52" pinfunction="D52_D52" pintype="output"/>
+    </net>
+    <net code="52" name="/FC_PPU_A10" class="Default">
+      <node ref="J3" pin="53" pinfunction="PPU_A10_53" pintype="input"/>
+      <node ref="U1" pin="D51" pinfunction="D51_D51" pintype="output"/>
+    </net>
+    <net code="53" name="/FC_PPU_A11" class="Default">
+      <node ref="J3" pin="54" pinfunction="PPU_A11_54" pintype="input"/>
+      <node ref="U1" pin="D50" pinfunction="D50_D50" pintype="output"/>
+    </net>
+    <net code="54" name="/FC_PPU_A12" class="Default">
+      <node ref="J3" pin="55" pinfunction="PPU_A12_55" pintype="input"/>
+      <node ref="U1" pin="D10" pinfunction="D10_D10" pintype="output"/>
+    </net>
+    <net code="55" name="/FC_PPU_A13" class="Default">
+      <node ref="J3" pin="56" pinfunction="PPU_A13_56" pintype="input"/>
+      <node ref="U1" pin="D11" pinfunction="D11_D11" pintype="output"/>
+    </net>
+    <net code="56" name="/FC_PPU_A13_N" class="Default">
+      <node ref="J3" pin="49" pinfunction="PPU_A13_N_49" pintype="input"/>
+      <node ref="U1" pin="D12" pinfunction="D12_D12" pintype="output"/>
+    </net>
+    <net code="57" name="/FC_PPU_D0" class="Default">
+      <node ref="J3" pin="26" pinfunction="PPU_D0_26" pintype="tri_state"/>
+      <node ref="TP27" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D22" pinfunction="D22_D22" pintype="input"/>
+    </net>
+    <net code="58" name="/FC_PPU_D1" class="Default">
+      <node ref="J3" pin="27" pinfunction="PPU_D1_27" pintype="tri_state"/>
+      <node ref="U1" pin="D23" pinfunction="D23_D23" pintype="input"/>
+    </net>
+    <net code="59" name="/FC_PPU_D2" class="Default">
+      <node ref="J3" pin="28" pinfunction="PPU_D2_28" pintype="tri_state"/>
+      <node ref="U1" pin="D24" pinfunction="D24_D24" pintype="input"/>
+    </net>
+    <net code="60" name="/FC_PPU_D3" class="Default">
+      <node ref="J3" pin="29" pinfunction="PPU_D3_29" pintype="tri_state"/>
+      <node ref="U1" pin="D25" pinfunction="D25_D25" pintype="input"/>
+    </net>
+    <net code="61" name="/FC_PPU_D4" class="Default">
+      <node ref="J3" pin="60" pinfunction="PPU_D4_60" pintype="tri_state"/>
+      <node ref="U1" pin="D26" pinfunction="D26_D26" pintype="input"/>
+    </net>
+    <net code="62" name="/FC_PPU_D5" class="Default">
+      <node ref="J3" pin="59" pinfunction="PPU_D5_59" pintype="tri_state"/>
+      <node ref="U1" pin="D27" pinfunction="D27_D27" pintype="input"/>
+    </net>
+    <net code="63" name="/FC_PPU_D6" class="Default">
+      <node ref="J3" pin="58" pinfunction="PPU_D6_58" pintype="tri_state"/>
+      <node ref="U1" pin="D28" pinfunction="D28_D28" pintype="input"/>
+    </net>
+    <net code="64" name="/FC_PPU_D7" class="Default">
+      <node ref="J3" pin="57" pinfunction="PPU_D7_57" pintype="tri_state"/>
+      <node ref="U1" pin="D29" pinfunction="D29_D29" pintype="input"/>
+    </net>
+    <net code="65" name="/FC_PPU_RD_N" class="Default">
+      <node ref="J3" pin="17" pinfunction="PPU_RD_N_17" pintype="input"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="TP23" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D41" pinfunction="D41_D41" pintype="output"/>
+    </net>
+    <net code="66" name="/FC_PPU_WR_N" class="Default">
+      <node ref="J3" pin="47" pinfunction="PPU_WR_N_47" pintype="input"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="TP22" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D40" pinfunction="D40_D40" pintype="output"/>
+    </net>
+    <net code="67" name="/FC_ROMSEL_N" class="Default">
+      <node ref="J3" pin="44" pinfunction="ROMSEL_N_44" pintype="input"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="TP19" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D2" pinfunction="D2_D2" pintype="output"/>
+    </net>
+    <net code="68" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="J1" pin="36" pinfunction="GND_36" pintype="power_in"/>
+      <node ref="J1" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="J3" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="J3" pin="16" pinfunction="GND_16" pintype="power_in"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="GND1" pinfunction="GND1_GND1" pintype="power_out"/>
+      <node ref="U1" pin="GND2" pinfunction="GND2_GND2" pintype="passive"/>
+    </net>
+    <net code="69" name="/MASTER_CLK" class="Default">
+      <node ref="J1" pin="1" pinfunction="MASTER_CLK_1" pintype="passive"/>
+      <node ref="TP12" pin="1" pintype="passive"/>
+    </net>
+    <net code="70" name="/REFRESH" class="Default">
+      <node ref="J1" pin="33" pinfunction="REFRESH_33" pintype="passive"/>
+      <node ref="JP2" pin="2" pinfunction="CART_2" pintype="passive"/>
+    </net>
+    <net code="71" name="unconnected-(J1-AUDIO_L-Pad31)" class="Default">
+      <node ref="J1" pin="31" pinfunction="AUDIO_L_31" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(J1-AUDIO_R-Pad62)" class="Default">
+      <node ref="J1" pin="62" pinfunction="AUDIO_R_62" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(J1-EXPAND-Pad2)" class="Default">
+      <node ref="J1" pin="2" pinfunction="EXPAND_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(J1-IRQ_N-Pad18)" class="Default">
+      <node ref="J1" pin="18" pinfunction="IRQ_N_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(J1-PA0-Pad28)" class="Default">
+      <node ref="J1" pin="28" pinfunction="PA0_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(J1-PA1-Pad59)" class="Default">
+      <node ref="J1" pin="59" pinfunction="PA1_59" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(J1-PA2-Pad29)" class="Default">
+      <node ref="J1" pin="29" pinfunction="PA2_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(J1-PA3-Pad60)" class="Default">
+      <node ref="J1" pin="60" pinfunction="PA3_60" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(J1-PA4-Pad30)" class="Default">
+      <node ref="J1" pin="30" pinfunction="PA4_30" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(J1-PA5-Pad61)" class="Default">
+      <node ref="J1" pin="61" pinfunction="PA5_61" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(J1-PA6-Pad3)" class="Default">
+      <node ref="J1" pin="3" pinfunction="PA6_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(J1-PA7-Pad34)" class="Default">
+      <node ref="J1" pin="34" pinfunction="PA7_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(J1-PARD_N-Pad4)" class="Default">
+      <node ref="J1" pin="4" pinfunction="PARD_N_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(J1-PAWR_N-Pad35)" class="Default">
+      <node ref="J1" pin="35" pinfunction="PAWR_N_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(J1-WRAM_N-Pad32)" class="Default">
+      <node ref="J1" pin="32" pinfunction="WRAM_N_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(J3-AUDIO_IN-Pad45)" class="Default">
+      <node ref="J3" pin="45" pinfunction="AUDIO_IN_45" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(J3-AUDIO_OUT-Pad46)" class="Default">
+      <node ref="J3" pin="46" pinfunction="AUDIO_OUT_46" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U1-Pad3V31)" class="Default">
+      <node ref="U1" pin="3V31" pinfunction="3V31_3V31" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U1-Pad3V32)" class="Default">
+      <node ref="U1" pin="3V32" pinfunction="3V32_3V32" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U1-Pad5V2)" class="Default">
+      <node ref="U1" pin="5V2" pinfunction="5V2_5V2" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U1-PadAREF)" class="Default">
+      <node ref="U1" pin="AREF" pinfunction="AREF_AREF" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U1-PadD0)" class="Default">
+      <node ref="U1" pin="D0" pinfunction="D0_D0" pintype="passive+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U1-PadD1)" class="Default">
+      <node ref="U1" pin="D1" pinfunction="D1_D1" pintype="passive+no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U1-PadD4)" class="Default">
+      <node ref="U1" pin="D4" pinfunction="D4_D4" pintype="passive+no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U1-PadD13)" class="Default">
+      <node ref="U1" pin="D13" pinfunction="D13_D13" pintype="passive+no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(U1-PadD14)" class="Default">
+      <node ref="U1" pin="D14" pinfunction="D14_D14" pintype="passive+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(U1-PadD15)" class="Default">
+      <node ref="U1" pin="D15" pinfunction="D15_D15" pintype="passive+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(U1-PadD16)" class="Default">
+      <node ref="U1" pin="D16" pinfunction="D16_D16" pintype="passive+no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(U1-PadD20)" class="Default">
+      <node ref="U1" pin="D20" pinfunction="D20_D20" pintype="passive+no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(U1-PadD21)" class="Default">
+      <node ref="U1" pin="D21" pinfunction="D21_D21" pintype="passive+no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(U1-PadD39)" class="Default">
+      <node ref="U1" pin="D39" pinfunction="D39_D39" pintype="passive+no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U1-PadGND4)" class="Default">
+      <node ref="U1" pin="GND4" pinfunction="GND4_GND4" pintype="passive+no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U1-PadMISO)" class="Default">
+      <node ref="U1" pin="MISO" pinfunction="MISO_MISO" pintype="passive+no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U1-PadMOSI)" class="Default">
+      <node ref="U1" pin="MOSI" pinfunction="MOSI_MOSI" pintype="passive+no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U1-PadRST1)" class="Default">
+      <node ref="U1" pin="RST1" pinfunction="RST1_RST1" pintype="passive+no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U1-PadRST2)" class="Default">
+      <node ref="U1" pin="RST2" pinfunction="RST2_RST2" pintype="passive+no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(U1-PadSCK)" class="Default">
+      <node ref="U1" pin="SCK" pinfunction="SCK_SCK" pintype="passive+no_connect"/>
+    </net>
+    <net code="108" name="unconnected-(U1-PadVIN1)" class="Default">
+      <node ref="U1" pin="VIN1" pinfunction="VIN1_VIN1" pintype="passive+no_connect"/>
+    </net>
+    <net code="109" name="unconnected-(U1-PadVIN2)" class="Default">
+      <node ref="U1" pin="VIN2" pinfunction="VIN2_VIN2" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

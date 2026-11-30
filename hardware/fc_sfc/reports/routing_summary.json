@@ -1,0 +1,258 @@
+{
+  "board_sha256": "54d1255dcaaa091f9d08872733d3c7e6ed1a282049299512a1fa5bce526a7368",
+  "project_sha256": "67b8826fa80f5ca558db694724de3a01dd98aa1d9181ded57fc39deda6d4115c",
+  "design_rules_sha256": "388be92415ecf5951becb1bd15dac09610dd64e245a7729e32c1efaf5d7f2af4",
+  "kicad_version": "10.0.6",
+  "footprints": 56,
+  "schematic_pads_checked": 277,
+  "independent_prototyping_pads_checked": 120,
+  "supply_pads_checked": 22,
+  "filled_ground_area_mm2": {
+    "In1.Cu": 8012.81,
+    "In2.Cu": 8012.81
+  },
+  "gnd_pads_on_both_planes": 17,
+  "track_segments_by_layer": {
+    "B.Cu": 701,
+    "F.Cu": 657
+  },
+  "track_segments_by_width_mm": {
+    "0.2": 1300,
+    "0.5": 39,
+    "0.8": 19
+  },
+  "length_mm": 6515.5,
+  "copper_length_mm_by_net_including_branches": {
+    "/+5V": 411.02,
+    "/CART_A0": 204.46,
+    "/CART_A1": 85.18,
+    "/CART_A10": 37.22,
+    "/CART_A11": 40.69,
+    "/CART_A12": 43.23,
+    "/CART_A13": 46.75,
+    "/CART_A14": 42.18,
+    "/CART_A15": 26.94,
+    "/CART_A16": 174.85,
+    "/CART_A17": 80.71,
+    "/CART_A18": 81.15,
+    "/CART_A19": 70.38,
+    "/CART_A2": 76.1,
+    "/CART_A20": 65.63,
+    "/CART_A21": 79.44,
+    "/CART_A22": 58.52,
+    "/CART_A23": 51.39,
+    "/CART_A3": 76.54,
+    "/CART_A4": 56.87,
+    "/CART_A5": 47.84,
+    "/CART_A6": 42.37,
+    "/CART_A7": 43.79,
+    "/CART_A8": 122.65,
+    "/CART_A9": 47.92,
+    "/CART_CS_N": 114.96,
+    "/CART_D0": 101.08,
+    "/CART_D1": 112.22,
+    "/CART_D2": 81.45,
+    "/CART_D3": 117.08,
+    "/CART_D4": 69.12,
+    "/CART_D5": 96.64,
+    "/CART_D6": 127.72,
+    "/CART_D7": 138.5,
+    "/CART_RD_N": 117.05,
+    "/CART_RESET_N": 99.05,
+    "/CART_WR_N": 59.63,
+    "/CIC_CLK": 56.1,
+    "/CIC_DATA_0": 64.09,
+    "/CIC_DATA_1": 59.18,
+    "/CIC_RESET": 54.3,
+    "/CPU_CLK": 63.88,
+    "/EXP_REFRESH_MCU": 86.44,
+    "/EXP_WR_MCU": 69.24,
+    "/FC_CIRAM_A10": 160.53,
+    "/FC_CIRAM_CE_N": 131.17,
+    "/FC_CPU_RW": 106.0,
+    "/FC_IRQ_N": 149.48,
+    "/FC_M2": 93.79,
+    "/FC_PPU_A10": 58.12,
+    "/FC_PPU_A11": 55.34,
+    "/FC_PPU_A12": 126.89,
+    "/FC_PPU_A13": 149.27,
+    "/FC_PPU_A13_N": 152.5,
+    "/FC_PPU_A8": 55.07,
+    "/FC_PPU_A9": 136.3,
+    "/FC_PPU_D0": 115.48,
+    "/FC_PPU_D1": 116.36,
+    "/FC_PPU_D2": 110.57,
+    "/FC_PPU_D3": 103.63,
+    "/FC_PPU_D4": 112.02,
+    "/FC_PPU_D5": 109.79,
+    "/FC_PPU_D6": 106.39,
+    "/FC_PPU_D7": 112.22,
+    "/FC_PPU_RD_N": 69.09,
+    "/FC_PPU_WR_N": 51.57,
+    "/FC_ROMSEL_N": 98.79,
+    "/MASTER_CLK": 109.34,
+    "/REFRESH": 124.22
+  },
+  "power_length_mm_by_width": {
+    "0.5": 208.87,
+    "0.8": 202.14
+  },
+  "signal_or_power_vias": 172,
+  "gnd_stitching_vias": 121,
+  "plated_pad_layer_transitions": 30,
+  "transitions_within_2p5mm_of_gnd": 197,
+  "layer_transitions": 202,
+  "max_transition_to_gnd_mm": 3.032,
+  "furthest_transition_net": "/FC_PPU_A11",
+  "pad_to_pad_paths": [
+    {
+      "net": "/+5V",
+      "source": "U1.5V1",
+      "target": "U1.5V3",
+      "minimum_width_mm": 0.8,
+      "path_mm": 2.54,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "U1.5V1",
+      "target": "J1.27",
+      "minimum_width_mm": 0.8,
+      "path_mm": 101.382,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "U1.5V1",
+      "target": "J1.58",
+      "minimum_width_mm": 0.8,
+      "path_mm": 106.382,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "U1.5V1",
+      "target": "J3.30",
+      "minimum_width_mm": 0.8,
+      "path_mm": 120.207,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "U1.5V1",
+      "target": "J3.31",
+      "minimum_width_mm": 0.8,
+      "path_mm": 79.398,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "J1.27",
+      "target": "C1.1",
+      "minimum_width_mm": 0.5,
+      "path_mm": 15.571,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "J1.58",
+      "target": "C2.1",
+      "minimum_width_mm": 0.5,
+      "path_mm": 21.607,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "C2.1",
+      "target": "C3.1",
+      "minimum_width_mm": 0.5,
+      "path_mm": 9.157,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "J3.30",
+      "target": "C4.1",
+      "minimum_width_mm": 0.5,
+      "path_mm": 16.096,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "J3.31",
+      "target": "C5.1",
+      "minimum_width_mm": 0.5,
+      "path_mm": 9.152,
+      "layer_changes": 0
+    },
+    {
+      "net": "/+5V",
+      "source": "J3.31",
+      "target": "C6.1",
+      "minimum_width_mm": 0.5,
+      "path_mm": 18.677,
+      "layer_changes": 0
+    },
+    {
+      "net": "/FC_M2",
+      "source": "U1.D5",
+      "target": "J3.32",
+      "minimum_width_mm": 0.2,
+      "path_mm": 79.963,
+      "layer_changes": 1
+    },
+    {
+      "net": "/FC_ROMSEL_N",
+      "source": "U1.D2",
+      "target": "J3.44",
+      "minimum_width_mm": 0.2,
+      "path_mm": 83.407,
+      "layer_changes": 2
+    },
+    {
+      "net": "/FC_CPU_RW",
+      "source": "U1.D3",
+      "target": "J3.14",
+      "minimum_width_mm": 0.2,
+      "path_mm": 79.7,
+      "layer_changes": 1
+    },
+    {
+      "net": "/FC_PPU_RD_N",
+      "source": "U1.D41",
+      "target": "J3.17",
+      "minimum_width_mm": 0.2,
+      "path_mm": 38.263,
+      "layer_changes": 1
+    },
+    {
+      "net": "/FC_PPU_WR_N",
+      "source": "U1.D40",
+      "target": "J3.47",
+      "minimum_width_mm": 0.2,
+      "path_mm": 40.857,
+      "layer_changes": 1
+    },
+    {
+      "net": "/CART_CS_N",
+      "source": "U1.D6",
+      "target": "J1.49",
+      "minimum_width_mm": 0.2,
+      "path_mm": 69.443,
+      "layer_changes": 1
+    },
+    {
+      "net": "/CART_RD_N",
+      "source": "U1.D9",
+      "target": "J1.23",
+      "minimum_width_mm": 0.2,
+      "path_mm": 74.08,
+      "layer_changes": 1
+    }
+  ],
+  "drc": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  }
+}
