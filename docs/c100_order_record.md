@@ -26,6 +26,12 @@
 - Confirm Production file：**No**。追加料金USD 1を避けるユーザー裁定。製造処理後データの承認待ち工程は利用しない。
 - PCBのみ、全て手はんだ。PCBAなし。
 
+## 発注版の保存先
+
+2026-11-30、`study/fc-sfc-dual-dumper` を `main` にマージした（`f95157d`、コンフリクトなし）。発注版タグは `pcb-c100-order-2026-11-30`。製造元PCBのコミット `8bb13c7`、製造データ・注文記録の保存コミット `c6ea380` を含む。
+
+マージ後の全追跡ファイルが `c6ea380` と同一であることを確認済み。次の作業用に `feat/firmware-bringup` を作成・切替した。この時点ではリモート未設定のため、すべてローカル保存。実機未検証の状態は変わらない。[Git整理メモ](current_design.md#発注完了時のgit整理メモ2026-11-30)
+
 ## 層構成の確認範囲
 
 ユーザー提供のJLCPCB Gerber Viewer画像で、Top Layer／Inner1／Inner2／Bottom Layerの4銅箔層の認識を確認した。提出Gerber内部のX2指定はF.Cu=L1、In1.Cu=L2、In2.Cu=L3、B.Cu=L4。画像には元ファイル名が表示されていないため、Viewerの各表示とファイル名の対応を直接確認したものではない。
