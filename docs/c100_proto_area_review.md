@@ -6,7 +6,7 @@
 
 [現行配置SVG](../hardware/layout/fc_sfc_c100.svg)・[現行配線SVG](../hardware/layout/routed_c100.svg)・[採用時の配置検討図](../hardware/layout/c100_proto_area_proposal.svg)・[旧160穴案の検証集計](studies/c100_proto_area_validation.json)
 
-2026-11-30、ユーザーが本PCBへの反映結果と対象配線のSVGを確認し、問題なしと回答。下記を採用状態として記録する。製造データの出力・検査と発注は未実施。
+2026-11-30、ユーザーが本PCBへの反映結果と対象配線のSVGを確認し、問題なしと回答。下記を採用状態として記録する。後続で製造データの出力・検査を完了し、ユーザーが発注済み。[発注記録](c100_order_record.md)。
 
 ## 採用する寸法
 
@@ -53,4 +53,4 @@ FC PPU A13の下辺側水平配線をy=88.875mmから88.790mmへ移し、両端�
 
 更新した検査器で、既存277電気パッドの接続、追加120穴の番号・寸法・座標・全ランドの独立とGND面からの絶縁を確認した。5V幹線と主要制御経路は元の検査値と一致。信号ビア172個、GNDビア121個。GNDは両内層とも連続した1領域で、充填面積は各8012.81mm²となった。[配線検査集計](../hardware/fc_sfc/reports/routing_summary.json)
 
-KiCad 10.0.6で再充填後、DRC違反0件、未配線0件、回路図不一致0件。変更後の配置・対象配線図はユーザー確認済み。次は製造データの出力・検査。[最終DRC](../hardware/fc_sfc/reports/routed_drc.json)
+KiCad 10.0.6で再充填後、DRC違反0件、未配線0件、回路図不一致0件。変更後の配置・対象配線図はユーザー確認済み。製造データの出力・検査とユーザーによる発注も完了し、現在は到着待ち。[最終DRC](../hardware/fc_sfc/reports/routed_drc.json)

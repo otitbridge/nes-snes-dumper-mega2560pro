@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "source_commit": "8bb13c7",
+  "source_pcb_sha256": "54d1255dcaaa091f9d08872733d3c7e6ed1a282049299512a1fa5bce526a7368",
+  "qr_decode_source": "exported F_Silkscreen.gto via gerbonara SVG, CairoSVG PDF, Poppler JPEG, OpenCV",
+  "qr_decoded_url": "https://github.com/otitbridge/nes-snes-dumper-mega2560pro",
+  "zip": "fc_sfc_c100_8bb13c7_2026-11-30.zip",
+  "zip_sha256": "a563e97991d025dd137d0893743097a0146cc8161133a59bcf8f3793daba3b55",
+  "zip_files": 11,
+  "crc_and_all_member_bytes_verified": true,
+  "uploaded": false,
+  "ordered": false
+}

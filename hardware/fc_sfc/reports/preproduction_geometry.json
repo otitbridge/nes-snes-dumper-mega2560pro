@@ -1,0 +1,24 @@
+{
+  "source_commit": "8bb13c7",
+  "board_sha256": "54d1255dcaaa091f9d08872733d3c7e6ed1a282049299512a1fa5bce526a7368",
+  "pads_total": 401,
+  "pth": 397,
+  "npth": 4,
+  "drill_mm_counts": {
+    "0.762": 122,
+    "0.8": 185,
+    "1.0": 4,
+    "1.016": 6,
+    "1.02": 80,
+    "3.2": 4
+  },
+  "all_pads_round_both_mask_layers_zero_expansion": true,
+  "footprints_with_courtyard": 56,
+  "minimum_pad_mask_gap_mm": 0.7,
+  "minimum_pad_mask_gap_pair": [
+    "C1.1",
+    "C1.2"
+  ],
+  "proto_pad_edge_margin_mm": 1.48,
+  "proto_pad_to_diameter8_mount_hardware_margin_mm": 2.100457
+}
