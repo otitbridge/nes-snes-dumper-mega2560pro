@@ -118,3 +118,13 @@ READMEに新しいプロジェクトURLへの案内がある参照コミット�
 ## Mega TYPE-C給電調査（2026-11-30）
 
 [給電調査記録](mega_usb_power_review.md)にユーザー写真・測定と公開資料の適用範囲を整理。JinRui JK-nSMDの刻印表・電気特性表と、旧RobotDyn MEGA PRO回路図を照合。現物JGはPTC候補であり、対象TYPE-C基板の型番・保護性能を確定したものではない。
+
+## CheapDumperJP（発注後に追加した比較資料）
+
+2026-11-30、ユーザー指定により追加。採用済みC100の回路・配線を決めた根拠には遡及して含めない。発注済みPCBは変更せず、抵抗とFC/SFC GPIO・ファームウェア構成を比較した。2026-12-12にバス共用の利点・制約、Si5351、BS01について議論を整理し、比較資料へ追記。
+
+- 記事：[5千円でつくるFC/SFC/GB/MD/MSX吸い出し機](https://yamanekovillage.com/articles/dumper/)。記事表示の更新日は2026-02-24。
+- リポジトリ：[PepperCat-YamanekoVillage/CheapDumperJP](https://github.com/PepperCat-YamanekoVillage/CheapDumperJP)。固定コミット `df74b2cf9c0d6646756988ffc171455afc442d1c`。
+- 対象：`hardware/main.kicad_pcb`、`main.kicad_sch`・`core.kicad_sch`・`cart/fc.kicad_sch`・`cart/sfc.kicad_sch`、`software/DEVICE/src/main.cpp`・`IOShim.cpp`・`oscr/NES.hpp`・`oscr/SNES.hpp`。
+- OSCR由来、改変者PepperCat。hardware/README.mdのハードウェアCC BY 4.0表記、software/DEVICE/LICENSE.txtのGPLv3を確認。ソフトウェアの取り込みは行っていない。
+- [比較結果・確認限界](cheapdumperjp_comparison.md)・[FC/SFC全端子比較](cheapdumperjp_pin_comparison.md)。公開PCBと回路図のスロット端子・抵抗ネットを照合。実機検証・ビルドは未実施。

@@ -22,6 +22,8 @@
 
 以下はユニバーサル領域追加後の現行成果。配線図は両外層・5V経路・内層GNDを掲載し、配置図は部品位置の照合に使用する。[配線済みPCB](../hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線SVG](../hardware/layout/routed_c100.svg)・[配置SVG](../hardware/layout/fc_sfc_c100.svg)・[兼用版の回路・BOM](../hardware/fc_sfc/README.md)
 
+発注後の参考資料としてCheapDumperJPを追加し、外付け抵抗とFC/SFC GPIOを比較した。2026-12-12にCPU/PPUバス共用・独立、Si5351とBS01の比較も整理済み。発注済み設計の変更・抵抗削減・コード流用は未採用。[比較記録](cheapdumperjp_comparison.md)
+
 ## 発注完了時のGit整理メモ（2026-11-30）
 
 ユーザー承認により、検討ブランチ `study/fc-sfc-dual-dumper` を `main` へマージした。マージコミットは `f95157d`。主ブランチ側に分岐後の独自変更はなく、コンフリクトは発生しなかった。
