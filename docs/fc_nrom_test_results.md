@@ -19,3 +19,17 @@ FCスロット（J3）でドンキーコングJr.とベースボールを1本ず
 | ベースボール | PRG＋CHR | 24,576 | `a0fe077a6f0babf27b691e42db79cb4fc580a2f358f679b996fb17c2b0a68f59` |
 
 PRG＋CHRはiNESヘッダなしの生データ。既知版のハッシュとの比較は未実施。
+
+## テニス
+
+同じFC診断スケッチで独立に2回読み出した。各回でPRGは16,384バイト、CHRは8,192バイト。全バイトがそれぞれ一致し、PRGミラーも両回で一致。リセットベクタは `0xC000`。4 KiBごとのブロック番号・長さ・CRC-16/XMODEMの検査を通過し、再試行は0件。
+
+| データ | バイト数 | SHA-256 |
+|---|---:|---|
+| PRG | 16,384 | `d503cf78e6684954f1eb07ee159865e779b16a783187a43fa4786b114ef841fb` |
+| CHR | 8,192 | `35315802207127ed317af604f2c80c5681807c8e5e7695916f017389b34f62f8` |
+| PRG＋CHR | 24,576 | `8da7129bba8c61a5ba1cd7ce02932ea4cefbb12db75c517c14d96819fc57f299` |
+
+PRG・CHR・結合データのCRC32はそれぞれ `8B2E3E81`、`3A34C45B`、`D4D9E21A` で、日本版HVC-TEの公開基板記録と一致した。[NesCartDBの実基板記録](https://nescartdb.com/profile/view/2218/tennis)
+
+ローカル保存先は生データが `output/tennis/tennis-prg-chr.bin`、Delta取り込み用が `output/tennis/tennis.nes`。iNESヘッダはマッパー0、PRG 16 KiB、CHR 8 KiB、水平ミラーリングとした。変換後は24,592バイトで、ヘッダ以降は元データと全バイト一致。Deltaでの実起動は未確認。
