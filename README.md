@@ -1,26 +1,27 @@
-# FC／SFC兼用ROMダンパー
+# NES / SNES Dumper for Mega2560 Pro
 
-このブランチの現行設計は **C100（100×100mm・4層、配線済み）** です。2026-11-30、KiCadで未配線0件、DRC違反0件、回路図との不一致0件を確認しました。次は製造前の図面レビューです。[配線図SVG](hardware/layout/routed_c100.svg)・[KiCad基板](hardware/fc_sfc/fc_sfc_dumper.kicad_pcb)・[配線レビュー](docs/fc_sfc_routing_review.md)
+Arduino Mega2560 Pro（USB Type-C）を使った、ファミコン（FC）とスーパーファミコン（SFC）のカートリッジROM読み出し機です。専用基板の設計、手はんだでの組み立て、Macでのシリアル読み出しを記録した個人製作プロジェクトです。
 
-FCのラベル面はSFC側を向き、スロット中心間は15mmです。抵抗を各スロットの近くへ、FC用のTP18～27を上辺に左から番号順に配置しています。両カートリッジの電気的な同時接続防止は、組立後に両方の挿入順で確認します。[採用配置](docs/passive_placement_review.md)・[現行設計台帳](docs/current_design.md)
+## 実機で確認した範囲
 
-兼用回路図はERC 0件で、2026-11-28にユーザーによる目視レビューを完了しました。[回路図SVG](hardware/fc_sfc/preview/fc_sfc_dumper.svg)・[KiCad回路図](hardware/fc_sfc/fc_sfc_dumper.kicad_sch)・[BOM・配線表・検査記録](hardware/fc_sfc/README.md)・[FCスロット実測仕様](docs/fc_slot_physical.md)
+| 対象 | 読み出し確認済み |
+| --- | --- |
+| FC NROM-128 | ドンキーコングJr.、ベースボール、テニス、ピンボール |
+| SFC LoROM／HiROM | スーパーマリオワールド、スーパーボンバーマン4、スーパーマリオカート |
 
-**FC／SFC兼用版の部品表は [hardware/fc_sfc/bom.csv](hardware/fc_sfc/bom.csv) です。** `hardware/bom.csv`はSFC専用C85の比較基準です。兼用版の数量は抵抗13本、100nFコンデンサ4個、4.7µFコンデンサ2個、FCスロット1個を含みます。
+読み出しにはFCまたはSFCの診断スケッチを使います。カートリッジは1本ずつ挿入し、PCとUSBシリアルで通信します。組み立てた個体では、両方の挿入順で2本目が接点に届く前に筐体同士が当たることを確認しました。汎用ダンパーファームウェアやSA-1対応は未完成です。ROMイメージは配布物に含めていません。
 
-兼用版の採用割当：[GPIOの制御タイミング検討・採用記録](docs/fc_gpio_timing_review.md)。CPU制御3本をPE、PPU制御2本をPG、SFC制御・予約をPHへ集約し、JP2の予約先をD3→D7へ変更しました。[工程1 接続仕様](docs/fc_stage1_connections.md)／[FC60端子表](docs/fc_connection_table.md)・検査器も同じ割当です。
+- [FCの試験結果](docs/fc_nrom_test_results.md) · [SFCの試験結果と立ち上げ記録](docs/test_plan.md)
+- [FC診断スケッチ](firmware/fc_nrom_test/fc_nrom_test.ino) · [SFC診断スケッチ](firmware/sfc_dump_test/sfc_dump_test.ino) · [ROM転送の設計メモ](docs/rom_transfer.md)
 
-バス構成はC案（CPU／PPU独立バス）を採用しました。[初回のGPIO成立性検討](docs/fc_c_gpio_review.md)
+## 基板 C100
 
-## 比較基準のSFC専用版 C85
+100 × 100 mmの4層基板に、FC用60ピンスロットとSFC用62ピンスロットを載せています。初回発注版で実機試験を実施しました。現行KiCad設計ではC3・C6を秋月117895の4.7 µFアルミ電解コンデンサに合わせて2 mmピッチに更新し、極性表示を追加しています。C6移動後の現物適合は未確認です。
 
-100×85mm・4層のSFC専用版は、2026-11-16時点の配線済み設計です。
+- [配置図SVG](hardware/layout/fc_sfc_c100.svg) · [配線図SVG](hardware/layout/routed_c100.svg) · [回路図SVG](hardware/fc_sfc/preview/fc_sfc_dumper.svg)
+- [KiCad PCB](hardware/fc_sfc/fc_sfc_dumper.kicad_pcb) · [KiCad回路図](hardware/fc_sfc/fc_sfc_dumper.kicad_sch) · [BOM](hardware/fc_sfc/bom.csv) · [配線表](hardware/fc_sfc/pinmap.csv)
+- [現行設計と過去案](docs/current_design.md) · [初回発注の製造データ（C3・C6は5 mmピッチ）](hardware/fc_sfc/manufacturing/README.md)
 
-- [現行設計・採用決定・未確認事項](docs/current_design.md)：最初に読む資料。
-- [配線レビュー](docs/routing_review.md) / [最新配線SVG](hardware/layout/routed_c85.svg)
-- [回路図SVG](hardware/schematic/preview/sfc_dumper.svg) / [KiCad回路図](hardware/schematic/sfc_dumper.kicad_sch) / [KiCad PCB](hardware/schematic/sfc_dumper.kicad_pcb)
-- [部品選定](docs/stage3_parts.md) / [BOM](hardware/bom.csv) / [配線表](hardware/pinmap.csv)
-- [要件](docs/requirements.md) / [現物確認台帳](docs/board_verification.md) / [試験計画](docs/test_plan.md)
-- [図面の新旧対応](hardware/layout/README.md) / [過去記録の読み方](docs/history/README.md) / [出典](docs/sources.md)
+## 出典とライセンス
 
-「採用済み」は設計方針の決定を意味します。「現物確認済み」「製造承認済み」とは区別します。過去の比較案や引継ぎ書中の旧状態より、現行設計台帳を優先してください。
+自作コードはMIT、自作の基板設計・図面・製造データ・文書はCC BY-SA 4.0です。外部由来のデータには元のライセンスが適用されます。[ライセンスと適用範囲](LICENSE.md) · [外部由来資料の帰属](docs/licensing.md) · [その他の参照資料](docs/sources.md)
