@@ -2,3 +2,15 @@ __pycache__/
 *.py[cod]
 
 *.kicad_prl
+
+.DS_Store
+*.kicad_pro.lck
+*.kicad_pcb.lck
+*.kicad_sch.lck
+
+# Local cartridge dumps
+/output/**/*.nes
+/output/**/*.sfc
+/output/**/*.prg
+/output/**/*.chr
+/output/**/*-prg-chr.bin
