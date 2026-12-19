@@ -20,6 +20,12 @@ for f in sorted(b.GetFootprints(),key=lambda f:f.GetReference()):
   if isinstance(g,p.PCB_SHAPE) and g.GetShape()==p.SHAPE_T_RECT and g.GetLayer() in [p.F_Fab,p.F_CrtYd]:
    x,y=mm(g.GetStart());xx,yy=mm(g.GetEnd());color='#aaa' if g.GetLayer()==p.F_CrtYd else '#456'
    out.append(f'<rect x="{min(x,xx)}" y="{min(y,yy)}" width="{abs(xx-x)}" height="{abs(yy-y)}" fill="none" stroke="{color}" stroke-width=".15"/>')
+  if isinstance(g,p.PCB_SHAPE) and g.GetShape()==p.SHAPE_T_CIRCLE and g.GetLayer() in [p.F_Fab,p.F_CrtYd]:
+   x,y=mm(g.GetCenter());r=p.ToMM(g.GetRadius())
+   color='#aaa' if g.GetLayer()==p.F_CrtYd else '#456'
+   out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{color}" stroke-width=".15"/>')
+  if isinstance(g,p.PCB_TEXT) and g.GetLayer()==p.F_SilkS and g.GetText()=='+':
+   text(*mm(g.GetPosition()),'+')
  if ref.startswith('H'):
   x,y=mm(f.GetPosition());out.append(f'<circle cx="{x}" cy="{y}" r="4" fill="none" stroke="#c90" stroke-width=".2"/>')
  for a in f.Pads():

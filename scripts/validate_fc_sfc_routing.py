@@ -64,6 +64,9 @@ def check_pads(board):
         for node in net.findall("node")
     }
     locations = json.loads(PLACEMENT.read_text())["positions_mm"]
+    # The 2 mm capacitor revision moves C3 from its ordered-board position.
+    locations["C3"] = (92, 50)
+    locations["C6"] = (26, 3)
     parts = {f.GetReference(): f for f in board.GetFootprints()}
     require("PROTO1" in parts, "Prototype area missing")
     check_prototyping(board, parts.pop("PROTO1"))

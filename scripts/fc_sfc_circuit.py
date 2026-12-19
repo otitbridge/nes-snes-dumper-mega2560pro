@@ -14,7 +14,8 @@ RESERVED = {'D8': 'EXP_WR_MCU', 'D7': 'EXP_REFRESH_MCU'}
 FP = dict(ASSIGNMENTS)
 FP['J3'] = 'FC60_Label_PosY'
 FP.update({f'R{i}': 'R_MFS25_P7.62' for i in range(8,14)})
-FP.update(C4='C_Murata_RDER71H104', C5='C_Murata_RDER71H104', C6='C_Murata_RDEC71H475')
+ELECTROLYTIC_FP = 'C_Rubycon_50PX_D5_P2'
+FP.update(C3=ELECTROLYTIC_FP, C4='C_Murata_RDER71H104', C5='C_Murata_RDER71H104', C6=ELECTROLYTIC_FP)
 FP.update({f'TP{i}': 'TP_Plated_D0.8' for i in range(18,28)})
 
 def fc_net(row):
@@ -45,6 +46,11 @@ def bom_rows():
         rows.append(item)
     for ref,template,where in [('C4','C1','J3-30'),('C5','C2','J3-31'),('C6','C3','J3 supply branch')]:
         item=deepcopy(templates[template]);item.update(ref=ref,placement=where);rows.append(item)
+    for item in rows:
+        if item['ref'] in ('C3', 'C6'):
+            item.update(tolerance='20%', min_voltage_V='50', dielectric='Aluminum electrolytic',
+                        status='PART_SELECTED_FOOTPRINT_ASSIGNED_FIT_PENDING',
+                        notes=f'Rubycon 50PX4R7MEFC5X11; Akizuki 117895; 4.7uF 50V; diameter 5mm height 11mm; {ELECTROLYTIC_FP}; pitch 2mm; pad 1 +5V (+); pad 2 GND (-)')
     item=deepcopy(templates['J1'])
     item.update(ref='J3',value='FC 60 contacts',status='FOOTPRINT_ASSIGNED_PLACEMENT_PENDING',
                 notes='User measured 83.3x9.3x14.6mm; pins 0.6x0.1mm length 4.6mm; pitch 2.54 row 5.08 drill 0.762 pad 1.524; label +Y library convention; PCB rotation pending; body transverse centering user confirmed')

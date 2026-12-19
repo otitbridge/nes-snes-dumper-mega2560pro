@@ -1,5 +1,5 @@
 {
-  "board_sha256": "54d1255dcaaa091f9d08872733d3c7e6ed1a282049299512a1fa5bce526a7368",
+  "board_sha256": "37c377c44e5757ff867de2c45d4c576af1ba079243b28b5002236aef8b9e6c56",
   "project_sha256": "67b8826fa80f5ca558db694724de3a01dd98aa1d9181ded57fc39deda6d4115c",
   "design_rules_sha256": "388be92415ecf5951becb1bd15dac09610dd64e245a7729e32c1efaf5d7f2af4",
   "kicad_version": "10.0.6",
@@ -8,22 +8,22 @@
   "independent_prototyping_pads_checked": 120,
   "supply_pads_checked": 22,
   "filled_ground_area_mm2": {
-    "In1.Cu": 8012.81,
-    "In2.Cu": 8012.81
+    "In1.Cu": 8014.45,
+    "In2.Cu": 8014.45
   },
   "gnd_pads_on_both_planes": 17,
   "track_segments_by_layer": {
-    "B.Cu": 701,
-    "F.Cu": 657
+    "B.Cu": 702,
+    "F.Cu": 659
   },
   "track_segments_by_width_mm": {
-    "0.2": 1300,
-    "0.5": 39,
+    "0.2": 1302,
+    "0.5": 40,
     "0.8": 19
   },
-  "length_mm": 6515.5,
+  "length_mm": 6524.84,
   "copper_length_mm_by_net_including_branches": {
-    "/+5V": 411.02,
+    "/+5V": 416.8,
     "/CART_A0": 204.46,
     "/CART_A1": 85.18,
     "/CART_A10": 37.22,
@@ -68,9 +68,9 @@
     "/EXP_REFRESH_MCU": 86.44,
     "/EXP_WR_MCU": 69.24,
     "/FC_CIRAM_A10": 160.53,
-    "/FC_CIRAM_CE_N": 131.17,
+    "/FC_CIRAM_CE_N": 132.66,
     "/FC_CPU_RW": 106.0,
-    "/FC_IRQ_N": 149.48,
+    "/FC_IRQ_N": 151.55,
     "/FC_M2": 93.79,
     "/FC_PPU_A10": 58.12,
     "/FC_PPU_A11": 55.34,
@@ -94,16 +94,16 @@
     "/REFRESH": 124.22
   },
   "power_length_mm_by_width": {
-    "0.5": 208.87,
+    "0.5": 214.65,
     "0.8": 202.14
   },
-  "signal_or_power_vias": 172,
+  "signal_or_power_vias": 173,
   "gnd_stitching_vias": 121,
   "plated_pad_layer_transitions": 30,
   "transitions_within_2p5mm_of_gnd": 197,
-  "layer_transitions": 202,
-  "max_transition_to_gnd_mm": 3.032,
-  "furthest_transition_net": "/FC_PPU_A11",
+  "layer_transitions": 203,
+  "max_transition_to_gnd_mm": 5.0,
+  "furthest_transition_net": "/+5V",
   "pad_to_pad_paths": [
     {
       "net": "/+5V",
@@ -166,8 +166,8 @@
       "source": "C2.1",
       "target": "C3.1",
       "minimum_width_mm": 0.5,
-      "path_mm": 9.157,
-      "layer_changes": 0
+      "path_mm": 13.188,
+      "layer_changes": 1
     },
     {
       "net": "/+5V",
@@ -190,7 +190,7 @@
       "source": "J3.31",
       "target": "C6.1",
       "minimum_width_mm": 0.5,
-      "path_mm": 18.677,
+      "path_mm": 19.677,
       "layer_changes": 0
     },
     {

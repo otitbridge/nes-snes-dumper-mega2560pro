@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>hardware/fc_sfc/fc_sfc_dumper.kicad_sch</source>
-    <date>2026-11-30T00:30:56</date>
+    <date>2026-12-19T16:35:18</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -74,10 +74,10 @@
     </comp>
     <comp ref="C3">
       <value>4.7uF</value>
-      <footprint>Dumper:C_Murata_RDEC71H475</footprint>
+      <footprint>Dumper:C_Rubycon_50PX_D5_P2</footprint>
       <fields>
         <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
-        <field name="Footprint">Dumper:C_Murata_RDEC71H475</field>
+        <field name="Footprint">Dumper:C_Rubycon_50PX_D5_P2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -146,10 +146,10 @@
     </comp>
     <comp ref="C6">
       <value>4.7uF</value>
-      <footprint>Dumper:C_Murata_RDEC71H475</footprint>
+      <footprint>Dumper:C_Rubycon_50PX_D5_P2</footprint>
       <fields>
         <field name="Status">FOOTPRINT ASSIGNED; FINAL MECHANICAL FIT UNVERIFIED</field>
-        <field name="Footprint">Dumper:C_Murata_RDEC71H475</field>
+        <field name="Footprint">Dumper:C_Rubycon_50PX_D5_P2</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -1753,7 +1753,7 @@
     </library>
   </libraries>
   <nets>
-    <net code="1" name="/+5V" class="Default">
+    <net code="1" name="/+5V" class="Power">
       <node ref="C1" pin="1" pintype="passive"/>
       <node ref="C2" pin="1" pintype="passive"/>
       <node ref="C3" pin="1" pintype="passive"/>
@@ -2104,7 +2104,7 @@
       <node ref="TP19" pin="1" pintype="passive"/>
       <node ref="U1" pin="D2" pinfunction="D2_D2" pintype="output"/>
     </net>
-    <net code="68" name="/GND" class="Default">
+    <net code="68" name="/GND" class="Power">
       <node ref="C1" pin="2" pintype="passive"/>
       <node ref="C2" pin="2" pintype="passive"/>
       <node ref="C3" pin="2" pintype="passive"/>
